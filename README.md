@@ -57,6 +57,23 @@ Everything is stock. Clone llama.cpp, build with `-DGGML_CUDA=ON` against CUDA 1
 `-fa 1 -ngl 99 -r 3` on an idle card. Image cards use diffusers 0.43 with bf16. Raw outputs live in `raw/runs/` as
 JSON, one file per card, with the exact command and environment in every record.
 
+## Every run is logged, published or not
+
+The card is the last step, not the first. On the rig, a run is wrapped so that its output cannot be lost:
+
+```
+/home/hermes/bin/3090log <card-id> "<what this run does>" -- <command>
+```
+
+It writes `/home/hermes/3090-runs/<card-id>-<timestamp>.json` with the command, the environment (GPU, compute
+capability, driver, engine commit, VRAM at start) and the full output, whatever the exit code. A failed load is a
+record too: it is how the 4-bit Qwen4 size problem in 3090-04 was caught.
+
+`tools/pull_runs.py` copies those files into `raw/runs/` over SSH and writes `raw/pending.json` with every run that
+no card references yet. That file is the to-do list: a run that nobody wrote up is visible there instead of being
+lost in a scrollback buffer. The index gate refuses a raw file that is neither referenced by a card nor listed in
+`raw/pending.json`.
+
 ## Related
 
 - [v100-field-notes](https://github.com/eightpaws/v100-field-notes) - the same method on a Tesla V100 16 GB, 249
