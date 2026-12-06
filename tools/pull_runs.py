@@ -47,10 +47,17 @@ if not listing:
     sys.exit(0)
 
 RAW.mkdir(parents=True, exist_ok=True)
+ATT = ROOT / "raw" / "attempts"
+ATT.mkdir(parents=True, exist_ok=True)
+published = {p.stem for p in (ROOT / "results").glob("*.md")}
 copied = 0
 for remote in listing.splitlines():
     name = Path(remote).name
+    stem = name.split("-2026")[0]
     local = RAW / name
+    keep = stem in published or stem.startswith("mbpp-") or stem.startswith("cwe-") or stem.startswith("review-")
+    if not keep:
+        local = ATT / name
     if local.exists():
         continue
     if dry:
@@ -73,6 +80,7 @@ for path in sorted(RAW.glob("*.json")):
     rec = json.loads(path.read_text(encoding="utf-8"))
     label = rec.get("label", rec.get("what", ""))
     label = re.sub(r"[^\x20-\x7e]+", " ", str(label)).strip() or "label was not in English"
+    excerpt = re.sub(r"[^\x20-\x7e]+", " ", str(rec.get("output", "")))[-300:]
     pending.append(
         {
             "file": path.name,
@@ -80,7 +88,7 @@ for path in sorted(RAW.glob("*.json")):
             "label": label,
             "timestamp": rec.get("timestamp", ""),
             "command": rec.get("command", ""),
-            "excerpt": (rec.get("output", "") or "")[-300:],
+            "excerpt": excerpt,
         }
     )
 

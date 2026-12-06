@@ -1,23 +1,86 @@
 [
  {
-  "file": "3090-A5-20261206T185656.json",
-  "card": "3090-A5",
-  "label": "30B MoE full on card",
-  "timestamp": "2026-12-06T18:57:02+00:00",
-  "excerpt": "  99 |   1 |           pp512 |      5677.98 ± 58.43 |\n| qwen3moe 30B.A3B Q4_K - Medium |  17.28 GiB |    30.53 B | CUDA       |  99 |   1 |           tg128 |        199.76 ± 0.44 |\n\nbuild: 4f96610 (1)"
+  "file": "3090-01.json",
+  "card": "3090-01",
+  "label": "published card, raw kept for reference",
+  "timestamp": "",
+  "excerpt": ""
  },
  {
-  "file": "3090-A6-20261206T190255.json",
-  "card": "3090-A6",
-  "label": "dense 27B vs 32B",
-  "timestamp": "2026-12-06T19:03:07+00:00",
-  "excerpt": "  99 |   1 |           pp512 |       1308.76 ± 2.49 |\n| qwen2 32B Q4_K - Medium        |  18.48 GiB |    32.76 B | CUDA       |  99 |   1 |           tg128 |         38.12 ± 0.03 |\n\nbuild: 4f96610 (1)"
+  "file": "3090-02.json",
+  "card": "3090-02",
+  "label": "published card, raw kept for reference",
+  "timestamp": "",
+  "excerpt": ""
  },
  {
-  "file": "3090-B1-20261206T190145.json",
-  "card": "3090-B1",
-  "label": "sdxl 1024",
-  "timestamp": "2026-12-06T19:02:41+00:00",
-  "excerpt": ".: 100%|██████████| 7/7 [00:16<00:00,  2.72s/it]\rLoading pipeline components...: 100%|██████████| 7/7 [00:16<00:00,  2.39s/it]\nRESULT SDXL 1024x1024 30 steps: 7.67 s/img, peak VRAM 8.9 GiB, dtype bf16"
+  "file": "3090-03.json",
+  "card": "3090-03",
+  "label": "published card, raw kept for reference",
+  "timestamp": "",
+  "excerpt": ""
+ },
+ {
+  "file": "3090-04.json",
+  "card": "3090-04",
+  "label": "published card, raw kept for reference",
+  "timestamp": "",
+  "excerpt": ""
+ },
+ {
+  "file": "3090-05.json",
+  "card": "3090-05",
+  "label": "published card, raw kept for reference",
+  "timestamp": "",
+  "excerpt": ""
+ },
+ {
+  "file": "3090-06.json",
+  "card": "3090-06",
+  "label": "published card, raw kept for reference",
+  "timestamp": "",
+  "excerpt": ""
+ },
+ {
+  "file": "3090-07.json",
+  "card": "3090-07",
+  "label": "published card, raw kept for reference",
+  "timestamp": "",
+  "excerpt": ""
+ },
+ {
+  "file": "3090-08.json",
+  "card": "3090-08",
+  "label": "published card, raw kept for reference",
+  "timestamp": "",
+  "excerpt": ""
+ },
+ {
+  "file": "3090-09.json",
+  "card": "3090-09",
+  "label": "published card, raw kept for reference",
+  "timestamp": "",
+  "excerpt": ""
+ },
+ {
+  "file": "3090-10.json",
+  "card": "3090-10",
+  "label": "published card, raw kept for reference",
+  "timestamp": "",
+  "excerpt": ""
+ },
+ {
+  "file": "3090-11.json",
+  "card": "3090-11",
+  "label": "published card, raw kept for reference",
+  "timestamp": "",
+  "excerpt": ""
+ },
+ {
+  "file": "3090-12.json",
+  "card": "3090-12",
+  "label": "published card, raw kept for reference",
+  "timestamp": "",
+  "excerpt": ""
  }
 ]

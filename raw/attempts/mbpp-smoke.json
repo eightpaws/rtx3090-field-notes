@@ -1,0 +1,44 @@
+{
+ "model": "/models/qwen3-30b-a3b.gguf",
+ "n": 5,
+ "passed": 4,
+ "pass_at_1": 0.8,
+ "empty_answers": 0,
+ "rows": [
+  {
+   "i": 1,
+   "ok": true,
+   "empty": false,
+   "bytes": 420,
+   "err": ""
+  },
+  {
+   "i": 2,
+   "ok": true,
+   "empty": false,
+   "bytes": 73,
+   "err": ""
+  },
+  {
+   "i": 3,
+   "ok": true,
+   "empty": false,
+   "bytes": 170,
+   "err": ""
+  },
+  {
+   "i": 4,
+   "ok": true,
+   "empty": false,
+   "bytes": 95,
+   "err": ""
+  },
+  {
+   "i": 5,
+   "ok": false,
+   "empty": false,
+   "bytes": 247,
+   "err": "Traceback (most recent call last):\n  File \"<string>\", line 15, in <module>\nAssertionError\n"
+  }
+ ]
+}
