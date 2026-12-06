@@ -1,0 +1,16 @@
+{
+ "card": "3090-A10",
+ "label": "spec 0.5B on 7B",
+ "timestamp": "2026-12-06T19:03:40+00:00",
+ "duration_s": 30.0,
+ "exit_code": 1,
+ "command": "bash -c /home/hermes/llama.cpp/build-13/bin/llama-server -m /models/qwen2.5-7b-instruct.gguf -md /models/qwen2.5-0.5b-instruct-q8_0.gguf --spec-type draft-simple --spec-draft-ngl 99 -ngl 99 -fa 1 -c 4096 --port 18390 & sleep 30; curl -s localhost:18390/v1/completions -d '{\"prompt\":\"def fib(n):\",\"max_tokens\":128}' | head -c 300; kill %1",
+ "environment": {
+  "gpu": "NVIDIA GeForce RTX 3090, 8.6, 24576 MiB, 580.196.07, 320.00 W",
+  "cuda": "Build cuda_13.2.r13.2/compiler.37953736_0",
+  "engine": "4f96610-2026-12-06",
+  "vram_at_start": "266 MiB",
+  "host": "ai-gpu"
+ },
+ "output": "0.00.051.849 I srv  llama_server: initializing ...\n0.00.051.895 I cmn  common_param: common_params_print_info: verbosity = 3 (adjust with the `-lv N` CLI arg)\n0.00.052.125 W srv  server_setup: security: no API key is set and CORS allows all origins (see https://github.com/ggml-org/llama.cpp/pull/25655)\n0.00.056.518 I srv    load_model: loading model '/models/qwen2.5-7b-instruct.gguf'\n0.00.416.967 E gguf_init_from_file: failed to open GGUF file '/models/qwen2.5-0.5b-instruct-q8_0.gguf' (No such file or directory)\n0.00.417.112 E llama_model_load: error loading model: llama_model_loader: failed to load model from /models/qwen2.5-0.5b-instruct-q8_0.gguf\n0.00.417.131 E llama_model_load_from_file_impl: failed to load model\n0.00.417.178 W operator(): failed to measure the memory of the extra model, fitting without it: failed to load model\n0.00.532.146 W load: control-looking token: 128247 '</s>' was not control-type; this is probably a bug in the model. its type will be overridden\n0.01.403.258 I cmn          init: llama threadpool init, n_threads = 24\n0.01.454.792 I common_speculative_init_result: loading draft model '/models/qwen2.5-0.5b-instruct-q8_0.gguf'\n0.01.454.873 E gguf_init_from_file: failed to open GGUF file '/models/qwen2.5-0.5b-instruct-q8_0.gguf' (No such file or directory)\n0.01.454.923 E llama_model_load: error loading model: llama_model_loader: failed to load model from /models/qwen2.5-0.5b-instruct-q8_0.gguf\n0.01.454.935 E llama_model_load_from_file_impl: failed to load model\n0.01.454.944 E common_speculative_init_result: failed to load draft model, '/models/qwen2.5-0.5b-instruct-q8_0.gguf'\n0.01.454.959 E srv    load_model: failed to load draft model, '/models/qwen2.5-0.5b-instruct-q8_0.gguf'\n0.01.454.983 I srv    operator(): operator(): cleaning up before exit...\n0.01.457.248 E srv  server_run_i: exiting due to model loading error\nbash: line 1: kill: %1: no such job"
+}

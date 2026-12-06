@@ -1,0 +1,16 @@
+{
+ "card": "3090-B1",
+ "label": "sdxl 1024",
+ "timestamp": "2026-12-06T19:02:41+00:00",
+ "duration_s": 56.3,
+ "exit_code": 0,
+ "command": "/home/hermes/fluxenv/bin/python /home/hermes/sdxl_bench.py",
+ "environment": {
+  "gpu": "NVIDIA GeForce RTX 3090, 8.6, 24576 MiB, 580.196.07, 320.00 W",
+  "cuda": "Build cuda_13.2.r13.2/compiler.37953736_0",
+  "engine": "4f96610-2026-12-06",
+  "vram_at_start": "266 MiB",
+  "host": "ai-gpu"
+ },
+ "output": "[transformers] `CLIPImageProcessor` requires torchvision (not installed); falling back to `CLIPImageProcessorPil` for backward compatibility. Install torchvision to use the default backend, or import `CLIPImageProcessorPil` directly to silence this warning.\n[transformers] `SiglipImageProcessor` requires torchvision (not installed); falling back to `SiglipImageProcessorPil` for backward compatibility. Install torchvision to use the default backend, or import `SiglipImageProcessorPil` directly to silence this warning.\nIgnored error while writing tree cache file /var/cache/pkg/huggingface/hub/models--stabilityai--stable-diffusion-xl-base-1.0/trees/462165984030d82259a11f4367a4eed129e94a7b.json: [Errno 13] Permission denied: '/var/cache/pkg/huggingface/hub/models--stabilityai--stable-diffusion-xl-base-1.0/trees'\n\rFetching 17 files:   0%|          | 0/17 [00:00<?, ?it/s]\rFetching 17 files: 100%|██████████| 17/17 [00:00<00:00, 708.25it/s]\n\rLoading pipeline components...:   0%|          | 0/7 [00:00<?, ?it/s]\rLoading pipeline components...:  29%|██▊       | 2/7 [00:01<00:02,  1.95it/s]\rLoading pipeline components...:  43%|████▎     | 3/7 [00:04<00:07,  1.82s/it]\rLoading pipeline components...:  57%|█████▋    | 4/7 [00:04<00:03,  1.19s/it]There are modules in UNet2DConditionModel that should be kept in float32: []. Casting directly with `to()` can lead to inconsistent results; set `torch_dtype` in `from_pretrained()` instead to keep these modules in float32.\n\rLoading pipeline components...:  86%|████████▌ | 6/7 [00:16<00:03,  3.49s/it]There are modules in AutoencoderKL that should be kept in float32: []. Casting directly with `to()` can lead to inconsistent results; set `torch_dtype` in `from_pretrained()` instead to keep these modules in float32.\n\rLoading pipeline components...: 100%|██████████| 7/7 [00:16<00:00,  2.72s/it]\rLoading pipeline components...: 100%|██████████| 7/7 [00:16<00:00,  2.39s/it]\nRESULT SDXL 1024x1024 30 steps: 7.67 s/img, peak VRAM 8.9 GiB, dtype bf16"
+}

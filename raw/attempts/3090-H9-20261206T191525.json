@@ -1,0 +1,16 @@
+{
+ "card": "3090-H9",
+ "label": "gpt-oss-20b",
+ "timestamp": "2026-12-06T19:15:25+00:00",
+ "duration_s": 0.2,
+ "exit_code": 1,
+ "command": "/home/hermes/llama.cpp/build-13/bin/llama-bench -m /srv/media/models-dl/gpt-oss-20b/gpt-oss-20b-MXFP4.gguf -p 512 -n 128 -ngl 99 -fa 1 -r 3",
+ "environment": {
+  "gpu": "NVIDIA GeForce RTX 3090, 8.6, 24576 MiB, 580.196.07, 320.00 W",
+  "cuda": "Build cuda_13.2.r13.2/compiler.37953736_0",
+  "engine": "4f96610-2026-12-06",
+  "vram_at_start": "266 MiB",
+  "host": "ai-gpu"
+ },
+ "output": "ggml_cuda_init: found 1 CUDA devices (Total VRAM: 24124 MiB):\n  Device 0: NVIDIA GeForce RTX 3090, compute capability 8.6, VMM: yes, VRAM: 24124 MiB\ngguf_init_from_file: failed to open GGUF file '/srv/media/models-dl/gpt-oss-20b/gpt-oss-20b-MXFP4.gguf' (No such file or directory)\nllama_model_load: error loading model: llama_model_loader: failed to load model from /srv/media/models-dl/gpt-oss-20b/gpt-oss-20b-MXFP4.gguf\nllama_model_load_from_file_impl: failed to load model\nllama_bench: error: failed to load model '/srv/media/models-dl/gpt-oss-20b/gpt-oss-20b-MXFP4.gguf'\n| model                          |       size |     params | backend    | ngl |  fa |            test |                  t/s |\n| ------------------------------ | ---------: | ---------: | ---------- | --: | --: | --------------: | -------------------: |"
+}
