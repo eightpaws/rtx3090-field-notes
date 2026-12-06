@@ -1,0 +1,16 @@
+{
+ "card": "3090-H11",
+ "label": "qwen4 ncmoe ladder",
+ "timestamp": "2026-12-06T19:01:22+00:00",
+ "duration_s": 109.8,
+ "exit_code": 0,
+ "command": "bash -c for n in 8 12 16; do echo \"== ncmoe $n\"; /home/hermes/llama.cpp/build-13/bin/llama-bench -m /srv/media/models-dl/qwen4-iq3/Qwen4-35B-A3B-UD-IQ3_XXS-00001-of-00002.gguf -p 512 -n 128 -ngl 99 --n-cpu-moe $n -fa 1 -r 2 | tail -2; done",
+ "environment": {
+  "gpu": "NVIDIA GeForce RTX 3090, 8.6, 24576 MiB, 580.196.07, 320.00 W",
+  "cuda": "Build cuda_13.2.r13.2/compiler.37953736_0",
+  "engine": "4f96610-2026-12-06",
+  "vram_at_start": "266 MiB",
+  "host": "ai-gpu"
+ },
+ "output": "== ncmoe 8\nggml_cuda_init: found 1 CUDA devices (Total VRAM: 24124 MiB):\n  Device 0: NVIDIA GeForce RTX 3090, compute capability 8.6, VMM: yes, VRAM: 24124 MiB\n\nbuild: 4f96610 (1)\n== ncmoe 12\nggml_cuda_init: found 1 CUDA devices (Total VRAM: 24124 MiB):\n  Device 0: NVIDIA GeForce RTX 3090, compute capability 8.6, VMM: yes, VRAM: 24124 MiB\n\nbuild: 4f96610 (1)\n== ncmoe 16\nggml_cuda_init: found 1 CUDA devices (Total VRAM: 24124 MiB):\n  Device 0: NVIDIA GeForce RTX 3090, compute capability 8.6, VMM: yes, VRAM: 24124 MiB\n\nbuild: 4f96610 (1)"
+}

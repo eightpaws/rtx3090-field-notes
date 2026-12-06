@@ -1,0 +1,16 @@
+{
+ "card": "3090-A13",
+ "label": "14B context ladder",
+ "timestamp": "2026-12-06T18:57:09+00:00",
+ "duration_s": 0.0,
+ "exit_code": 2,
+ "command": "bash -c for c in 32768 65536 131072; do echo \"== ctx $c\"; /home/hermes/llama.cpp/build-13/bin/llama-bench -m /models/qwen2.5-14b-instruct.gguf -p 512 -n 32 -ngl 99 -fa 1 -c $c -r 1; done",
+ "environment": {
+  "gpu": "NVIDIA GeForce RTX 3090, 8.6, 24576 MiB, 580.196.07, 320.00 W",
+  "cuda": "Build cuda_13.2.r13.2/compiler.37953736_0",
+  "engine": "4f96610-2026-12-06",
+  "vram_at_start": "266 MiB",
+  "host": "ai-gpu"
+ },
+ "output": "/home/hermes/bin/3090log: eval: line 19: syntax error near unexpected token `do'\n/home/hermes/bin/3090log: eval: line 19: `bash -c for c in 32768 65536 131072; do echo \"== ctx $c\"; /home/hermes/llama.cpp/build-13/bin/llama-bench -m /models/qwen2.5-14b-instruct.gguf -p 512 -n 32 -ngl 99 -fa 1 -c $c -r 1; done'"
+}

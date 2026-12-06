@@ -1,0 +1,16 @@
+{
+ "card": "3090-A10",
+ "label": "spec 0.5B",
+ "timestamp": "2026-12-06T18:54:37+00:00",
+ "duration_s": 50.0,
+ "exit_code": 0,
+ "command": "bash -c S=/home/hermes/llama.cpp/build-13/bin/llama-server; for m in qwen2.5-7b-instruct qwen2.5-14b-instruct; do echo \"== $m\"; $S -m /models/$m.gguf -md /models/qwen2.5-0.5b-instruct-q8_0.gguf --spec-type draft-simple --spec-draft-ngl 99 -ngl 99 -fa 1 -c 4096 --port 18390 & sleep 25; curl -s localhost:18390/v1/completions -d \"{\\\"prompt\\\":\\\"def fib(n):\\\",\\\"max_tokens\\\":128}\" | head -c 200; kill %1; wait; done",
+ "environment": {
+  "gpu": "NVIDIA GeForce RTX 3090, 8.6, 24576 MiB, 580.196.07, 320.00 W",
+  "cuda": "Build cuda_13.2.r13.2/compiler.37953736_0",
+  "engine": "4f96610-2026-12-06",
+  "vram_at_start": "527 MiB",
+  "host": "ai-gpu"
+ },
+ "output": "== qwen2.5-7b-instruct\n/home/hermes/bin/3090log: line 19: S: unbound variable\n== qwen2.5-14b-instruct\n/home/hermes/bin/3090log: line 19: S: unbound variable\n/home/hermes/bin/3090log: line 19: kill: %1: no such job"
+}

@@ -92,7 +92,7 @@ for path in sorted(RAW.glob("*.json")):
 # language: cards and metadata are English; raw run files are data and may carry
 # non-English model output, so they are excluded from this check
 for path in list(ROOT.rglob("*.md")) + list(ROOT.rglob("*.json")):
-    if ".git" in path.parts or path.parent == RAW:
+    if ".git" in path.parts or path.parent in (RAW, ROOT / "raw" / "attempts"):
         continue
     text = path.read_text(encoding="utf-8", errors="ignore")
     hit = CYR.search(text)

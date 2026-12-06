@@ -1,10 +1,23 @@
 [
  {
-  "file": "3090-SMOKE-20261206T174036.json",
-  "card": "3090-SMOKE",
-  "label": "label was not in English",
-  "timestamp": "2026-12-06T17:40:36+00:00",
-  "command": "nvidia-smi --query-gpu=name,memory.used --format=csv,noheader",
-  "excerpt": "NVIDIA GeForce RTX 3090, 9122 MiB"
+  "file": "3090-A5-20261206T185656.json",
+  "card": "3090-A5",
+  "label": "30B MoE full on card",
+  "timestamp": "2026-12-06T18:57:02+00:00",
+  "excerpt": "  99 |   1 |           pp512 |      5677.98 ± 58.43 |\n| qwen3moe 30B.A3B Q4_K - Medium |  17.28 GiB |    30.53 B | CUDA       |  99 |   1 |           tg128 |        199.76 ± 0.44 |\n\nbuild: 4f96610 (1)"
+ },
+ {
+  "file": "3090-A6-20261206T190255.json",
+  "card": "3090-A6",
+  "label": "dense 27B vs 32B",
+  "timestamp": "2026-12-06T19:03:07+00:00",
+  "excerpt": "  99 |   1 |           pp512 |       1308.76 ± 2.49 |\n| qwen2 32B Q4_K - Medium        |  18.48 GiB |    32.76 B | CUDA       |  99 |   1 |           tg128 |         38.12 ± 0.03 |\n\nbuild: 4f96610 (1)"
+ },
+ {
+  "file": "3090-B1-20261206T190145.json",
+  "card": "3090-B1",
+  "label": "sdxl 1024",
+  "timestamp": "2026-12-06T19:02:41+00:00",
+  "excerpt": ".: 100%|██████████| 7/7 [00:16<00:00,  2.72s/it]\rLoading pipeline components...: 100%|██████████| 7/7 [00:16<00:00,  2.39s/it]\nRESULT SDXL 1024x1024 30 steps: 7.67 s/img, peak VRAM 8.9 GiB, dtype bf16"
  }
 ]

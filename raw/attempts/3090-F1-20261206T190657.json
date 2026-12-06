@@ -1,0 +1,16 @@
+{
+ "card": "3090-F1",
+ "label": "cuda 13 vs 12",
+ "timestamp": "2026-12-06T19:07:06+00:00",
+ "duration_s": 8.8,
+ "exit_code": 1,
+ "command": "bash -c for m in qwen2.5-7b-instruct qwen3-30b-a3b; do echo \"== $m cu13\"; /home/hermes/llama.cpp/build-13/bin/llama-bench -m /models/$m.gguf -p 512 -n 128 -ngl 99 -fa 1 -r 2 | tail -2; [ -x /home/hermes/llama.cpp/build-12/bin/llama-bench ] && { echo \"== $m cu12\"; /home/hermes/llama.cpp/build-12/bin/llama-bench -m /models/$m.gguf -p 512 -n 128 -ngl 99 -fa 1 -r 2 | tail -2; }; done",
+ "environment": {
+  "gpu": "NVIDIA GeForce RTX 3090, 8.6, 24576 MiB, 580.196.07, 320.00 W",
+  "cuda": "Build cuda_13.2.r13.2/compiler.37953736_0",
+  "engine": "4f96610-2026-12-06",
+  "vram_at_start": "266 MiB",
+  "host": "ai-gpu"
+ },
+ "output": "== qwen2.5-7b-instruct cu13\nggml_cuda_init: found 1 CUDA devices (Total VRAM: 24124 MiB):\n  Device 0: NVIDIA GeForce RTX 3090, compute capability 8.6, VMM: yes, VRAM: 24124 MiB\n\nbuild: 4f96610 (1)\n== qwen3-30b-a3b cu13\nggml_cuda_init: found 1 CUDA devices (Total VRAM: 24124 MiB):\n  Device 0: NVIDIA GeForce RTX 3090, compute capability 8.6, VMM: yes, VRAM: 24124 MiB\n\nbuild: 4f96610 (1)"
+}

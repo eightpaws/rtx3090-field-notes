@@ -1,0 +1,16 @@
+{
+ "card": "3090-A5",
+ "label": "30B MoE full on card",
+ "timestamp": "2026-12-06T18:55:30+00:00",
+ "duration_s": 39.8,
+ "exit_code": 1,
+ "command": "/home/hermes/llama.cpp/build-13/bin/llama-bench -m /models/qwen3-30b-a3b.gguf -p 512 -n 128 -ngl 99 -fa 1 -r 3",
+ "environment": {
+  "gpu": "NVIDIA GeForce RTX 3090, 8.6, 24576 MiB, 580.196.07, 320.00 W",
+  "cuda": "Build cuda_13.2.r13.2/compiler.37953736_0",
+  "engine": "4f96610-2026-12-06",
+  "vram_at_start": "9343 MiB",
+  "host": "ai-gpu"
+ },
+ "output": "ggml_cuda_init: found 1 CUDA devices (Total VRAM: 24124 MiB):\n  Device 0: NVIDIA GeForce RTX 3090, compute capability 8.6, VMM: yes, VRAM: 24124 MiB\nggml_backend_cuda_buffer_type_alloc_buffer: allocating 17524.43 MiB on device 0: cudaMalloc failed: out of memory\nggml_backend_buft_alloc_buffer_n_default: failed to allocate CUDA0 buffer of size 18375698432\nllama_model_load: error loading model: unable to allocate CUDA0 buffer\nllama_model_load_from_file_impl: failed to load model\nllama_bench: error: failed to load model '/models/qwen3-30b-a3b.gguf'\n| model                          |       size |     params | backend    | ngl |  fa |            test |                  t/s |\n| ------------------------------ | ---------: | ---------: | ---------- | --: | --: | --------------: | -------------------: |"
+}
