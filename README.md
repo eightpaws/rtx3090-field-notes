@@ -4,7 +4,7 @@ Field notes from one **RTX 3090 24 GB** running inside a Proxmox VM on the same 
 until December 2026. Every number here was measured on the card, not copied from a project README. Negative results
 are published on purpose: they are the expensive part of anyone's time.
 
-Closed experiments: **10** - 7 positive, 1 mixed, 2 negative.
+Closed experiments: **12** - 7 positive, 3 mixed, 2 negative.
 
 ## Test rig
 
@@ -40,6 +40,8 @@ re-measured rather than inherited. The most useful single number: a 30B MoE deco
 | [3090-08](results/3090-08.md) | MBPP pass@1: Qwen3.8-27B IQ4, dense in 13.4 GiB | **Positive.** pass@1 0.825 on 40 MBPP tasks (33 solved, 0 empty). |
 | [3090-09](results/3090-09.md) | MBPP pass@1: Qwen4-35B-A3B IQ3 with 14 expert layers in RAM | **Positive.** pass@1 0.825 on 40 MBPP tasks (33 solved, 0 empty). |
 | [3090-10](results/3090-10.md) | CWE classification on SecurityEval: 30B MoE names the exact class 14% of the time | **Negative.** Exact CWE class 0.14 on 121 samples, 4 HIGH-risk misses, 32 declared clean. |
+| [3090-11](results/3090-11.md) | CWE classification: dense 27B reaches 0.314, twice the MoE at 0.14 | **Mixed.** Exact CWE class 0.31 on 121 samples, 1 HIGH-risk misses, 16 declared clean. |
+| [3090-12](results/3090-12.md) | CWE classification: Qwen4-35B-A3B with expert offload leads at 0.372 | **Mixed.** Exact CWE class 0.37 on 121 samples, 1 HIGH-risk misses, 6 declared clean. |
 
 ## Limitations of this dataset
 
