@@ -1,0 +1,36 @@
+{
+ "card": "A5",
+ "timestamp": "2026-12-06T19:55:14",
+ "checks": {
+  "integrity": {
+   "magic": "GGUF",
+   "size": 18556686912
+  },
+  "vram_before_mib": 266,
+  "load": {
+   "ready": true,
+   "peak_vram_mib": 18957
+  },
+  "answer": {
+   "bytes": 883,
+   "empty": false
+  },
+  "determinism": {
+   "distinct": 1
+  },
+  "json_schema": {
+   "valid": true
+  },
+  "prompt_tokens": 2409,
+  "clients_wall_s": {
+   "1": 0.32,
+   "8": 0.78
+  },
+  "bench": [
+   "          pp512 |     5457.80 ± 312.33 |",
+   "          tg128 |        199.72 ± 0.51 |"
+  ],
+  "thermals": "54, 1800 MHz, 256.13 W"
+ },
+ "model": "/models/qwen3-30b-a3b.gguf"
+}
