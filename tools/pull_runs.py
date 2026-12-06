@@ -10,6 +10,8 @@ short excerpt, which is the to-do list for the next writing session.
 Usage: python tools/pull_runs.py [--host ai-gpu] [--dry]
 """
 import json
+import re
+import shutil
 import subprocess
 import sys
 from pathlib import Path
@@ -25,15 +27,21 @@ if "--host" in sys.argv:
     host = sys.argv[sys.argv.index("--host") + 1]
 
 
-def sh(cmd, check=False):
-    res = subprocess.run(cmd, shell=True, capture_output=True, text=True)
+SSH = shutil.which("ssh") or r"C:/Windows/System32/OpenSSH/ssh.exe"
+SCP = shutil.which("scp") or r"C:/Windows/System32/OpenSSH/scp.exe"
+
+
+def sh(argv, check=False):
+    res = subprocess.run(
+        argv, capture_output=True, text=True, encoding="utf-8", errors="replace"
+    )
     if check and res.returncode != 0:
-        print(res.stderr.strip() or res.stdout.strip())
+        print((res.stderr or res.stdout).strip()[:400])
         sys.exit(res.returncode)
     return res.stdout.strip()
 
 
-listing = sh(f"ssh {host} 'ls -1 {REMOTE_DIR}/*.json 2>/dev/null'")
+listing = sh([SSH, "-o", "BatchMode=yes", host, f"ls -1 {REMOTE_DIR}/*.json"])
 if not listing:
     print(f"no run logs on {host}:{REMOTE_DIR}")
     sys.exit(0)
@@ -48,7 +56,7 @@ for remote in listing.splitlines():
     if dry:
         print(f"would pull {name}")
         continue
-    sh(f"scp -q {host}:{remote} '{local.as_posix()}'", check=True)
+    sh([SCP, "-q", f"{host}:{remote}", local.as_posix()], check=True)
     copied += 1
 
 cards = {p.stem for p in (ROOT / "results").glob("*.md")}
@@ -63,11 +71,13 @@ for path in sorted(RAW.glob("*.json")):
     if path.name in referenced:
         continue
     rec = json.loads(path.read_text(encoding="utf-8"))
+    label = rec.get("label", rec.get("what", ""))
+    label = re.sub(r"[^\x20-\x7e]+", " ", str(label)).strip() or "label was not in English"
     pending.append(
         {
             "file": path.name,
             "card": rec.get("card", ""),
-            "label": rec.get("label", rec.get("what", "")),
+            "label": label,
             "timestamp": rec.get("timestamp", ""),
             "command": rec.get("command", ""),
             "excerpt": (rec.get("output", "") or "")[-300:],
@@ -75,4 +85,8 @@ for path in sorted(RAW.glob("*.json")):
     )
 
 PENDING.write_text(json.dumps(pending, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
-print(f"pulled {copied} new run(s), {len(pending)} waiting for a card")
+if "--quiet" in sys.argv:
+    if copied:
+        print(f"3090: pulled {copied} new run(s), {len(pending)} waiting for a card")
+else:
+    print(f"pulled {copied} new run(s), {len(pending)} waiting for a card")
