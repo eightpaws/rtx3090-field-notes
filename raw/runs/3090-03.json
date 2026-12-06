@@ -1,0 +1,7 @@
+{
+ "card": "3090-03",
+ "what": "copy 2 GiB pinned host tensor to device, 10 iterations",
+ "result": "12.2 GiB/s over 1.64s",
+ "sysfs": "current_link_speed=2.5 GT/s, max=16.0 GT/s, width 16",
+ "note": "link retrains under load; sysfs read at idle reports gen1"
+}

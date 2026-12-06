@@ -1,0 +1,32 @@
+[
+ {
+  "id": "3090-01",
+  "title": "Baseline LLM throughput on a 24 GB card: seven models",
+  "result_type": "positive",
+  "verdict": "30B MoE hits 204 tok/s decode with everything on the card; the dense 32B reaches 38.3 and a 7B 137.2."
+ },
+ {
+  "id": "3090-02",
+  "title": "SDXL at 1024 px with cuDNN enabled",
+  "result_type": "positive",
+  "verdict": "1024 px renders in 7.54 s at an 8.9 GiB peak with cuDNN on, a resolution the 16 GB card could not reach."
+ },
+ {
+  "id": "3090-03",
+  "title": "Host-to-device bandwidth: the real ceiling for expert offload",
+  "result_type": "mixed",
+  "verdict": "Sustained host-to-device copies run at 12.2 GiB/s while sysfs reports gen1 at idle, so 12.2 is the offload budget."
+ },
+ {
+  "id": "3090-04",
+  "title": "Qwen4-35B-A3B in 4 bits does not fit 24 GB",
+  "result_type": "negative",
+  "verdict": "The published 4-bit build is 29.8 GiB, not the 20.5 GB stated in coverage, so a 24 GB card needs IQ3 or expert offload."
+ },
+ {
+  "id": "3090-05",
+  "title": "Forty-five rounds of memory and core load: temperature, clocks, errors",
+  "result_type": "positive",
+  "verdict": "45 rounds with zero mismatches, junction at 80 C, clocks at 1875-1920 MHz and power at 300-338 W."
+ }
+]

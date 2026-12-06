@@ -1,0 +1,10 @@
+[
+ {
+  "file": "example-placeholder.json",
+  "card": "3090-XX",
+  "label": "runs pulled from the rig that have no card yet land here",
+  "timestamp": "",
+  "command": "",
+  "excerpt": "This list is rewritten by tools/pull_runs.py. An entry here means the run exists and is not yet published, so nothing is lost while the card is being written."
+ }
+]

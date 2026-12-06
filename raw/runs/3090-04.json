@@ -1,0 +1,10 @@
+{
+ "card": "3090-04",
+ "what": "load Qwen4-35B-A3B UD-IQ4_XS, split gguf",
+ "sizes": {
+  "part1_gib": 19.11,
+  "part2_gib": 10.73,
+  "total_gib": 29.84
+ },
+ "result": "llama_model_load: error loading model: tensor 'per_layer_token_embd.weight' data is not within the file bounds, model is corrupted or incomplete"
+}

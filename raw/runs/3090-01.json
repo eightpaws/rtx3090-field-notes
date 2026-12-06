@@ -1,0 +1,20 @@
+{
+ "card": "3090-01",
+ "what": "llama-bench, seven models, -fa 1 -ngl 99 -r 3, card idle at 268 MiB",
+ "lines": [
+  "| qwen2 7B Q5_K - Medium         |   5.07 GiB |     7.62 B | CUDA       |  99 |   1 |           pp512 |     5476.12 ± 145.14 |",
+  "| qwen2 7B Q5_K - Medium         |   5.07 GiB |     7.62 B | CUDA       |  99 |   1 |           tg128 |        137.19 ± 0.11 |",
+  "| qwen2 14B Q4_K - Medium        |   8.37 GiB |    14.77 B | CUDA       |  99 |   1 |           pp512 |      2928.38 ± 19.35 |",
+  "| qwen2 14B Q4_K - Medium        |   8.37 GiB |    14.77 B | CUDA       |  99 |   1 |           tg128 |         79.89 ± 0.06 |",
+  "| gemma3 12B Q4_K - Medium       |   6.79 GiB |    11.77 B | CUDA       |  99 |   1 |           pp512 |      3372.42 ± 19.44 |",
+  "| gemma3 12B Q4_K - Medium       |   6.79 GiB |    11.77 B | CUDA       |  99 |   1 |           tg128 |         87.93 ± 0.02 |",
+  "| llama 13B Q4_K - Medium        |   6.96 GiB |    12.25 B | CUDA       |  99 |   1 |           pp512 |      3596.14 ± 31.06 |",
+  "| llama 13B Q4_K - Medium        |   6.96 GiB |    12.25 B | CUDA       |  99 |   1 |           tg128 |         97.53 ± 0.03 |",
+  "| llama 13B Q4_K - Medium        |  13.34 GiB |    23.57 B | CUDA       |  99 |   1 |           pp512 |      1848.39 ± 37.34 |",
+  "| llama 13B Q4_K - Medium        |  13.34 GiB |    23.57 B | CUDA       |  99 |   1 |           tg128 |         54.57 ± 0.09 |",
+  "| qwen3moe 30B.A3B Q4_K - Medium |  17.28 GiB |    30.53 B | CUDA       |  99 |   1 |           pp512 |      4941.29 ± 42.41 |",
+  "| qwen3moe 30B.A3B Q4_K - Medium |  17.28 GiB |    30.53 B | CUDA       |  99 |   1 |           tg128 |        203.99 ± 0.32 |",
+  "| qwen2 32B Q4_K - Medium        |  18.48 GiB |    32.76 B | CUDA       |  99 |   1 |           pp512 |      1317.04 ± 2.80 |",
+  "| qwen2 32B Q4_K - Medium        |  18.48 GiB |    32.76 B | CUDA       |  99 |   1 |           tg128 |         38.30 ± 0.01 |"
+ ]
+}

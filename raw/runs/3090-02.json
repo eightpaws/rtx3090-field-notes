@@ -1,0 +1,5 @@
+{
+ "card": "3090-02",
+ "what": "SDXL 1024x1024, 30 steps, bf16, cuDNN enabled",
+ "result": "RESULT SDXL 1024x1024 30 steps: 7.54 s/img, peak VRAM 8.9 GiB, dtype bf16"
+}

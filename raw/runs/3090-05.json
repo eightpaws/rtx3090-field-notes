@@ -1,0 +1,27 @@
+{
+ "card": "3090-05",
+ "what": "45 rounds alternating 1 GiB D2D copy and fp32 FMA, junction via gddr6",
+ "lines": [
+  "round 25 mem  D2D | 74, 315.20 W, 1920 MHz, 48 % | vram=80C | 786 GB/s | fail=0",
+  "round 26 fp32 FMA | 75, 338.29 W, 1905 MHz, 93 % | vram=70C | 786 GB/s | fail=0",
+  "round 27 mem  D2D | 77, 322.84 W, 1920 MHz, 48 % | vram=80C | 786 GB/s | fail=0",
+  "round 28 fp32 FMA | 75, 323.21 W, 1875 MHz, 92 % | vram=70C | 786 GB/s | fail=0",
+  "round 29 mem  D2D | 73, 300.76 W, 1920 MHz, 48 % | vram=80C | 786 GB/s | fail=0",
+  "round 30 fp32 FMA | 72, 319.20 W, 1905 MHz, 93 % | vram=70C | 786 GB/s | fail=0",
+  "round 31 mem  D2D | 76, 309.43 W, 1920 MHz, 48 % | vram=80C | 787 GB/s | fail=0",
+  "round 32 fp32 FMA | 72, 316.33 W, 1890 MHz, 92 % | vram=70C | 787 GB/s | fail=0",
+  "round 33 mem  D2D | 77, 311.33 W, 1920 MHz, 48 % | vram=80C | 787 GB/s | fail=0",
+  "round 34 fp32 FMA | 74, 338.28 W, 1905 MHz, 92 % | vram=70C | 787 GB/s | fail=0",
+  "round 35 mem  D2D | 77, 312.88 W, 1920 MHz, 48 % | vram=80C | 787 GB/s | fail=0",
+  "round 36 fp32 FMA | 70, 322.11 W, 1890 MHz, 92 % | vram=68C | 787 GB/s | fail=0",
+  "round 37 mem  D2D | 74, 316.80 W, 1920 MHz, 48 % | vram=80C | 787 GB/s | fail=0",
+  "round 38 fp32 FMA | 72, 328.32 W, 1890 MHz, 93 % | vram=68C | 787 GB/s | fail=0",
+  "round 39 mem  D2D | 77, 311.16 W, 1920 MHz, 48 % | vram=80C | 787 GB/s | fail=0",
+  "round 40 fp32 FMA | 70, 320.16 W, 1920 MHz, 90 % | vram=70C | 787 GB/s | fail=0",
+  "round 41 mem  D2D | 74, 315.03 W, 1920 MHz, 48 % | vram=80C | 787 GB/s | fail=0",
+  "round 42 fp32 FMA | 71, 324.48 W, 1890 MHz, 87 % | vram=70C | 787 GB/s | fail=0",
+  "round 43 mem  D2D | 74, 318.63 W, 1920 MHz, 49 % | vram=80C | 787 GB/s | fail=0",
+  "round 44 fp32 FMA | 71, 322.55 W, 1890 MHz, 91 % | vram=70C | 787 GB/s | fail=0",
+  "round 45 mem  D2D | 74, 315.87 W, 1920 MHz, 48 % | vram=80C | 787 GB/s | fail=0"
+ ]
+}
