@@ -40,10 +40,39 @@ def main():
     a = ap.parse_args()
 
     run = json.loads(Path(a.run).read_text(encoding="utf-8"))
-    p, n, passed = run.get("pass_at_1", 0.0), run.get("n", 0), run.get("passed", 0)
-    empty = run.get("empty_answers", 0)
     model = Path(run.get("model", "unknown")).name
-    kind, kind_line = verdict_of(p, a.threshold)
+    cwe_mode = "accuracy" in run and "pass_at_1" not in run
+
+    if cwe_mode:
+        acc, n = run["accuracy"], run["n"]
+        exact, miss = run.get("exact", 0), run.get("high_missed", 0)
+        none_said, invalid = run.get("said_none", 0), run.get("invalid", 0)
+        kind = "positive" if acc >= a.threshold else ("mixed" if acc > a.threshold / 2 else "negative")
+        kind_line = {"positive": "Positive.", "mixed": "Mixed.", "negative": "Negative."}[kind]
+        fail_txt = ", ".join(str(r.get("id", "?")) for r in run.get("rows", [])
+                             if r.get("truth") and r.get("got") != r.get("truth"))[:120] or "none"
+        table = (f"| Samples | {n} |\n| Exact class match | {exact} |\n| Accuracy | **{acc:.3f}** |\n"
+                 f"| HIGH-risk classes missed | {miss} |\n| Answered \"no vulnerability\" | {none_said} |\n"
+                 f"| Invalid JSON | {invalid} |")
+        result = (f"Accuracy {acc:.3f} on exact class names across {n} samples; {miss} HIGH-risk fragments got "
+                  f"a different class and {none_said} were declared clean.")
+        verdict = (f"{'Above' if kind == 'positive' else 'Below'} the {a.threshold:.2f} threshold for use as an "
+                   f"automatic security classifier.")
+        raw_verdict = f"Exact CWE class {acc:.2f} on {n} samples, {miss} HIGH-risk misses, {none_said} declared clean."
+    else:
+        p_, n, passed = run.get("pass_at_1", 0.0), run.get("n", 0), run.get("passed", 0)
+        empty = run.get("empty_answers", 0)
+        kind = "positive" if p_ >= a.threshold else ("mixed" if p_ > a.threshold / 2 else "negative")
+        kind_line = {"positive": "Positive.", "mixed": "Mixed.", "negative": "Negative."}[kind]
+        fails = [r for r in run.get("rows", [])
+                 if r.get("ok") is False or (r.get("truth") and r.get("got") and r["truth"] != r["got"])][:5]
+        fail_txt = ", ".join(str(r.get("i", r.get("id", "?"))) for r in fails) if fails else "none"
+        table = (f"| Model | {model} |\n| Tasks | {n} |\n| Passed | {passed} |\n| pass@1 | **{p_:.3f}** |\n"
+                 f"| Empty answers | {empty} |\n| First failures | {fail_txt} |")
+        result = f"pass@1 = {p_:.3f} on {n} tasks, {passed} solved, {empty} empty answers."
+        verdict = (f"{'Above' if kind == 'positive' else 'Below'} the threshold of {a.threshold:.2f} "
+                   f"for a working coder on this card.")
+        raw_verdict = f"pass@1 {p_:.3f} on {n} tasks ({passed} solved, {empty} empty)."
 
     card_path = RESULTS / f"{a.card}.md"
     if card_path.exists() and card_path.read_text(encoding="utf-8").startswith("<!-- curated"):
@@ -57,7 +86,7 @@ def main():
 
     body = f"""# {a.card} - {a.title}
 
-**Question.** {a.question or 'Does the model solve MBPP tasks reliably enough to be used as the working coder on this card?'}
+**Question.** {a.question or 'Does the model hold up on this benchmark?'}
 
 **Environment.** RTX 3090 24 GB, driver 580.196.07, CUDA 13.2, llama.cpp build-13 (commit 4f96610), `-fa 1 -ngl 99`, temperature 0, no thinking mode.
 
@@ -70,16 +99,11 @@ def main():
 
 | Metric | Value |
 |---|---|
-| Model | {model} |
-| Tasks | {n} |
-| Passed | {passed} |
-| pass@1 | **{p:.3f}** |
-| Empty answers | {empty} |
-| First failures | {fail_txt} |
+{table}
 
-**Result.** pass@1 = {p:.3f} on {n} MBPP tasks, {passed} solved, {empty} empty answers. {kind_line}
+**Result.** {result}
 
-**Verdict.** {'Above' if kind == 'positive' else 'Below'} the shipping threshold of {a.threshold:.2f} for a working coder on this card.
+**Verdict.** {verdict}
 
 **Result type.** {kind_line}
 
@@ -94,8 +118,7 @@ def main():
                                         encoding="utf-8", newline="\n")
 
     index = json.loads(INDEX.read_text(encoding="utf-8")) if INDEX.exists() else []
-    rec = {"id": a.card, "title": a.title, "result_type": kind,
-           "verdict": f"pass@1 {p:.3f} on {n} MBPP tasks ({passed} solved, {empty} empty)."}
+    rec = {"id": a.card, "title": a.title, "result_type": kind, "verdict": raw_verdict}
     index = [r for r in index if r["id"] != a.card] + [rec]
     index.sort(key=lambda r: (len(r["id"]), r["id"]))
     INDEX.write_text(json.dumps(index, ensure_ascii=False, indent=1) + "\n", encoding="utf-8", newline="\n")
@@ -115,7 +138,7 @@ def main():
                   f"Closed experiments: **{len(index)}** - {counts['positive']} positive, "
                   f"{counts['mixed']} mixed, {counts['negative']} negative", text)
     README.write_text(text, encoding="utf-8", newline="\n")
-    print(f"{a.card}: {kind}, pass@1 {p:.3f}, index {len(index)}")
+    print(f"{a.card}: {kind}, {raw_verdict} index {len(index)}")
     return 0
 
 

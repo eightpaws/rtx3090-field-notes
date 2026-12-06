@@ -39,7 +39,7 @@ re-measured rather than inherited. The most useful single number: a 30B MoE deco
 | [3090-07](results/3090-07.md) | MBPP pass@1: Qwen2.5-32B, dense in 18.5 GiB | **Positive.** pass@1 0.775 on 40 MBPP tasks (31 solved, 0 empty). |
 | [3090-08](results/3090-08.md) | MBPP pass@1: Qwen3.8-27B IQ4, dense in 13.4 GiB | **Positive.** pass@1 0.825 on 40 MBPP tasks (33 solved, 0 empty). |
 | [3090-09](results/3090-09.md) | MBPP pass@1: Qwen4-35B-A3B IQ3 with 14 expert layers in RAM | **Positive.** pass@1 0.825 on 40 MBPP tasks (33 solved, 0 empty). |
-| [3090-10](results/3090-10.md) | CWE classification on SecurityEval: 30B MoE names the exact class 14% of the time | **Negative.** pass@1 0.000 on 121 MBPP tasks (0 solved, 0 empty). |
+| [3090-10](results/3090-10.md) | CWE classification on SecurityEval: 30B MoE names the exact class 14% of the time | **Negative.** Exact CWE class 0.14 on 121 samples, 4 HIGH-risk misses, 32 declared clean. |
 
 ## Limitations of this dataset
 

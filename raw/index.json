@@ -57,6 +57,6 @@
   "id": "3090-10",
   "title": "CWE classification on SecurityEval: 30B MoE names the exact class 14% of the time",
   "result_type": "negative",
-  "verdict": "pass@1 0.000 on 121 MBPP tasks (0 solved, 0 empty)."
+  "verdict": "Exact CWE class 0.14 on 121 samples, 4 HIGH-risk misses, 32 declared clean."
  }
 ]
