@@ -46,5 +46,11 @@
   "title": "MBPP pass@1: Qwen3.8-27B IQ4, dense in 13.4 GiB",
   "result_type": "positive",
   "verdict": "pass@1 0.825 on 40 MBPP tasks (33 solved, 0 empty)."
+ },
+ {
+  "id": "3090-09",
+  "title": "MBPP pass@1: Qwen4-35B-A3B IQ3 with 14 expert layers in RAM",
+  "result_type": "positive",
+  "verdict": "pass@1 0.825 on 40 MBPP tasks (33 solved, 0 empty)."
  }
 ]
