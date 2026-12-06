@@ -58,5 +58,17 @@
   "title": "CWE classification on SecurityEval: 30B MoE names the exact class 14% of the time",
   "result_type": "negative",
   "verdict": "Exact CWE class 0.14 on 121 samples, 4 HIGH-risk misses, 32 declared clean."
+ },
+ {
+  "id": "3090-11",
+  "title": "CWE classification: dense 27B reaches 0.314, twice the MoE at 0.14",
+  "result_type": "mixed",
+  "verdict": "Exact CWE class 0.31 on 121 samples, 1 HIGH-risk misses, 16 declared clean."
+ },
+ {
+  "id": "3090-12",
+  "title": "CWE classification: Qwen4-35B-A3B with expert offload leads at 0.372",
+  "result_type": "mixed",
+  "verdict": "Exact CWE class 0.37 on 121 samples, 1 HIGH-risk misses, 6 declared clean."
  }
 ]
