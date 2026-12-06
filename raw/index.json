@@ -28,5 +28,23 @@
   "title": "Forty-five rounds of memory and core load: temperature, clocks, errors",
   "result_type": "positive",
   "verdict": "45 rounds with zero mismatches, junction at 80 C, clocks at 1875-1920 MHz and power at 300-338 W."
+ },
+ {
+  "id": "3090-06",
+  "title": "MBPP pass@1: Qwen3-30B-A3B, MoE at 204 tok/s",
+  "result_type": "positive",
+  "verdict": "pass@1 0.750 on 40 MBPP tasks (30 solved, 0 empty)."
+ },
+ {
+  "id": "3090-07",
+  "title": "MBPP pass@1: Qwen2.5-32B, dense in 18.5 GiB",
+  "result_type": "positive",
+  "verdict": "pass@1 0.775 on 40 MBPP tasks (31 solved, 0 empty)."
+ },
+ {
+  "id": "3090-08",
+  "title": "MBPP pass@1: Qwen3.8-27B IQ4, dense in 13.4 GiB",
+  "result_type": "positive",
+  "verdict": "pass@1 0.825 on 40 MBPP tasks (33 solved, 0 empty)."
  }
 ]

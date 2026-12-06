@@ -4,7 +4,7 @@ Field notes from one **RTX 3090 24 GB** running inside a Proxmox VM on the same 
 until December 2026. Every number here was measured on the card, not copied from a project README. Negative results
 are published on purpose: they are the expensive part of anyone's time.
 
-Closed experiments: **5** - 3 positive, 1 mixed, 1 negative.
+Closed experiments: **8** - 6 positive, 1 mixed, 1 negative.
 
 ## Test rig
 
@@ -35,6 +35,9 @@ re-measured rather than inherited. The most useful single number: a 30B MoE deco
 | [3090-03](results/3090-03.md) | Host-to-device bandwidth for expert offload | **Mixed.** 12.2 GiB/s sustained while sysfs reports gen1 at idle |
 | [3090-04](results/3090-04.md) | Qwen4-35B-A3B UD-IQ4_XS on a 24 GB card | **Negative.** Published build is 29.8 GiB, not 20.5 GB |
 | [3090-05](results/3090-05.md) | 45 rounds of memory plus core load | **Positive.** Junction 80 C, 1920 MHz, zero mismatches |
+| [3090-06](results/3090-06.md) | MBPP pass@1: Qwen3-30B-A3B, MoE at 204 tok/s | **Positive.** pass@1 0.750 on 40 MBPP tasks (30 solved, 0 empty). |
+| [3090-07](results/3090-07.md) | MBPP pass@1: Qwen2.5-32B, dense in 18.5 GiB | **Positive.** pass@1 0.775 on 40 MBPP tasks (31 solved, 0 empty). |
+| [3090-08](results/3090-08.md) | MBPP pass@1: Qwen3.8-27B IQ4, dense in 13.4 GiB | **Positive.** pass@1 0.825 on 40 MBPP tasks (33 solved, 0 empty). |
 
 ## Limitations of this dataset
 
