@@ -51,8 +51,9 @@ def main():
         return 0
 
     rows = run.get("rows", [])
-    fails = [r for r in rows if not r.get("ok")][:5]
-    fail_txt = ", ".join(f"task {r['i']}" for r in fails) if fails else "none"
+    fails = [r for r in rows
+             if r.get("ok") is False or (r.get("truth") and r.get("got") and r["truth"] != r["got"])][:5]
+    fail_txt = ", ".join(str(r.get("i", r.get("id", "?"))) for r in fails) if fails else "none"
 
     body = f"""# {a.card} - {a.title}
 
