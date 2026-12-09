@@ -1,0 +1,49 @@
+{
+ "card": "3090-29",
+ "source": "run logs from the rig, answers removed where they are Russian",
+ "runs": {
+  "e2_code.json": {
+   "docs": 600,
+   "queries": 20,
+   "results": {
+    "dense": {
+     "hit1": 0.8,
+     "hit5": 0.9,
+     "n": 20
+    },
+    "bm25": {
+     "hit1": 0.35,
+     "hit5": 0.7,
+     "n": 20
+    }
+   },
+   "misses": {
+    "dense": [
+     0,
+     0
+    ],
+    "bm25": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  "e2_rerank.json": {
+   "dense20": {
+    "hit1": 0.8,
+    "hit5": 1.0,
+    "n": 20
+   },
+   "rerank": {
+    "hit1": 0.7,
+    "hit5": 0.9,
+    "n": 20
+   },
+   "sec": 3.2
+  }
+ }
+}

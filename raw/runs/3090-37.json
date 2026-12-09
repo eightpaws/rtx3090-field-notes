@@ -1,0 +1,25 @@
+{
+ "card": "3090-37",
+ "source": "run logs from the rig, answers removed where they are Russian",
+ "runs": {
+  "r4_16k.json": {
+   "clients": 4,
+   "wall_s": 19.4,
+   "p50_s": 19.3,
+   "p95_s": 19.3,
+   "prompt_tokens": [
+    14583,
+    13939,
+    14262,
+    14903
+   ],
+   "errors": [],
+   "answers": [
+    "",
+    "",
+    "",
+    ""
+   ]
+  }
+ }
+}

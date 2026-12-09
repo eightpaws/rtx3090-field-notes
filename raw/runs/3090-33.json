@@ -1,0 +1,51 @@
+{
+ "card": "3090-33",
+ "source": "run logs from the rig, answers removed where they are Russian",
+ "runs": {
+  "a8_batch.json": {
+   "rows": [
+    {
+     "round": 0,
+     "clients": 1,
+     "wall_s": 0.79,
+     "total_tokens": 128,
+     "tok_s": 162.9,
+     "p50_s": 0.78,
+     "p95_s": 0.78,
+     "errors": [],
+     "cached": [
+      171
+     ]
+    },
+    {
+     "round": 1,
+     "clients": 1,
+     "wall_s": 0.75,
+     "total_tokens": 128,
+     "tok_s": 170.4,
+     "p50_s": 0.75,
+     "p95_s": 0.75,
+     "errors": [],
+     "cached": [
+      171
+     ]
+    },
+    {
+     "round": 2,
+     "clients": 1,
+     "wall_s": 0.75,
+     "total_tokens": 128,
+     "tok_s": 170.6,
+     "p50_s": 0.75,
+     "p95_s": 0.75,
+     "errors": [],
+     "cached": [
+      171
+     ]
+    }
+   ],
+   "rss_start_mb": 1139,
+   "rss_end_mb": 1139
+  }
+ }
+}

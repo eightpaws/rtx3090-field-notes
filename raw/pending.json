@@ -1,86 +1,146 @@
 [
  {
-  "file": "3090-01.json",
-  "card": "3090-01",
-  "label": "published card, raw kept for reference",
+  "file": "cwe-gpt-oss-20b.json",
+  "card": "",
+  "label": "label was not in English",
   "timestamp": "",
+  "command": "",
   "excerpt": ""
  },
  {
-  "file": "3090-02.json",
-  "card": "3090-02",
-  "label": "published card, raw kept for reference",
+  "file": "cwe-qwen2.5-32b.json",
+  "card": "",
+  "label": "label was not in English",
   "timestamp": "",
+  "command": "",
   "excerpt": ""
  },
  {
-  "file": "3090-03.json",
-  "card": "3090-03",
-  "label": "published card, raw kept for reference",
+  "file": "cwe-qwen3-30b-a3b.json",
+  "card": "",
+  "label": "label was not in English",
   "timestamp": "",
+  "command": "",
   "excerpt": ""
  },
  {
-  "file": "3090-04.json",
-  "card": "3090-04",
-  "label": "published card, raw kept for reference",
+  "file": "cwe-qwen38-27b-iq4.json",
+  "card": "",
+  "label": "label was not in English",
   "timestamp": "",
+  "command": "",
   "excerpt": ""
  },
  {
-  "file": "3090-05.json",
-  "card": "3090-05",
-  "label": "published card, raw kept for reference",
+  "file": "cwe-qwen4-iq3.json",
+  "card": "",
+  "label": "label was not in English",
   "timestamp": "",
+  "command": "",
   "excerpt": ""
  },
  {
-  "file": "3090-06.json",
-  "card": "3090-06",
-  "label": "published card, raw kept for reference",
+  "file": "mbpp-gpt-oss-20b.json",
+  "card": "",
+  "label": "label was not in English",
   "timestamp": "",
+  "command": "",
   "excerpt": ""
  },
  {
-  "file": "3090-07.json",
-  "card": "3090-07",
-  "label": "published card, raw kept for reference",
+  "file": "mbpp-qwen2.5-32b.json",
+  "card": "",
+  "label": "label was not in English",
   "timestamp": "",
+  "command": "",
   "excerpt": ""
  },
  {
-  "file": "3090-08.json",
-  "card": "3090-08",
-  "label": "published card, raw kept for reference",
+  "file": "mbpp-qwen3-30b-a3b.json",
+  "card": "",
+  "label": "label was not in English",
   "timestamp": "",
+  "command": "",
   "excerpt": ""
  },
  {
-  "file": "3090-09.json",
-  "card": "3090-09",
-  "label": "published card, raw kept for reference",
+  "file": "mbpp-qwen38-27b-iq4.json",
+  "card": "",
+  "label": "label was not in English",
   "timestamp": "",
+  "command": "",
   "excerpt": ""
  },
  {
-  "file": "3090-10.json",
-  "card": "3090-10",
-  "label": "published card, raw kept for reference",
+  "file": "mbpp-qwen38-27b-n200.json",
+  "card": "",
+  "label": "label was not in English",
   "timestamp": "",
+  "command": "",
   "excerpt": ""
  },
  {
-  "file": "3090-11.json",
-  "card": "3090-11",
-  "label": "published card, raw kept for reference",
+  "file": "mbpp-qwen3coder30b.json",
+  "card": "",
+  "label": "label was not in English",
   "timestamp": "",
+  "command": "",
   "excerpt": ""
  },
  {
-  "file": "3090-12.json",
-  "card": "3090-12",
-  "label": "published card, raw kept for reference",
+  "file": "mbpp-qwen4-iq3.json",
+  "card": "",
+  "label": "label was not in English",
   "timestamp": "",
+  "command": "",
+  "excerpt": ""
+ },
+ {
+  "file": "mbpp-smoke.json",
+  "card": "",
+  "label": "label was not in English",
+  "timestamp": "",
+  "command": "",
+  "excerpt": ""
+ },
+ {
+  "file": "review-27b-n100.json",
+  "card": "",
+  "label": "label was not in English",
+  "timestamp": "",
+  "command": "",
+  "excerpt": ""
+ },
+ {
+  "file": "review-30b-n100.json",
+  "card": "",
+  "label": "label was not in English",
+  "timestamp": "",
+  "command": "",
+  "excerpt": ""
+ },
+ {
+  "file": "review-pilot.json",
+  "card": "",
+  "label": "label was not in English",
+  "timestamp": "",
+  "command": "",
+  "excerpt": ""
+ },
+ {
+  "file": "review-qwen38-27b.json",
+  "card": "",
+  "label": "label was not in English",
+  "timestamp": "",
+  "command": "",
+  "excerpt": ""
+ },
+ {
+  "file": "review-qwen4-iq3.json",
+  "card": "",
+  "label": "label was not in English",
+  "timestamp": "",
+  "command": "",
   "excerpt": ""
  }
 ]

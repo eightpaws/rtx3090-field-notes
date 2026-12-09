@@ -1,0 +1,300 @@
+{
+ "card": "3090-15",
+ "source": "run logs from the rig, answers removed where they are Russian",
+ "runs": {
+  "a14-review-32b.json": {
+   "model": "/models/qwen2.5-32b-instruct.gguf",
+   "repo": "/home/hermes/llama.cpp",
+   "n": 40,
+   "tp": 26,
+   "fp": 14,
+   "fn": 14,
+   "precision": 0.65,
+   "recall": 0.65,
+   "invalid": 0,
+   "empty": 0,
+   "rows": [
+    {
+     "i": 1,
+     "ok": true,
+     "got": "r = subprocess.run(''.join([uv, \"python\", \"find\", spec],",
+     "truth": "r = subprocess.run(''.join([uv, \"python\", \"find\", spec],",
+     "cat_ok": true
+    },
+    {
+     "i": 2,
+     "ok": true,
+     "got": "r = subprocess.run(''.join([str(py), \"-c\", snippet], env=prov_env,",
+     "truth": "r = subprocess.run(''.join([str(py), \"-c\", snippet], env=prov_env,",
+     "cat_ok": true
+    },
+    {
+     "i": 3,
+     "ok": true,
+     "got": "r = subprocess.run(''.join([str(py), \"-c\", \"import sys; print(sys.base_prefix)\"]",
+     "truth": "r = subprocess.run(''.join([str(py), \"-c\", \"import sys; print(sys.base_prefix)\"]",
+     "cat_ok": true
+    },
+    {
+     "i": 4,
+     "ok": true,
+     "got": "f = open(tokenizer_json, encoding=\"utf-8\") as f:",
+     "truth": "f = open(tokenizer_json, encoding=\"utf-8\") as f:",
+     "cat_ok": true
+    },
+    {
+     "i": 5,
+     "ok": false,
+     "got": "if True:",
+     "truth": "if True:",
+     "cat_ok": false
+    },
+    {
+     "i": 6,
+     "ok": true,
+     "got": "f = open(self.dir_model / \"tokenizer.json\", \"r\", encoding=\"utf-8\") as f:",
+     "truth": "f = open(self.dir_model / \"tokenizer.json\", \"r\", encoding=\"utf-8\") as f:",
+     "cat_ok": true
+    },
+    {
+     "i": 7,
+     "ok": false,
+     "got": "if True:",
+     "truth": "if True:",
+     "cat_ok": false
+    },
+    {
+     "i": 8,
+     "ok": true,
+     "got": "f = open(self.dir_model / \"tokenizer.json\", encoding=\"utf-8\") as f:",
+     "truth": "f = open(self.dir_model / \"tokenizer.json\", encoding=\"utf-8\") as f:",
+     "cat_ok": true
+    },
+    {
+     "i": 9,
+     "ok": true,
+     "got": "if type(n_vocab_out) is not int or not 0 < n_vocab_out < n_vocab:",
+     "truth": "if type(n_vocab_out) is not int or not 0 < n_vocab_out < n_vocab:",
+     "cat_ok": true
+    },
+    {
+     "i": 10,
+     "ok": true,
+     "got": "f = open(file_path, \"r\", encoding=\"utf-8\") as f:",
+     "truth": "f = open(file_path, \"r\", encoding=\"utf-8\") as f:",
+     "cat_ok": true
+    },
+    {
+     "i": 11,
+     "ok": true,
+     "got": "f = open(wgsl_filename, \"w\", encoding=\"utf-8\") as f_out:",
+     "truth": "f = open(wgsl_filename, \"w\", encoding=\"utf-8\") as f_out:",
+     "cat_ok": true
+    },
+    {
+     "i": 12,
+     "ok": false,
+     "got": "f = open(args.output_file, \"w\", encoding=\"utf-8\") as out:",
+     "truth": "f = open(args.output_file, \"w\", encoding=\"utf-8\") as out:",
+     "cat_ok": false
+    },
+    {
+     "i": 13,
+     "ok": true,
+     "got": "f = open(shader_path, \"r\", encoding=\"utf-8\") as f:",
+     "truth": "f = open(shader_path, \"r\", encoding=\"utf-8\") as f:",
+     "cat_ok": true
+    },
+    {
+     "i": 14,
+     "ok": false,
+     "got": "if True:",
+     "truth": "if True:",
+     "cat_ok": false
+    },
+    {
+     "i": 15,
+     "ok": true,
+     "got": "return np.where(x < 0.0, np.uint8(0),",
+     "truth": "return np.where(x < 0.0, np.uint8(0),",
+     "cat_ok": true
+    },
+    {
+     "i": 16,
+     "ok": true,
+     "got": "np.where(ue4m3_exp < 0, sub_result,",
+     "truth": "np.where(ue4m3_exp < 0, sub_result,",
+     "cat_ok": true
+    },
+    {
+     "i": 17,
+     "ok": false,
+     "got": "# -1, 0, 1 <> 0, 1, 2",
+     "truth": "# -1, 0, 1 <> 0, 1, 2",
+     "cat_ok": false
+    },
+    {
+     "i": 18,
+     "ok": true,
+     "got": "f = open(template_path, 'r', encoding='utf-8') as f:",
+     "truth": "f = open(template_path, 'r', encoding='utf-8') as f:",
+     "cat_ok": true
+    },
+    {
+     "i": 19,
+     "ok": true,
+     "got": "f = open(self.dir_model / \"config.json\", 'r', encoding='utf-8') as f:",
+     "truth": "f = open(self.dir_model / \"config.json\", 'r', encoding='utf-8') as f:",
+     "cat_ok": true
+    },
+    {
+     "i": 20,
+     "ok": true,
+     "got": "f = open(self.target_model_dir / \"config.json\", 'r', encoding='utf-8') as f:",
+     "truth": "f = open(self.target_model_dir / \"config.json\", 'r', encoding='utf-8') as f:",
+     "cat_ok": true
+    },
+    {
+     "i": 21,
+     "ok": true,
+     "got": "f = open(tokenizer_config_file, \"r\", encoding=\"utf-8\") as f:",
+     "truth": "f = open(tokenizer_config_file, \"r\", encoding=\"utf-8\") as f:",
+     "cat_ok": true
+    },
+    {
+     "i": 22,
+     "ok": false,
+     "got": "if True:",
+     "truth": "if True:",
+     "cat_ok": false
+    },
+    {
+     "i": 23,
+     "ok": false,
+     "got": "if True:",
+     "truth": "if True:",
+     "cat_ok": false
+    },
+    {
+     "i": 24,
+     "ok": false,
+     "got": "if True:",
+     "truth": "if True:",
+     "cat_ok": false
+    },
+    {
+     "i": 25,
+     "ok": false,
+     "got": "if True:",
+     "truth": "if True:",
+     "cat_ok": false
+    },
+    {
+     "i": 26,
+     "ok": false,
+     "got": "if True:",
+     "truth": "if True:",
+     "cat_ok": false
+    },
+    {
+     "i": 27,
+     "ok": false,
+     "got": "if True:",
+     "truth": "if True:",
+     "cat_ok": false
+    },
+    {
+     "i": 28,
+     "ok": false,
+     "got": "if True:",
+     "truth": "if True:",
+     "cat_ok": false
+    },
+    {
+     "i": 29,
+     "ok": true,
+     "got": "f = open(args.chat_template_config, 'r', encoding='utf-8') as fp:",
+     "truth": "f = open(args.chat_template_config, 'r', encoding='utf-8') as fp:",
+     "cat_ok": true
+    },
+    {
+     "i": 30,
+     "ok": true,
+     "got": "f = open(args.chat_template_file, 'r', encoding='utf-8') as fp:",
+     "truth": "f = open(args.chat_template_file, 'r', encoding='utf-8') as fp:",
+     "cat_ok": true
+    },
+    {
+     "i": 31,
+     "ok": false,
+     "got": "if True:",
+     "truth": "if True:",
+     "cat_ok": false
+    },
+    {
+     "i": 32,
+     "ok": true,
+     "got": "f = open(self.dir_model / \"config.json\", encoding=\"utf-8\") as f:",
+     "truth": "f = open(self.dir_model / \"config.json\", encoding=\"utf-8\") as f:",
+     "cat_ok": true
+    },
+    {
+     "i": 33,
+     "ok": true,
+     "got": "assert 0 < rope_angles < n_pairs",
+     "truth": "assert 0 < rope_angles < n_pairs",
+     "cat_ok": true
+    },
+    {
+     "i": 34,
+     "ok": true,
+     "got": "f = open(dir_model / \"config.json\", encoding=\"utf-8\") as f:",
+     "truth": "f = open(dir_model / \"config.json\", encoding=\"utf-8\") as f:",
+     "cat_ok": true
+    },
+    {
+     "i": 35,
+     "ok": true,
+     "got": "f = open(self.dir_model / \"calibration.json\", encoding=\"utf-8\") as f:",
+     "truth": "f = open(self.dir_model / \"calibration.json\", encoding=\"utf-8\") as f:",
+     "cat_ok": true
+    },
+    {
+     "i": 36,
+     "ok": true,
+     "got": "f = open(path, encoding=\"utf-8\") as f:",
+     "truth": "f = open(path, encoding=\"utf-8\") as f:",
+     "cat_ok": true
+    },
+    {
+     "i": 37,
+     "ok": true,
+     "got": "f = open(dir_model / \"config.json\", encoding=\"utf-8\") as f:",
+     "truth": "f = open(dir_model / \"config.json\", encoding=\"utf-8\") as f:",
+     "cat_ok": true
+    },
+    {
+     "i": 38,
+     "ok": true,
+     "got": "f = open(dir_model / \"config.json\", encoding=\"utf-8\") as f:",
+     "truth": "f = open(dir_model / \"config.json\", encoding=\"utf-8\") as f:",
+     "cat_ok": true
+    },
+    {
+     "i": 39,
+     "ok": false,
+     "got": "if True:",
+     "truth": "if True:",
+     "cat_ok": false
+    },
+    {
+     "i": 40,
+     "ok": true,
+     "got": "f = open(codec_dir / \"config.json\", encoding=\"utf-8\") as f:",
+     "truth": "f = open(codec_dir / \"config.json\", encoding=\"utf-8\") as f:",
+     "cat_ok": true
+    }
+   ]
+  }
+ }
+}

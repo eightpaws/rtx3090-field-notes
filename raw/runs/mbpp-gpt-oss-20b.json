@@ -1,0 +1,289 @@
+{
+ "model": "/srv/media/models-dl/gpt-oss-20b/gpt-oss-20b-MXFP4.gguf",
+ "n": 40,
+ "passed": 29,
+ "pass_at_1": 0.725,
+ "empty_answers": 0,
+ "rows": [
+  {
+   "i": 1,
+   "ok": true,
+   "empty": false,
+   "bytes": 3256,
+   "err": ""
+  },
+  {
+   "i": 2,
+   "ok": false,
+   "empty": false,
+   "bytes": 89,
+   "err": "Traceback (most recent call last):\n  File \"<string>\", line 8, in <module>\nAssertionError\n"
+  },
+  {
+   "i": 3,
+   "ok": true,
+   "empty": false,
+   "bytes": 288,
+   "err": ""
+  },
+  {
+   "i": 4,
+   "ok": true,
+   "empty": false,
+   "bytes": 84,
+   "err": ""
+  },
+  {
+   "i": 5,
+   "ok": true,
+   "empty": false,
+   "bytes": 375,
+   "err": ""
+  },
+  {
+   "i": 6,
+   "ok": true,
+   "empty": false,
+   "bytes": 99,
+   "err": ""
+  },
+  {
+   "i": 7,
+   "ok": false,
+   "empty": false,
+   "bytes": 73,
+   "err": "Traceback (most recent call last):\n  File \"<string>\", line 5, in <module>\n  File \"<string>\", line 3, in find_char_long\nNameError: name 're' is not defined. Did you forget to import 're'?\n"
+  },
+  {
+   "i": 8,
+   "ok": true,
+   "empty": false,
+   "bytes": 66,
+   "err": ""
+  },
+  {
+   "i": 9,
+   "ok": true,
+   "empty": false,
+   "bytes": 508,
+   "err": ""
+  },
+  {
+   "i": 10,
+   "ok": true,
+   "empty": false,
+   "bytes": 52,
+   "err": ""
+  },
+  {
+   "i": 11,
+   "ok": true,
+   "empty": false,
+   "bytes": 218,
+   "err": ""
+  },
+  {
+   "i": 12,
+   "ok": true,
+   "empty": false,
+   "bytes": 59,
+   "err": ""
+  },
+  {
+   "i": 13,
+   "ok": false,
+   "empty": false,
+   "bytes": 4256,
+   "err": "empty code or no asserts"
+  },
+  {
+   "i": 14,
+   "ok": true,
+   "empty": false,
+   "bytes": 52,
+   "err": ""
+  },
+  {
+   "i": 15,
+   "ok": false,
+   "empty": false,
+   "bytes": 115,
+   "err": "Traceback (most recent call last):\n  File \"<string>\", line 5, in <module>\n  File \"<string>\", line 3, in split_lowerstring\nNameError: name 're' is not defined. Did you forget to import 're'?\n"
+  },
+  {
+   "i": 16,
+   "ok": false,
+   "empty": false,
+   "bytes": 142,
+   "err": "Traceback (most recent call last):\n  File \"<string>\", line 7, in <module>\n  File \"<string>\", line 3, in text_lowercase_underscore\nNameError: name 're' is not defined. Did you forget to import 're'?\n"
+  },
+  {
+   "i": 17,
+   "ok": true,
+   "empty": false,
+   "bytes": 47,
+   "err": ""
+  },
+  {
+   "i": 18,
+   "ok": true,
+   "empty": false,
+   "bytes": 133,
+   "err": ""
+  },
+  {
+   "i": 19,
+   "ok": true,
+   "empty": false,
+   "bytes": 142,
+   "err": ""
+  },
+  {
+   "i": 20,
+   "ok": true,
+   "empty": false,
+   "bytes": 215,
+   "err": ""
+  },
+  {
+   "i": 21,
+   "ok": true,
+   "empty": false,
+   "bytes": 71,
+   "err": ""
+  },
+  {
+   "i": 22,
+   "ok": false,
+   "empty": false,
+   "bytes": 144,
+   "err": "Traceback (most recent call last):\n  File \"<string>\", line 11, in <module>\nAssertionError\n"
+  },
+  {
+   "i": 23,
+   "ok": true,
+   "empty": false,
+   "bytes": 86,
+   "err": ""
+  },
+  {
+   "i": 24,
+   "ok": true,
+   "empty": false,
+   "bytes": 51,
+   "err": ""
+  },
+  {
+   "i": 25,
+   "ok": true,
+   "empty": false,
+   "bytes": 262,
+   "err": ""
+  },
+  {
+   "i": 26,
+   "ok": false,
+   "empty": false,
+   "bytes": 131,
+   "err": "Traceback (most recent call last):\n  File \"<string>\", line 7, in <module>\nAssertionError\n"
+  },
+  {
+   "i": 27,
+   "ok": true,
+   "empty": false,
+   "bytes": 94,
+   "err": ""
+  },
+  {
+   "i": 28,
+   "ok": false,
+   "empty": false,
+   "bytes": 105,
+   "err": "Traceback (most recent call last):\n  File \"<string>\", line 7, in <module>\n  File \"<string>\", line 5, in binomial_Coeff\nNameError: name 'math' is not defined. Did you forget to import 'math'?\n"
+  },
+  {
+   "i": 29,
+   "ok": true,
+   "empty": false,
+   "bytes": 112,
+   "err": ""
+  },
+  {
+   "i": 30,
+   "ok": true,
+   "empty": false,
+   "bytes": 165,
+   "err": ""
+  },
+  {
+   "i": 31,
+   "ok": false,
+   "empty": false,
+   "bytes": 4022,
+   "err": "empty code or no asserts"
+  },
+  {
+   "i": 32,
+   "ok": true,
+   "empty": false,
+   "bytes": 650,
+   "err": ""
+  },
+  {
+   "i": 33,
+   "ok": true,
+   "empty": false,
+   "bytes": 99,
+   "err": ""
+  },
+  {
+   "i": 34,
+   "ok": true,
+   "empty": false,
+   "bytes": 150,
+   "err": ""
+  },
+  {
+   "i": 35,
+   "ok": false,
+   "empty": false,
+   "bytes": 5585,
+   "err": "empty code or no asserts"
+  },
+  {
+   "i": 36,
+   "ok": true,
+   "empty": false,
+   "bytes": 259,
+   "err": ""
+  },
+  {
+   "i": 37,
+   "ok": true,
+   "empty": false,
+   "bytes": 160,
+   "err": ""
+  },
+  {
+   "i": 38,
+   "ok": true,
+   "empty": false,
+   "bytes": 471,
+   "err": ""
+  },
+  {
+   "i": 39,
+   "ok": true,
+   "empty": false,
+   "bytes": 696,
+   "err": ""
+  },
+  {
+   "i": 40,
+   "ok": false,
+   "empty": false,
+   "bytes": 147,
+   "err": "eback (most recent call last):\n  File \"<string>\", line 2, in <module>\nImportError: cannot import name 'chain' from 'collections' (/usr/lib/python3.12/collections/__init__.py). Did you mean: '_chain'?\n"
+  }
+ ]
+}
