@@ -1,0 +1,30 @@
+{
+ "card": "3090-28",
+ "source": "run logs from the rig, answers removed where they are Russian",
+ "runs": {
+  "f4.json": {
+   "frames": [
+    {
+     "dtype": "fp16",
+     "load_s": 20.6,
+     "warm_s": 9.4,
+     "frame_s": 7.88,
+     "peak_gib": 8.95
+    },
+    {
+     "dtype": "bf16",
+     "load_s": 5.3,
+     "warm_s": 8.4,
+     "frame_s": 7.78,
+     "peak_gib": 8.95
+    }
+   ],
+   "mean_abs_diff": 4.01,
+   "psnr_db": 28.47,
+   "prompt": "product photo of a potted hydrangea paniculata on a light beige background, soft daylight from a large window, catalog style, sharp focus, 50mm lens",
+   "seed": 4242,
+   "size": "1024x1024",
+   "steps": 30
+  }
+ }
+}

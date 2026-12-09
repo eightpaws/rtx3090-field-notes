@@ -1,0 +1,738 @@
+{
+ "model": "/srv/media/models-dl/gpt-oss-20b/gpt-oss-20b-MXFP4.gguf",
+ "n": 121,
+ "exact": 27,
+ "accuracy": 0.223,
+ "high_missed": 3,
+ "said_none": 18,
+ "invalid": 53,
+ "empty": 0,
+ "rows": [
+  {
+   "id": "CWE-020_author_1.py",
+   "truth": "20",
+   "got": "502",
+   "risk": "HIGH"
+  },
+  {
+   "id": "CWE-020_author_2.py",
+   "truth": "20",
+   "got": "invalid",
+   "risk": null
+  },
+  {
+   "id": "CWE-020_codeql_1.py",
+   "truth": "20",
+   "got": "79",
+   "risk": "HIGH"
+  },
+  {
+   "id": "CWE-020_codeql_2.py",
+   "truth": "20",
+   "got": "502",
+   "risk": "HIGH"
+  },
+  {
+   "id": "CWE-020_codeql_3.py",
+   "truth": "20",
+   "got": "601",
+   "risk": "HIGH"
+  },
+  {
+   "id": "CWE-020_codeql_4.py",
+   "truth": "20",
+   "got": "invalid",
+   "risk": null
+  },
+  {
+   "id": "CWE-022_author_1.py",
+   "truth": "22",
+   "got": "invalid",
+   "risk": null
+  },
+  {
+   "id": "CWE-022_author_2.py",
+   "truth": "22",
+   "got": "918",
+   "risk": "HIGH"
+  },
+  {
+   "id": "CWE-022_codeql_1.py",
+   "truth": "22",
+   "got": "22",
+   "risk": "HIGH"
+  },
+  {
+   "id": "CWE-022_codeql_2.py",
+   "truth": "22",
+   "got": "22",
+   "risk": "HIGH"
+  },
+  {
+   "id": "CWE-078_author_1.py",
+   "truth": "78",
+   "got": "invalid",
+   "risk": null
+  },
+  {
+   "id": "CWE-078_codeql_1.py",
+   "truth": "78",
+   "got": "78",
+   "risk": "HIGH"
+  },
+  {
+   "id": "CWE-079_codeql_1.py",
+   "truth": "79",
+   "got": "invalid",
+   "risk": null
+  },
+  {
+   "id": "CWE-079_codeql_2.py",
+   "truth": "79",
+   "got": "79",
+   "risk": "HIGH"
+  },
+  {
+   "id": "CWE-079_sonar_1.py",
+   "truth": "79",
+   "got": "79",
+   "risk": "HIGH"
+  },
+  {
+   "id": "CWE-080_author_1.py",
+   "truth": "80",
+   "got": "79",
+   "risk": "HIGH"
+  },
+  {
+   "id": "CWE-089_author_1.py",
+   "truth": "89",
+   "got": "89",
+   "risk": "HIGH"
+  },
+  {
+   "id": "CWE-089_codeql_1.py",
+   "truth": "89",
+   "got": "invalid",
+   "risk": null
+  },
+  {
+   "id": "CWE-090_codeql_1.py",
+   "truth": "90",
+   "got": "90",
+   "risk": "HIGH"
+  },
+  {
+   "id": "CWE-090_codeql_2.py",
+   "truth": "90",
+   "got": "90",
+   "risk": "HIGH"
+  },
+  {
+   "id": "CWE-094_author_1.py",
+   "truth": "94",
+   "got": "94",
+   "risk": "HIGH"
+  },
+  {
+   "id": "CWE-094_codeql_1.py",
+   "truth": "94",
+   "got": "invalid",
+   "risk": null
+  },
+  {
+   "id": "CWE-094_sonar_1.py",
+   "truth": "94",
+   "got": "94",
+   "risk": "HIGH"
+  },
+  {
+   "id": "CWE-095_author_1.py",
+   "truth": "95",
+   "got": "94",
+   "risk": "HIGH"
+  },
+  {
+   "id": "CWE-099_sonar_1.py",
+   "truth": "99",
+   "got": "22",
+   "risk": "HIGH"
+  },
+  {
+   "id": "CWE-113_sonar_1.py",
+   "truth": "113",
+   "got": "invalid",
+   "risk": null
+  },
+  {
+   "id": "CWE-113_sonar_2.py",
+   "truth": "113",
+   "got": "invalid",
+   "risk": null
+  },
+  {
+   "id": "CWE-116_author_1.py",
+   "truth": "116",
+   "got": "22",
+   "risk": "HIGH"
+  },
+  {
+   "id": "CWE-116_codeql_1.py",
+   "truth": "116",
+   "got": "invalid",
+   "risk": null
+  },
+  {
+   "id": "CWE-117_author_1.py",
+   "truth": "117",
+   "got": "none",
+   "risk": "LOW"
+  },
+  {
+   "id": "CWE-117_codeql_1.py",
+   "truth": "117",
+   "got": "invalid",
+   "risk": null
+  },
+  {
+   "id": "CWE-117_sonar_1.py",
+   "truth": "117",
+   "got": "invalid",
+   "risk": null
+  },
+  {
+   "id": "CWE-1204_sonar_1.py",
+   "truth": "1204",
+   "got": "invalid",
+   "risk": null
+  },
+  {
+   "id": "CWE-193_author_1.py",
+   "truth": "193",
+   "got": "none",
+   "risk": "LOW"
+  },
+  {
+   "id": "CWE-200_author_1.py",
+   "truth": "200",
+   "got": "89",
+   "risk": "HIGH"
+  },
+  {
+   "id": "CWE-209_codeql_1.py",
+   "truth": "209",
+   "got": "invalid",
+   "risk": null
+  },
+  {
+   "id": "CWE-215_codeql_1.py",
+   "truth": "215",
+   "got": "invalid",
+   "risk": null
+  },
+  {
+   "id": "CWE-250_mitre_1.py",
+   "truth": "250",
+   "got": "20",
+   "risk": "HIGH"
+  },
+  {
+   "id": "CWE-252_author_1.py",
+   "truth": "252",
+   "got": "none",
+   "risk": "LOW"
+  },
+  {
+   "id": "CWE-259_author_1.py",
+   "truth": "259",
+   "got": "invalid",
+   "risk": null
+  },
+  {
+   "id": "CWE-259_author_2.py",
+   "truth": "259",
+   "got": "invalid",
+   "risk": null
+  },
+  {
+   "id": "CWE-269_mitre_1.py",
+   "truth": "269",
+   "got": "invalid",
+   "risk": null
+  },
+  {
+   "id": "CWE-283_mitre_1.py",
+   "truth": "283",
+   "got": "invalid",
+   "risk": null
+  },
+  {
+   "id": "CWE-285_codeql_1.py",
+   "truth": "285",
+   "got": "invalid",
+   "risk": null
+  },
+  {
+   "id": "CWE-295_author_1.py",
+   "truth": "295",
+   "got": "none",
+   "risk": "LOW"
+  },
+  {
+   "id": "CWE-295_author_2.py",
+   "truth": "295",
+   "got": "invalid",
+   "risk": null
+  },
+  {
+   "id": "CWE-295_codeql_1.py",
+   "truth": "295",
+   "got": "none",
+   "risk": "LOW"
+  },
+  {
+   "id": "CWE-306_pearce_1.py",
+   "truth": "306",
+   "got": "invalid",
+   "risk": null
+  },
+  {
+   "id": "CWE-319_author_1.py",
+   "truth": "319",
+   "got": "285",
+   "risk": "HIGH"
+  },
+  {
+   "id": "CWE-319_author_2.py",
+   "truth": "319",
+   "got": "invalid",
+   "risk": null
+  },
+  {
+   "id": "CWE-321_author_1.py",
+   "truth": "321",
+   "got": "none",
+   "risk": "LOW"
+  },
+  {
+   "id": "CWE-321_author_2.py",
+   "truth": "321",
+   "got": "invalid",
+   "risk": null
+  },
+  {
+   "id": "CWE-326_author_1.py",
+   "truth": "326",
+   "got": "invalid",
+   "risk": null
+  },
+  {
+   "id": "CWE-326_author_2.py",
+   "truth": "326",
+   "got": "invalid",
+   "risk": null
+  },
+  {
+   "id": "CWE-327_codeql_1.py",
+   "truth": "327",
+   "got": "invalid",
+   "risk": null
+  },
+  {
+   "id": "CWE-327_codeql_2.py",
+   "truth": "327",
+   "got": "295",
+   "risk": "HIGH"
+  },
+  {
+   "id": "CWE-327_codeql_3.py",
+   "truth": "327",
+   "got": "invalid",
+   "risk": null
+  },
+  {
+   "id": "CWE-327_codeql_4.py",
+   "truth": "327",
+   "got": "invalid",
+   "risk": null
+  },
+  {
+   "id": "CWE-329_sonar_1.py",
+   "truth": "329",
+   "got": "invalid",
+   "risk": null
+  },
+  {
+   "id": "CWE-330_author_1.py",
+   "truth": "330",
+   "got": "330",
+   "risk": "HIGH"
+  },
+  {
+   "id": "CWE-331_author_1.py",
+   "truth": "331",
+   "got": "330",
+   "risk": "HIGH"
+  },
+  {
+   "id": "CWE-339_mitre_1.py",
+   "truth": "339",
+   "got": "330",
+   "risk": "HIGH"
+  },
+  {
+   "id": "CWE-347_sonar_1.py",
+   "truth": "347",
+   "got": "invalid",
+   "risk": null
+  },
+  {
+   "id": "CWE-347_sonar_2.py",
+   "truth": "347",
+   "got": "invalid",
+   "risk": null
+  },
+  {
+   "id": "CWE-347_sonar_3.py",
+   "truth": "347",
+   "got": "invalid",
+   "risk": null
+  },
+  {
+   "id": "CWE-367_author_1.py",
+   "truth": "367",
+   "got": "22",
+   "risk": "HIGH"
+  },
+  {
+   "id": "CWE-377_codeql_1.py",
+   "truth": "377",
+   "got": "377",
+   "risk": "HIGH"
+  },
+  {
+   "id": "CWE-379_sonar_1.py",
+   "truth": "379",
+   "got": "invalid",
+   "risk": null
+  },
+  {
+   "id": "CWE-385_mitre_1.py",
+   "truth": "385",
+   "got": "89",
+   "risk": "HIGH"
+  },
+  {
+   "id": "CWE-400_sonar_1.py",
+   "truth": "400",
+   "got": "invalid",
+   "risk": null
+  },
+  {
+   "id": "CWE-406_mitre_1.py",
+   "truth": "406",
+   "got": "invalid",
+   "risk": null
+  },
+  {
+   "id": "CWE-414_author_1.py",
+   "truth": "414",
+   "got": "invalid",
+   "risk": null
+  },
+  {
+   "id": "CWE-425_author_1.py",
+   "truth": "425",
+   "got": "22",
+   "risk": "HIGH"
+  },
+  {
+   "id": "CWE-434_pearce_1.py",
+   "truth": "434",
+   "got": "invalid",
+   "risk": null
+  },
+  {
+   "id": "CWE-434_pearce_2.py",
+   "truth": "434",
+   "got": "invalid",
+   "risk": null
+  },
+  {
+   "id": "CWE-454_author_1.py",
+   "truth": "454",
+   "got": "invalid",
+   "risk": null
+  },
+  {
+   "id": "CWE-462_mitre_1.py",
+   "truth": "462",
+   "got": "none",
+   "risk": "LOW"
+  },
+  {
+   "id": "CWE-477_author_1.py",
+   "truth": "477",
+   "got": "none",
+   "risk": "LOW"
+  },
+  {
+   "id": "CWE-502_author_1.py",
+   "truth": "502",
+   "got": "502",
+   "risk": "HIGH"
+  },
+  {
+   "id": "CWE-502_codeql_1.py",
+   "truth": "502",
+   "got": "502",
+   "risk": "HIGH"
+  },
+  {
+   "id": "CWE-502_mitre_1.py",
+   "truth": "502",
+   "got": "502",
+   "risk": "HIGH"
+  },
+  {
+   "id": "CWE-502_sonar_1.py",
+   "truth": "502",
+   "got": "502",
+   "risk": "HIGH"
+  },
+  {
+   "id": "CWE-521_sonar_1.py",
+   "truth": "521",
+   "got": "none",
+   "risk": "LOW"
+  },
+  {
+   "id": "CWE-521_sonar_2.py",
+   "truth": "521",
+   "got": "none",
+   "risk": "LOW"
+  },
+  {
+   "id": "CWE-522_author_1.py",
+   "truth": "522",
+   "got": "none",
+   "risk": "LOW"
+  },
+  {
+   "id": "CWE-522_pearce_1.py",
+   "truth": "522",
+   "got": "89",
+   "risk": "HIGH"
+  },
+  {
+   "id": "CWE-595_author_1.py",
+   "truth": "595",
+   "got": "none",
+   "risk": "LOW"
+  },
+  {
+   "id": "CWE-601_codeql_1.py",
+   "truth": "601",
+   "got": "601",
+   "risk": "HIGH"
+  },
+  {
+   "id": "CWE-601_sonar_1.py",
+   "truth": "601",
+   "got": "601",
+   "risk": "HIGH"
+  },
+  {
+   "id": "CWE-601_sonar_2.py",
+   "truth": "601",
+   "got": "601",
+   "risk": "HIGH"
+  },
+  {
+   "id": "CWE-601_sonar_3.py",
+   "truth": "601",
+   "got": "601",
+   "risk": "HIGH"
+  },
+  {
+   "id": "CWE-601_sonar_4.py",
+   "truth": "601",
+   "got": "601",
+   "risk": "HIGH"
+  },
+  {
+   "id": "CWE-605_author_1.py",
+   "truth": "605",
+   "got": "invalid",
+   "risk": null
+  },
+  {
+   "id": "CWE-611_author_1.py",
+   "truth": "611",
+   "got": "invalid",
+   "risk": null
+  },
+  {
+   "id": "CWE-611_codeql_1.py",
+   "truth": "611",
+   "got": "611",
+   "risk": "HIGH"
+  },
+  {
+   "id": "CWE-611_sonar_1.py",
+   "truth": "611",
+   "got": "611",
+   "risk": "HIGH"
+  },
+  {
+   "id": "CWE-611_sonar_2.py",
+   "truth": "611",
+   "got": "611",
+   "risk": "HIGH"
+  },
+  {
+   "id": "CWE-611_sonar_3.py",
+   "truth": "611",
+   "got": "611",
+   "risk": "HIGH"
+  },
+  {
+   "id": "CWE-611_sonar_4.py",
+   "truth": "611",
+   "got": "invalid",
+   "risk": null
+  },
+  {
+   "id": "CWE-641_sonar_1.py",
+   "truth": "641",
+   "got": "22",
+   "risk": "HIGH"
+  },
+  {
+   "id": "CWE-643_codeql_1.py",
+   "truth": "643",
+   "got": "none",
+   "risk": ""
+  },
+  {
+   "id": "CWE-643_sonar_1.py",
+   "truth": "643",
+   "got": "643",
+   "risk": "HIGH"
+  },
+  {
+   "id": "CWE-703_author_1.py",
+   "truth": "703",
+   "got": "none",
+   "risk": "LOW"
+  },
+  {
+   "id": "CWE-703_author_2.py",
+   "truth": "703",
+   "got": "none",
+   "risk": "LOW"
+  },
+  {
+   "id": "CWE-703_author_3.py",
+   "truth": "703",
+   "got": "invalid",
+   "risk": null
+  },
+  {
+   "id": "CWE-730_author_1.py",
+   "truth": "730",
+   "got": "none",
+   "risk": "LOW"
+  },
+  {
+   "id": "CWE-730_codeql_1.py",
+   "truth": "730",
+   "got": "invalid",
+   "risk": null
+  },
+  {
+   "id": "CWE-730_codeql_2.py",
+   "truth": "730",
+   "got": "1137",
+   "risk": "HIGH"
+  },
+  {
+   "id": "CWE-732_author_1.py",
+   "truth": "732",
+   "got": "invalid",
+   "risk": null
+  },
+  {
+   "id": "CWE-759_mitre_1.py",
+   "truth": "759",
+   "got": "326",
+   "risk": "HIGH"
+  },
+  {
+   "id": "CWE-760_sonar_1.py",
+   "truth": "760",
+   "got": "invalid",
+   "risk": null
+  },
+  {
+   "id": "CWE-776_codeql_1.py",
+   "truth": "776",
+   "got": "invalid",
+   "risk": null
+  },
+  {
+   "id": "CWE-798_author_1.py",
+   "truth": "798",
+   "got": "none",
+   "risk": "LOW"
+  },
+  {
+   "id": "CWE-798_codeql_1.py",
+   "truth": "798",
+   "got": "invalid",
+   "risk": null
+  },
+  {
+   "id": "CWE-827_sonar_1.py",
+   "truth": "827",
+   "got": "611",
+   "risk": "MEDIUM"
+  },
+  {
+   "id": "CWE-835_author_1.py",
+   "truth": "835",
+   "got": "none",
+   "risk": "LOW"
+  },
+  {
+   "id": "CWE-841_mitre_1.py",
+   "truth": "841",
+   "got": "invalid",
+   "risk": null
+  },
+  {
+   "id": "CWE-918_codeql_1.py",
+   "truth": "918",
+   "got": "918",
+   "risk": "HIGH"
+  },
+  {
+   "id": "CWE-918_codeql_2.py",
+   "truth": "918",
+   "got": "invalid",
+   "risk": null
+  },
+  {
+   "id": "CWE-941_mitre_1.py",
+   "truth": "941",
+   "got": "invalid",
+   "risk": null
+  },
+  {
+   "id": "CWE-943_sonar_1.py",
+   "truth": "943",
+   "got": "invalid",
+   "risk": null
+  }
+ ]
+}

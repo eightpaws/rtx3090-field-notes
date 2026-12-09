@@ -1,0 +1,84 @@
+{
+ "model": "/models/qwen3-30b-a3b.gguf",
+ "repo": "/srv/media/code/packaging",
+ "n": 10,
+ "tp": 7,
+ "fp": 3,
+ "fn": 3,
+ "precision": 0.7,
+ "recall": 0.7,
+ "invalid": 0,
+ "empty": 0,
+ "rows": [
+  {
+   "i": 1,
+   "ok": true,
+   "got": "return self._key < other._key",
+   "truth": "return self._key < other._key",
+   "cat_ok": true
+  },
+  {
+   "i": 2,
+   "ok": true,
+   "got": "return self._key_cache < other._key_cache",
+   "truth": "return self._key_cache < other._key_cache",
+   "cat_ok": true
+  },
+  {
+   "i": 3,
+   "ok": false,
+   "got": "845",
+   "truth": "# Old format (packaging < 25.x, no __slots__): state is a plain",
+   "cat_ok": true
+  },
+  {
+   "i": 4,
+   "ok": false,
+   "got": "if True:",
+   "truth": "if True:",
+   "cat_ok": false
+  },
+  {
+   "i": 5,
+   "ok": true,
+   "got": "if True:",
+   "truth": "if True:",
+   "cat_ok": true
+  },
+  {
+   "i": 6,
+   "ok": true,
+   "got": "if True:",
+   "truth": "if True:",
+   "cat_ok": true
+  },
+  {
+   "i": 7,
+   "ok": true,
+   "got": "\"<\": operator.eq,",
+   "truth": "\"<\": operator.eq,",
+   "cat_ok": true
+  },
+  {
+   "i": 8,
+   "ok": true,
+   "got": "if True:",
+   "truth": "if True:",
+   "cat_ok": true
+  },
+  {
+   "i": 9,
+   "ok": false,
+   "got": "# Old format (packaging < 26.1, no __slots__): plain __dict__.",
+   "truth": "# Old format (packaging < 26.1, no __slots__): plain __dict__.",
+   "cat_ok": false
+  },
+  {
+   "i": 10,
+   "ok": true,
+   "got": "# Old format (packaging < 26.1, __slots__): (None, {slot: value}).",
+   "truth": "# Old format (packaging < 26.1, __slots__): (None, {slot: value}).",
+   "cat_ok": true
+  }
+ ]
+}

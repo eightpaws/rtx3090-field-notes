@@ -1,0 +1,90 @@
+{
+ "card": "3090-22",
+ "source": "run logs from the rig, answers removed where they are Russian",
+ "runs": {
+  "m1-result.json": {
+   "RealVisXL_V5": {
+    "load_s": 64.1,
+    "steps": 30,
+    "runs": [
+     {
+      "prompt": "product photo of a violet plant in a ceramic pot, clean whit",
+      "file": "/home/hermes/3090-runs/m1/RealVisXL_V5_1.png",
+      "sec": 9.51,
+      "vram_gb": 11.2,
+      "steps": 30
+     },
+     {
+      "prompt": "product photo of a hydrangea sapling with green leaves, whit",
+      "file": "/home/hermes/3090-runs/m1/RealVisXL_V5_2.png",
+      "sec": 8.09,
+      "vram_gb": 11.2,
+      "steps": 30
+     },
+     {
+      "prompt": "close-up product photo of a strawberry seedling in a peat po",
+      "file": "/home/hermes/3090-runs/m1/RealVisXL_V5_3.png",
+      "sec": 8.11,
+      "vram_gb": 11.2,
+      "steps": 30
+     },
+     {
+      "prompt": "product photo of a set of three hosta plants, white backgrou",
+      "file": "/home/hermes/3090-runs/m1/RealVisXL_V5_4.png",
+      "sec": 8.12,
+      "vram_gb": 11.2,
+      "steps": 30
+     },
+     {
+      "prompt": "product photo of a rose bush with red flowers in a pot, whit",
+      "file": "/home/hermes/3090-runs/m1/RealVisXL_V5_5.png",
+      "sec": 8.14,
+      "vram_gb": 11.2,
+      "steps": 30
+     }
+    ]
+   },
+   "DreamShaperXL_Turbo": {
+    "load_s": 34.3,
+    "steps": 8,
+    "runs": [
+     {
+      "prompt": "product photo of a violet plant in a ceramic pot, clean whit",
+      "file": "/home/hermes/3090-runs/m1/DreamShaperXL_Turbo_1.png",
+      "sec": 2.61,
+      "vram_gb": 11.2,
+      "steps": 8
+     },
+     {
+      "prompt": "product photo of a hydrangea sapling with green leaves, whit",
+      "file": "/home/hermes/3090-runs/m1/DreamShaperXL_Turbo_2.png",
+      "sec": 2.55,
+      "vram_gb": 11.2,
+      "steps": 8
+     },
+     {
+      "prompt": "close-up product photo of a strawberry seedling in a peat po",
+      "file": "/home/hermes/3090-runs/m1/DreamShaperXL_Turbo_3.png",
+      "sec": 2.56,
+      "vram_gb": 11.2,
+      "steps": 8
+     },
+     {
+      "prompt": "product photo of a set of three hosta plants, white backgrou",
+      "file": "/home/hermes/3090-runs/m1/DreamShaperXL_Turbo_4.png",
+      "sec": 2.56,
+      "vram_gb": 11.2,
+      "steps": 8
+     },
+     {
+      "prompt": "product photo of a rose bush with red flowers in a pot, whit",
+      "file": "/home/hermes/3090-runs/m1/DreamShaperXL_Turbo_5.png",
+      "sec": 2.56,
+      "vram_gb": 11.2,
+      "steps": 8
+     }
+    ]
+   }
+  }
+ }
+}

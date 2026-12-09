@@ -4,7 +4,7 @@ Field notes from one **RTX 3090 24 GB** running inside a Proxmox VM on the same 
 until December 2026. Every number here was measured on the card, not copied from a project README. Negative results
 are published on purpose: they are the expensive part of anyone's time.
 
-Closed experiments: **12** - 7 positive, 3 mixed, 2 negative.
+Closed experiments: **39** - 22 positive, 11 mixed, 5 negative, 1 with no measurable verdict.
 
 ## Test rig
 
@@ -30,18 +30,45 @@ re-measured rather than inherited. The most useful single number: a 30B MoE deco
 
 | Idea | What | Result |
 |---|---|---|
-| [3090-01](results/3090-01.md) | Baseline LLM throughput, seven models, GGUF 5-18 GiB | **Positive.** 30B MoE 204 tok/s, dense 32B 38.3, 7B 137.2 |
-| [3090-02](results/3090-02.md) | SDXL 1024 px, cuDNN enabled, bf16 | **Positive.** 7.54 s per image, 8.9 GiB peak |
-| [3090-03](results/3090-03.md) | Host-to-device bandwidth for expert offload | **Mixed.** 12.2 GiB/s sustained while sysfs reports gen1 at idle |
-| [3090-04](results/3090-04.md) | Qwen4-35B-A3B UD-IQ4_XS on a 24 GB card | **Negative.** Published build is 29.8 GiB, not 20.5 GB |
-| [3090-05](results/3090-05.md) | 45 rounds of memory plus core load | **Positive.** Junction 80 C, 1920 MHz, zero mismatches |
-| [3090-06](results/3090-06.md) | MBPP pass@1: Qwen3-30B-A3B, MoE at 204 tok/s | **Positive.** pass@1 0.750 on 40 MBPP tasks (30 solved, 0 empty). |
-| [3090-07](results/3090-07.md) | MBPP pass@1: Qwen2.5-32B, dense in 18.5 GiB | **Positive.** pass@1 0.775 on 40 MBPP tasks (31 solved, 0 empty). |
-| [3090-08](results/3090-08.md) | MBPP pass@1: Qwen3.8-27B IQ4, dense in 13.4 GiB | **Positive.** pass@1 0.825 on 40 MBPP tasks (33 solved, 0 empty). |
-| [3090-09](results/3090-09.md) | MBPP pass@1: Qwen4-35B-A3B IQ3 with 14 expert layers in RAM | **Positive.** pass@1 0.825 on 40 MBPP tasks (33 solved, 0 empty). |
-| [3090-10](results/3090-10.md) | CWE classification on SecurityEval: 30B MoE names the exact class 14% of the time | **Negative.** Exact CWE class 0.14 on 121 samples, 4 HIGH-risk misses, 32 declared clean. |
-| [3090-11](results/3090-11.md) | CWE classification: dense 27B reaches 0.314, twice the MoE at 0.14 | **Mixed.** Exact CWE class 0.31 on 121 samples, 1 HIGH-risk misses, 16 declared clean. |
-| [3090-12](results/3090-12.md) | CWE classification: Qwen4-35B-A3B with expert offload leads at 0.372 | **Mixed.** Exact CWE class 0.37 on 121 samples, 1 HIGH-risk misses, 6 declared clean. |
+| [3090-01](results/3090-01.md) | Baseline LLM throughput on a 24 GB card: seven models | **Positive.** On 24 GB the reason to pick a smaller model is gone: a 30B MoE is 2.5x faster than a 14B dense model and 5.3x faster than a dense 32B, because only about 3B weights are read per token. |
+| [3090-02](results/3090-02.md) | SDXL at 1024 px with cuDNN enabled | **Positive.** The resolution ceiling that shaped every product-image pipeline on the V100 no longer exists: 1024 px is the new default and the card keeps 15 GiB free for a refiner, ControlNet or a second model. |
+| [3090-03](results/3090-03.md) | Host-to-device bandwidth: the real ceiling for expert offload | **Mixed.** Treat 12.2 GiB/s as the offload budget. Any scheme that has to stream a gibibyte of weights per token cannot exceed roughly 12 tokens per second, so cached hot experts on the card beat streaming all of them. |
+| [3090-04](results/3090-04.md) | Qwen4-35B-A3B in 4 bits does not fit 24 GB | **Negative.** Negative for "fits in 24 GB at 4 bits". For this card the choices are UD-IQ3_XXS at 17.2 GiB, or IQ4_XS with `--n-cpu-moe`, which spends the 12.2 GiB/s link measured in 3090-03. |
+| [3090-05](results/3090-05.md) | Forty-five rounds of memory and core load: temperature, clocks, errors | **Positive.** The card is thermally healthy for sustained work at its stock power limit; memory traffic, not the FMA kernel, is what heats the junction (70 C versus 80 C on the same schedule). |
+| [3090-06](results/3090-06.md) | MBPP pass@1: Qwen3-30B-A3B, MoE at 204 tok/s | **Positive.** Above the shipping threshold of 0.60 for a working coder on this card. |
+| [3090-07](results/3090-07.md) | MBPP pass@1: Qwen2.5-32B, dense in 18.5 GiB | **Positive.** Above the shipping threshold of 0.60 for a working coder on this card. |
+| [3090-08](results/3090-08.md) | MBPP pass@1: Qwen3.8-27B IQ4, dense in 13.4 GiB | **Positive.** Above the shipping threshold of 0.60 for a working coder on this card. |
+| [3090-09](results/3090-09.md) | MBPP pass@1: Qwen4-35B-A3B IQ3 with 14 expert layers in RAM | **Positive.** Above the shipping threshold of 0.60 for a working coder on this card. |
+| [3090-10](results/3090-10.md) | CWE classification on SecurityEval: 30B MoE names the exact class 14% of the time | **Negative.** Below the 0.50 threshold for use as an automatic security classifier. |
+| [3090-11](results/3090-11.md) | CWE classification: dense 27B reaches 0.314, twice the MoE at 0.14 | **Mixed.** Below the 0.50 threshold for use as an automatic security classifier. |
+| [3090-12](results/3090-12.md) | CWE classification: Qwen4-35B-A3B with expert offload leads at 0.372 | **Mixed.** Below the 0.50 threshold for use as an automatic security classifier. |
+| [3090-13](results/3090-13.md) | Role substitution: 18 of 20 provocations refused after three prompt rules | **Positive.** Role holding is a prompt property, not a model property: three sentences buy ten points, and the one leak left is fixed by forbidding the echo of the rule text. |
+| [3090-14](results/3090-14.md) | Factual questions across five models: the Russian-tuned 12B wins at 96.7 % | **Positive.** On factual retrieval questions a Russian-tuned 12B beats a dense 32B, which is the same lesson as on the 4060 Ti: facts are a retrieval and formatting problem, not a parameter-count problem. |
+| [3090-15](results/3090-15.md) | Diff review: 0.65 precision and 0.65 recall on 40 real commits | **Mixed.** A 32B reviewer is twice as complete as the 7B measured on the V100 and still wrong about half the time: useful as a first pass that a human confirms, not as a gate. |
+| [3090-16](results/3090-16.md) | English text: both models reach 91.7 %, the MoE four times faster | **Positive.** The trade-off is language-independent: the MoE buys speed and pays in wrong answers, the dense model buys accuracy and pays in latency. |
+| [3090-17](results/3090-17.md) | SQL over a shop database: 15 of 20 queries right, and the errors are semantic | **Mixed.** SQL generation is at 75 % for both models: acceptable with a human reading the result, not enough for unattended analytics, and the fix is schema hints with example values, not a bigger model. |
+| [3090-18](results/3090-18.md) | Product descriptions: only one model holds both length and facts | **Positive.** The description task needs a 12B, not a 32B: the winner is chosen on constraint discipline, and the strict 400-700 rule punishes rich text as hard as ignoring the task. |
+| [3090-19](results/3090-19.md) | An 800-word SEO article in one pass: nobody delivers, the MoE comes closest | **Mixed.** Long-form text is a two-step job: plan and first pass on the MoE, then extend with the same context. Putting the largest model on it is the worst of the four options. |
+| [3090-20](results/3090-20.md) | JSON extraction: 100 % on a 32B and 98 % on a MoE that is four times faster | **Positive.** Structured extraction goes to the MoE: 98 % at 0.69 s is the right trade, and the single miss does not justify 2.3 extra seconds per card. |
+| [3090-21](results/3090-21.md) | Tool calling: three models at 25 of 25, the Russian-tuned one at 23 | **Positive.** Tool calling is not the hard part for current 14B and 30B models: the MoE at 25 of 25 in 0.71 s is the default for agent work. |
+| [3090-22](results/3090-22.md) | SDXL on the card: 8.4 s per frame, 11 of 24 GB used | **Positive.** The card is not the limit for image work: SDXL-class fills half the memory, which is why the same card can host a judge or a second model next to generation. |
+| [3090-23](results/3090-23.md) | Summarising wiki pages: a third of the numbers survive, and that is the format's fault | **Mixed.** Summaries for numbers need a different shape - a list of facts instead of a paragraph - and the choice of model matters less than the choice of format. |
+| [3090-24](results/3090-24.md) | Classifying 300 enquiries: the big dense model wins and keeps the win on a second set | **Positive.** Classification is the one task in this repository where the biggest model is measurably better and stable, which is why the demo pipeline routes enquiries to the 32B and generation to the MoE. |
+| [3090-25](results/3090-25.md) | Long context on 24 GB: only the 64k-tuned model holds 64k, and it is slow | **Mixed.** Long context on this card is a memory budget question with one working model, and the price is paid in prefill seconds, so an agent with big documents needs the 64k variant or a smaller context. |
+| [3090-26](results/3090-26.md) | Catalogue translation: the 32B is the only model that keeps Latin variety names | **Positive.** Translation goes to the 32B when variety names matter, and the corrected metric is the real finding: a text check written on raw strings measures punctuation, not quality. |
+| [3090-27](results/3090-27.md) | Document question answering: 39 of 40, and 80 refusals out of 80 | **Positive.** Document answers can go to the MoE: one question behind the 32B for a third of the time, and the refusal behaviour that matters is a property of the task, not the model. |
+| [3090-28](results/3090-28.md) | bf16 against fp16 in diffusion: 1 % of speed, a different picture | **Negative.** SDXL checkpoints stay on fp16 on this card: bf16 gives no speed and a different picture, so it is only for models published in bf16. |
+| [3090-29](results/3090-29.md) | Code search: dense vectors beat BM25 threefold, and the reranker hurts | **Positive.** The rule is by query type: rerank natural-language questions, never identifier lookups, where the cross-encoder actively destroys the exact match. |
+| [3090-30](results/3090-30.md) | An agent whose first tool call fails: no model retries without a rule | **Positive.** Agent error handling is an instruction, not a capability: models do not retry unless told, which means a missing rule looks exactly like a broken tool. |
+| [3090-31](results/3090-31.md) | fp8 on sm_86: not available at all | **Negative.** FP8 is closed on 24 GB Ampere: the hardware cannot do the matmul, so the promised memory and speed gains of fp8 builds do not exist here. |
+| [3090-32](results/3090-32.md) | INT4 Marlin and AWQ kernels: absent from torch, blocked on vLLM | **Unstated.** This is not a measurement, it is a dependency: the INT4 question moves to the vLLM card and cannot be closed on llama.cpp or plain torch. |
+| [3090-33](results/3090-33.md) | Eight clients on one 30B MoE: 2.4 times the throughput of one | **Positive.** One 24 GB card serves eight concurrent sessions of a 30B MoE, which is the real argument for the MoE over a dense 32B that would serve far fewer. |
+| [3090-34](results/3090-34.md) | Two sets instead of one: the spread between sets is larger than the gap between models | **Negative.** A card closes on two sets, not one, and the honest output of a tournament is the list of ranks that repeat rather than a single percentage. |
+| [3090-35](results/3090-35.md) | Four more models on the same tasks: one winner, two configuration failures | **Mixed.** JSON extraction now has two equal winners with different weights, and a zero in a table must be explained by its configuration before it is read as a result. |
+| [3090-36](results/3090-36.md) | Small models: 7 to 8B are enough for extraction, not for classification | **Positive.** Extraction and simple classification do not need a 30B: a 7B is within a few points, and a model's family matters more than its size for a labelling task. |
+| [3090-37](results/3090-37.md) | Four clients with 16k of context each: 19.3 seconds to first answer | **Mixed.** Four concurrent long-document sessions cost twenty seconds each: fine for a chat window with a spinner, not for a flow where a customer expects a second. |
+| [3090-38](results/3090-38.md) | Retrieval over the shop corpus: 94 % hit@1, typos barely matter | **Positive.** Search on this corpus is a solved layer, which is why every later tournament measures generation: the fragments arrive. |
+| [3090-39](results/3090-39.md) | The Python stack is still on CUDA 12 while llama.cpp already runs 13.2 | **Mixed.** Keep two llama.cpp builds and leave Python on CUDA 12: the migration is a project, not a step, and nothing in these measurements needs it. |
 
 ## Limitations of this dataset
 
@@ -55,6 +82,11 @@ Read this before quoting a number.
 - **Card, driver and engine are fixed.** Comparisons against other repositories are field comparisons, not
   controlled A/B tests.
 - **`Does not show` is part of the card.** Every card names what its numbers cannot support.
+- **Most tournaments are one set.** Card 3090-34 repeats four tasks on a second data set and shows that the spread
+  between sets can be larger than the gap between models, so only rankings that repeat twice are treated as results.
+- **Cards 3090-13 to 3090-39 were written on 09.12 from runs of 07-09.12.** Twelve tournament cards were moved back
+  to rework by the same review (L1, L2, L3, L6, L7, G5, H12, A14, I3, R2, R3, R4), which is why some of them carry
+  `Result type. Mixed.` and a re-run is queued rather than claimed.
 - **Quality is not measured yet.** Throughput cards say nothing about whether a model is good; the queue tracks
   those runs separately.
 

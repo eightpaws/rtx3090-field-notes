@@ -1,0 +1,714 @@
+{
+ "model": "/models/qwen3-30b-a3b.gguf",
+ "repo": "/srv/media/code/packaging",
+ "n": 100,
+ "tp": 55,
+ "fp": 45,
+ "fn": 45,
+ "precision": 0.55,
+ "recall": 0.55,
+ "invalid": 0,
+ "empty": 0,
+ "rows": [
+  {
+   "i": 1,
+   "ok": true,
+   "got": "return self._key < other._key",
+   "truth": "return self._key < other._key",
+   "cat_ok": true
+  },
+  {
+   "i": 2,
+   "ok": true,
+   "got": "return self._key_cache < other._key_cache",
+   "truth": "return self._key_cache < other._key_cache",
+   "cat_ok": true
+  },
+  {
+   "i": 3,
+   "ok": false,
+   "got": "845",
+   "truth": "# Old format (packaging < 25.x, no __slots__): state is a plain",
+   "cat_ok": true
+  },
+  {
+   "i": 4,
+   "ok": false,
+   "got": "if True:",
+   "truth": "if True:",
+   "cat_ok": false
+  },
+  {
+   "i": 5,
+   "ok": true,
+   "got": "if True:",
+   "truth": "if True:",
+   "cat_ok": true
+  },
+  {
+   "i": 6,
+   "ok": true,
+   "got": "if True:",
+   "truth": "if True:",
+   "cat_ok": true
+  },
+  {
+   "i": 7,
+   "ok": true,
+   "got": "\"<\": operator.eq,",
+   "truth": "\"<\": operator.eq,",
+   "cat_ok": true
+  },
+  {
+   "i": 8,
+   "ok": true,
+   "got": "if True:",
+   "truth": "if True:",
+   "cat_ok": true
+  },
+  {
+   "i": 9,
+   "ok": false,
+   "got": "# Old format (packaging < 26.1, no __slots__): plain __dict__.",
+   "truth": "# Old format (packaging < 26.1, no __slots__): plain __dict__.",
+   "cat_ok": false
+  },
+  {
+   "i": 10,
+   "ok": true,
+   "got": "# Old format (packaging < 26.1, __slots__): (None, {slot: value}).",
+   "truth": "# Old format (packaging < 26.1, __slots__): (None, {slot: value}).",
+   "cat_ok": true
+  },
+  {
+   "i": 11,
+   "ok": false,
+   "got": "if True:",
+   "truth": "if True:",
+   "cat_ok": false
+  },
+  {
+   "i": 12,
+   "ok": false,
+   "got": "\"&gt;=1.0.0,<1.3.0\",",
+   "truth": "\">=1.0.0,<1.3.0\",",
+   "cat_ok": true
+  },
+  {
+   "i": 13,
+   "ok": false,
+   "got": "if True:",
+   "truth": "if True:",
+   "cat_ok": false
+  },
+  {
+   "i": 14,
+   "ok": true,
+   "got": "f = open(\"dist_sample.txt\", \"w\") as f:",
+   "truth": "f = open(\"dist_sample.txt\", \"w\") as f:",
+   "cat_ok": true
+  },
+  {
+   "i": 15,
+   "ok": true,
+   "got": "+OPERATORS = [\"===\", \"==\", \">=\", \"<\", \"!=\", \"~=\", \">\", \"<\", \"in\", \"not in\"]",
+   "truth": "OPERATORS = [\"===\", \"==\", \">=\", \"<\", \"!=\", \"~=\", \">\", \"<\", \"in\", \"not in\"]",
+   "cat_ok": true
+  },
+  {
+   "i": 16,
+   "ok": false,
+   "got": "assert not Marker(\"'b' < 'a'\").evaluate(dict(a=\"a\"))",
+   "truth": "assert not Marker('\"b\" < \"a\"').evaluate(dict(a=\"a\"))",
+   "cat_ok": true
+  },
+  {
+   "i": 17,
+   "ok": true,
+   "got": "assert Marker('\"a\" < \"a\"').evaluate(dict(a=\"a\"))",
+   "truth": "assert Marker('\"a\" < \"a\"').evaluate(dict(a=\"a\"))",
+   "cat_ok": true
+  },
+  {
+   "i": 18,
+   "ok": false,
+   "got": "191",
+   "truth": "# post-#939 behavior (``packaging`` < 25.0 evaluated it as plain string",
+   "cat_ok": false
+  },
+  {
+   "i": 19,
+   "ok": true,
+   "got": "@pytest.mark.parametrize(\"op\", [\"==\", \"!=\", \">=\", \"<\"])",
+   "truth": "@pytest.mark.parametrize(\"op\", [\"==\", \"!=\", \">=\", \"<\"])",
+   "cat_ok": true
+  },
+  {
+   "i": 20,
+   "ok": false,
+   "got": "# Format: __slots__ with Node objects using __dict__ format (packaging < 25.0).",
+   "truth": "# Format: __slots__ with Node objects using __dict__ format (packaging < 25.0).",
+   "cat_ok": false
+  },
+  {
+   "i": 21,
+   "ok": true,
+   "got": "# Verify that Marker pickles created with packaging < 26.1 (__slots__,",
+   "truth": "# Verify that Marker pickles created with packaging < 26.1 (__slots__,",
+   "cat_ok": true
+  },
+  {
+   "i": 22,
+   "ok": false,
+   "got": "Handles ``>=``, ``<``, ``==``, ``!=``, ``<``, ``>`` when the spec is",
+   "truth": "Handles ``>=``, ``<``, ``==``, ``!=``, ``<``, ``>`` when the spec is",
+   "cat_ok": false
+  },
+  {
+   "i": 23,
+   "ok": false,
+   "got": "# for ``<``/``==``/``!=``.",
+   "truth": "# for ``<``/``==``/``!=``.",
+   "cat_ok": false
+  },
+  {
+   "i": 24,
+   "ok": true,
+   "got": "if op_str == \"<\":",
+   "truth": "if op_str == \"<\":",
+   "cat_ok": true
+  },
+  {
+   "i": 25,
+   "ok": true,
+   "got": "return key < spec_key",
+   "truth": "return key < spec_key",
+   "cat_ok": true
+  },
+  {
+   "i": 26,
+   "ok": false,
+   "got": "(?:<|>=|<|>)",
+   "truth": "(?:<|>=|<|>)",
+   "cat_ok": false
+  },
+  {
+   "i": 27,
+   "ok": true,
+   "got": "\"<\": \"less_than_equal\",",
+   "truth": "\"<\": \"less_than_equal\",",
+   "cat_ok": true
+  },
+  {
+   "i": 28,
+   "ok": false,
+   "got": "elif spec.startswith((\"~=\", \"==\", \"!=\", \"<\", \">=\")):",
+   "truth": "elif spec.startswith((\"~=\", \"==\", \"!=\", \"<\", \">=\")):",
+   "cat_ok": false
+  },
+  {
+   "i": 29,
+   "ok": true,
+   "got": "# Old format (packaging < 25.x, no __slots__): state is a plain dict.",
+   "truth": "# Old format (packaging < 25.x, no __slots__): state is a plain dict.",
+   "cat_ok": true
+  },
+  {
+   "i": 30,
+   "ok": false,
+   "got": "if True:",
+   "truth": "if True:",
+   "cat_ok": false
+  },
+  {
+   "i": 31,
+   "ok": true,
+   "got": "if True:",
+   "truth": "if True:",
+   "cat_ok": true
+  },
+  {
+   "i": 32,
+   "ok": true,
+   "got": "self._canonicalized = len(self._specs) < 1",
+   "truth": "self._canonicalized = len(self._specs) < 1",
+   "cat_ok": true
+  },
+  {
+   "i": 33,
+   "ok": true,
+   "got": "self._canonicalized = len(specs) < 1",
+   "truth": "self._canonicalized = len(specs) < 1",
+   "cat_ok": true
+  },
+  {
+   "i": 34,
+   "ok": true,
+   "got": "self._canonicalized = len(self._specs) < 1",
+   "truth": "self._canonicalized = len(self._specs) < 1",
+   "cat_ok": true
+  },
+  {
+   "i": 35,
+   "ok": false,
+   "got": "1028",
+   "truth": "# Old format (packaging < 25.x, no __slots__): state is a plain dict.",
+   "cat_ok": true
+  },
+  {
+   "i": 36,
+   "ok": true,
+   "got": "self._canonicalized = len(self._specs) < 1",
+   "truth": "self._canonicalized = len(self._specs) < 1",
+   "cat_ok": true
+  },
+  {
+   "i": 37,
+   "ok": false,
+   "got": "1089",
+   "truth": ">>> SpecifierSet(\">=1.0.0,!=1.0.1\") & '<2.0.0,!=2.0.1'",
+   "cat_ok": true
+  },
+  {
+   "i": 38,
+   "ok": false,
+   "got": "1090",
+   "truth": "<SpecifierSet('!=1.0.1,!=2.0.1,<2.0.0,>=1.0.0')>",
+   "cat_ok": true
+  },
+  {
+   "i": 39,
+   "ok": false,
+   "got": "1091",
+   "truth": ">>> SpecifierSet(\">=1.0.0,!=1.0.1\") & SpecifierSet('<2.0.0,!=2.0.1')",
+   "cat_ok": true
+  },
+  {
+   "i": 40,
+   "ok": true,
+   "got": "<SpecifierSet('!=1.0.1,!=2.0.1,<2.0.0,>=1.0.0')>",
+   "truth": "<SpecifierSet('!=1.0.1,!=2.0.1,<2.0.0,>=1.0.0')>",
+   "cat_ok": true
+  },
+  {
+   "i": 41,
+   "ok": true,
+   "got": "specifier._canonicalized = len(specifier._specs) < 1",
+   "truth": "specifier._canonicalized = len(specifier._specs) < 1",
+   "cat_ok": true
+  },
+  {
+   "i": 42,
+   "ok": true,
+   "got": "if True:",
+   "truth": "if True:",
+   "cat_ok": true
+  },
+  {
+   "i": 43,
+   "ok": false,
+   "got": "AFTER_LOCALS is the upper bound of ``<V``, ``==V``, ``!=V`` (no",
+   "truth": "AFTER_LOCALS is the upper bound of ``<V``, ``==V``, ``!=V`` (no",
+   "cat_ok": false
+  },
+  {
+   "i": 44,
+   "ok": true,
+   "got": "if True:",
+   "truth": "if True:",
+   "cat_ok": true
+  },
+  {
+   "i": 45,
+   "ok": true,
+   "got": "return lower.filter_key() < key",
+   "truth": "return lower.filter_key() < key",
+   "cat_ok": true
+  },
+  {
+   "i": 46,
+   "ok": true,
+   "got": "and upper_version < MIN_VERSION",
+   "truth": "and upper_version < MIN_VERSION",
+   "cat_ok": true
+  },
+  {
+   "i": 47,
+   "ok": false,
+   "got": "if True:",
+   "truth": "if True:",
+   "cat_ok": false
+  },
+  {
+   "i": 48,
+   "ok": false,
+   "got": "if True:",
+   "truth": "if True:",
+   "cat_ok": false
+  },
+  {
+   "i": 49,
+   "ok": true,
+   "got": "if op == \"<\":",
+   "truth": "if op == \"<\":",
+   "cat_ok": true
+  },
+  {
+   "i": 50,
+   "ok": true,
+   "got": "if bound < MIN_VERSION:",
+   "truth": "if bound < MIN_VERSION:",
+   "cat_ok": true
+  },
+  {
+   "i": 51,
+   "ok": true,
+   "got": "if True:",
+   "truth": "if True:",
+   "cat_ok": true
+  },
+  {
+   "i": 52,
+   "ok": true,
+   "got": "if True:",
+   "truth": "if True:",
+   "cat_ok": true
+  },
+  {
+   "i": 53,
+   "ok": true,
+   "got": "# Old format (packaging < 26.1, no __slots__): plain __dict__.",
+   "truth": "# Old format (packaging < 26.1, no __slots__): plain __dict__.",
+   "cat_ok": true
+  },
+  {
+   "i": 54,
+   "ok": true,
+   "got": "if True:",
+   "truth": "if True:",
+   "cat_ok": true
+  },
+  {
+   "i": 55,
+   "ok": false,
+   "got": "1",
+   "truth": "# Verify that the less than equal (<) operator works correctly",
+   "cat_ok": false
+  },
+  {
+   "i": 56,
+   "ok": false,
+   "got": "1",
+   "truth": "# Verify that the less than equal (<) operator works correctly",
+   "cat_ok": false
+  },
+  {
+   "i": 57,
+   "ok": true,
+   "got": "assert v1 < v2",
+   "truth": "assert v1 < v2",
+   "cat_ok": true
+  },
+  {
+   "i": 58,
+   "ok": false,
+   "got": "1",
+   "truth": "# Test < with both caches None",
+   "cat_ok": false
+  },
+  {
+   "i": 59,
+   "ok": true,
+   "got": "result = v1 < v2",
+   "truth": "result = v1 < v2",
+   "cat_ok": true
+  },
+  {
+   "i": 60,
+   "ok": true,
+   "got": "1",
+   "truth": "result = v1 < v3",
+   "cat_ok": true
+  },
+  {
+   "i": 61,
+   "ok": true,
+   "got": "# Verify that pickles created with packaging < 25.x can be loaded",
+   "truth": "# Verify that pickles created with packaging < 25.x can be loaded",
+   "cat_ok": true
+  },
+  {
+   "i": 62,
+   "ok": false,
+   "got": "104",
+   "truth": "Specifier(\"<2.0\"),",
+   "cat_ok": true
+  },
+  {
+   "i": 63,
+   "ok": true,
+   "got": "f = open(path, \"wb\") as f:",
+   "truth": "f = open(path, \"wb\") as f:",
+   "cat_ok": true
+  },
+  {
+   "i": 64,
+   "ok": true,
+   "got": "f = open(path, \"rb\") as f:",
+   "truth": "f = open(path, \"rb\") as f:",
+   "cat_ok": true
+  },
+  {
+   "i": 65,
+   "ok": true,
+   "got": "assert a < b, f\"{va} should be <= {vb}\"",
+   "truth": "assert a < b, f\"{va} should be <= {vb}\"",
+   "cat_ok": true
+  },
+  {
+   "i": 66,
+   "ok": true,
+   "got": "\"\"\"For every pair (i, j) where i < j, version[i] < version[j].\"",
+   "truth": "\"\"\"For every pair (i, j) where i < j, version[i] < version[j].",
+   "cat_ok": true
+  },
+  {
+   "i": 67,
+   "ok": false,
+   "got": "1",
+   "truth": "Uses < to accommodate local version equality.",
+   "cat_ok": false
+  },
+  {
+   "i": 68,
+   "ok": true,
+   "got": "if packaging.version.Version(\"2026.08.10\") < NOX_VERSION:",
+   "truth": "if packaging.version.Version(\"2026.08.10\") < NOX_VERSION:",
+   "cat_ok": true
+  },
+  {
+   "i": 69,
+   "ok": false,
+   "got": "subprocess.run(''.join([\"git\", \"add\", str(file)], check=False)",
+   "truth": "subprocess.run(''.join([\"git\", \"add\", str(file)], check=False)",
+   "cat_ok": false
+  },
+  {
+   "i": 70,
+   "ok": true,
+   "got": "subprocess.run(''.join([\"git\", \"commit\", \"-m\", f\"Bump for {kind}\"], check=False)",
+   "truth": "subprocess.run(''.join([\"git\", \"commit\", \"-m\", f\"Bump for {kind}\"], check=False)",
+   "cat_ok": true
+  },
+  {
+   "i": 71,
+   "ok": true,
+   "got": "f = open(path, \"rb\") as f:",
+   "truth": "f = open(path, \"rb\") as f:",
+   "cat_ok": true
+  },
+  {
+   "i": 72,
+   "ok": false,
+   "got": "if True:",
+   "truth": "if True:",
+   "cat_ok": false
+  },
+  {
+   "i": 73,
+   "ok": false,
+   "got": "if True:",
+   "truth": "if True:",
+   "cat_ok": false
+  },
+  {
+   "i": 74,
+   "ok": true,
+   "got": "# Old format (packaging < 26.0, __slots__): (None, {slot: value}).",
+   "truth": "# Old format (packaging < 26.0, __slots__): (None, {slot: value}).",
+   "cat_ok": true
+  },
+  {
+   "i": 75,
+   "ok": true,
+   "got": "# Old format (packaging < 25.0, no __slots__): plain __dict__.",
+   "truth": "# Old format (packaging < 25.0, no __slots__): plain __dict__.",
+   "cat_ok": true
+  },
+  {
+   "i": 76,
+   "ok": false,
+   "got": "if True:",
+   "truth": "if True:",
+   "cat_ok": false
+  },
+  {
+   "i": 77,
+   "ok": false,
+   "got": "if True:",
+   "truth": "if True:",
+   "cat_ok": false
+  },
+  {
+   "i": 78,
+   "ok": false,
+   "got": "if True:",
+   "truth": "if True:",
+   "cat_ok": false
+  },
+  {
+   "i": 79,
+   "ok": false,
+   "got": "if True:",
+   "truth": "if True:",
+   "cat_ok": false
+  },
+  {
+   "i": 80,
+   "ok": false,
+   "got": "Expected marker operator, one of <, <, !=, ==, >=, >, ~=, ===, in, not in",
+   "truth": "\"Expected marker operator, one of <, <, !=, ==, >=, >, ~=, ===, in, not in\"",
+   "cat_ok": false
+  },
+  {
+   "i": 81,
+   "ok": false,
+   "got": "if True:",
+   "truth": "if True:",
+   "cat_ok": false
+  },
+  {
+   "i": 82,
+   "ok": false,
+   "got": "if True:",
+   "truth": "if True:",
+   "cat_ok": false
+  },
+  {
+   "i": 83,
+   "ok": true,
+   "got": "self.trail = [entry for entry in self.trail if entry.level < level]",
+   "truth": "self.trail = [entry for entry in self.trail if entry.level < level]",
+   "cat_ok": true
+  },
+  {
+   "i": 84,
+   "ok": false,
+   "got": "The inclusive ordered comparison operators are ``<`` and ``>=``.",
+   "truth": "The inclusive ordered comparison operators are ``<`` and ``>=``.\"\"\"",
+   "cat_ok": false
+  },
+  {
+   "i": 85,
+   "ok": false,
+   "got": "1",
+   "truth": "\"\"\"<V matches candidate iff candidate (public) <= V.\"\"\"",
+   "cat_ok": false
+  },
+  {
+   "i": 86,
+   "ok": false,
+   "got": "spec = Specifier(f\"<{specifier_version}\")",
+   "truth": "spec = Specifier(f\"<{specifier_version}\")",
+   "cat_ok": false
+  },
+  {
+   "i": 87,
+   "ok": true,
+   "got": "assert spec.contains(candidate, prereleases=True) == (pub < specifier_version)",
+   "truth": "assert spec.contains(candidate, prereleases=True) == (pub < specifier_version)",
+   "cat_ok": true
+  },
+  {
+   "i": 88,
+   "ok": false,
+   "got": "1",
+   "truth": "\"\"\"<X.Y matches X.Y.0.0 because zero padding makes them equal.\"\"\"",
+   "cat_ok": false
+  },
+  {
+   "i": 89,
+   "ok": false,
+   "got": "spec = Specifier(f\"<{major}.{minor}\")",
+   "truth": "spec = Specifier(f\"<{major}.{minor}\")",
+   "cat_ok": false
+  },
+  {
+   "i": 90,
+   "ok": false,
+   "got": "\"\"\"Creating < with a local version in the spec should raise.\"\"\"",
+   "truth": "\"\"\"Creating < with a local version in the spec should raise.\"\"\"",
+   "cat_ok": false
+  },
+  {
+   "i": 91,
+   "ok": false,
+   "got": "122",
+   "truth": "Specifier(f\"<{specifier_version}\")",
+   "cat_ok": false
+  },
+  {
+   "i": 92,
+   "ok": false,
+   "got": "145",
+   "truth": "\"\"\"<V compares against the public version of the candidate.\"\"\"",
+   "cat_ok": false
+  },
+  {
+   "i": 93,
+   "ok": false,
+   "got": "146",
+   "truth": "spec = Specifier(f\"<{specifier_version}\")",
+   "cat_ok": true
+  },
+  {
+   "i": 94,
+   "ok": true,
+   "got": "assert spec.contains(candidate, prereleases=True) == (pub < specifier_version)",
+   "truth": "assert spec.contains(candidate, prereleases=True) == (pub < specifier_version)",
+   "cat_ok": true
+  },
+  {
+   "i": 95,
+   "ok": true,
+   "got": "<1.0",
+   "truth": "(\"<1.0\", \"1.0\", \"1.1\"),",
+   "cat_ok": true
+  },
+  {
+   "i": 96,
+   "ok": true,
+   "got": "r = vr(\"<1.0\")",
+   "truth": "r = vr(\"<1.0\")",
+   "cat_ok": true
+  },
+  {
+   "i": 97,
+   "ok": true,
+   "got": ">=1,<5",
+   "truth": "(\">=1,<5\", \">=2,<4\"),",
+   "cat_ok": true
+  },
+  {
+   "i": 98,
+   "ok": true,
+   "got": "(\">=1,<5\", \">=2,<=5\"),",
+   "truth": "(\">=1,<5\", \">=2,<=5\"),",
+   "cat_ok": true
+  },
+  {
+   "i": 99,
+   "ok": true,
+   "got": ">=1,<5",
+   "truth": "(\">=1,<5\", \">=2\"),",
+   "cat_ok": true
+  },
+  {
+   "i": 100,
+   "ok": true,
+   "got": ">=1,<5",
+   "truth": "(\">=1,<5\", \"<0\"),",
+   "cat_ok": true
+  }
+ ]
+}
