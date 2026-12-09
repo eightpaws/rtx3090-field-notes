@@ -117,5 +117,8 @@ lost in a scrollback buffer. The index gate refuses a raw file that is neither r
 
 - [v100-field-notes](https://github.com/eightpaws/v100-field-notes) - the same method on a Tesla V100 16 GB, 249
   closed experiments, including everything that Ampere made obsolete.
+- [rtx4060-field-notes](https://github.com/eightpaws/rtx4060-field-notes) - the same method on a 16 GB Ada card
+  running a shop RAG assistant: 37 experiments on retrieval, rerankers and a deterministic fact layer, with the
+  rig's own noise measured.
 
 Corrections are welcome: open an issue with the number you disagree with and the setup you measured it on.
