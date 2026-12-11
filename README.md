@@ -4,7 +4,7 @@ Field notes from one **RTX 3090 24 GB** running inside a Proxmox VM on the same 
 until December 2026. Every number here was measured on the card, not copied from a project README. Negative results
 are published on purpose: they are the expensive part of anyone's time.
 
-Closed experiments: **39** - 22 positive, 11 mixed, 5 negative, 1 with no measurable verdict.
+Closed experiments: **46** - 27 positive, 12 mixed, 6 negative, 1 with no measurable verdict.
 
 ## Test rig
 
@@ -69,6 +69,13 @@ re-measured rather than inherited. The most useful single number: a 30B MoE deco
 | [3090-37](results/3090-37.md) | Four clients with 16k of context each: 19.3 seconds to first answer | **Mixed.** Four concurrent long-document sessions cost twenty seconds each: fine for a chat window with a spinner, not for a flow where a customer expects a second. |
 | [3090-38](results/3090-38.md) | Retrieval over the shop corpus: 94 % hit@1, typos barely matter | **Positive.** Search on this corpus is a solved layer, which is why every later tournament measures generation: the fragments arrive. |
 | [3090-39](results/3090-39.md) | The Python stack is still on CUDA 12 while llama.cpp already runs 13.2 | **Mixed.** Keep two llama.cpp builds and leave Python on CUDA 12: the migration is a project, not a step, and nothing in these measurements needs it. |
+| [3090-40](results/3090-40.md) | Nineteen models on seven tasks: the best classifier is a 27B at 0.907, not the 32B | **Positive.** Route by task, not by size. The card's defaults from this table: 27B or gemma-3-12B for classification, gemma-3-12B for JSON, Qwen4 for descriptions, 27B for document questions, and a summary format that does not rely on prose if numbers matter. |
+| [3090-41](results/3090-41.md) | Long context in tokens: 49047 tokens in 16.8 s, and two models stop at 32768 | **Positive.** Size context budgets in tokens against the server ceiling, not in characters. On 24 GB the practical long-document ceiling is 49k for the four 12B to 35B models measured, 32k for the 32B and 14B, and prefill time, not memory, is what a user feels. |
+| [3090-42](results/3090-42.md) | Label OCR: without mmproj every image is HTTP 500, with it field accuracy 0.99 | **Positive.** A vision model is a working label reader on this card, and the failure mode to budget for is configuration, not accuracy: no mmproj is a hard 500 on every request. Unattended import wants the 30B, and the 8B is acceptable only with a human check on SKUs. |
+| [3090-43](results/3090-43.md) | Six steps with failing tools: 0 of 2 chains finish without a rule, 2 of 2 with it | **Positive.** Recovery is still an instruction, not a capability, and it does not decay over a longer chain. Any agent loop shipped on this card needs the retry rule in the system prompt, because the default behaviour is to give up at the first error and look like a broken tool. |
+| [3090-44](results/3090-44.md) | Four 16k requests with 256-token answers: 16.9 s wall, 14.4 s p95, zero empty replies | **Positive.** Four concurrent long-document chats fit on the card at about a quarter of a minute each, and the earlier zero was self-inflicted. Any reasoning model behind this server needs its answer budget set for the thinking block, or the client sees an empty string and blames the network. |
+| [3090-45](results/3090-45.md) | Reasoning models in a narrow harness: 0 of 300, and Qwen4 Q4_K_M against IQ3 | **Negative.** Do not put a reasoning model behind a harness that does not collect the trace: it reads as a broken model, and a bigger budget only makes the trace longer. Between the two Qwen4 builds, IQ3 is the better default on this card because it wins the two tasks the shop runs at volume, and Q4_K_M stays for description writing. |
+| [3090-46](results/3090-46.md) | Product descriptions: 18 of 20 for Qwen4 Q4_K_M, and the checker sets the ranking | **Mixed.** This task is a constraint exercise, not a writing exercise: pick the model that obeys the format, then fix style in the prompt. Qwen4 Q4_K_M is the pick at 18 of 20 and IQ3 is the fallback if the larger file does not fit. |
 
 ## Limitations of this dataset
 
