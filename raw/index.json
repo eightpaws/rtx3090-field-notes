@@ -232,5 +232,47 @@
   "title": "The Python stack is still on CUDA 12 while llama.cpp already runs 13.2",
   "result_type": "mixed",
   "verdict": "Keep two llama.cpp builds and leave Python on CUDA 12: the migration is a project, not a step, and nothing in these measurements needs it."
+ },
+ {
+  "id": "3090-40",
+  "title": "Nineteen models on seven tasks: the best classifier is a 27B at 0.907, not the 32B",
+  "result_type": "positive",
+  "verdict": "Route by task, not by size. The card's defaults from this table: 27B or gemma-3-12B for classification, gemma-3-12B for JSON, Qwen4 for descriptions, 27B for document questions, and a summary format that does not rely on prose if numbers matter."
+ },
+ {
+  "id": "3090-41",
+  "title": "Long context in tokens: 49047 tokens in 16.8 s, and two models stop at 32768",
+  "result_type": "positive",
+  "verdict": "Size context budgets in tokens against the server ceiling, not in characters. On 24 GB the practical long-document ceiling is 49k for the four 12B to 35B models measured, 32k for the 32B and 14B, and prefill time, not memory, is what a user feels."
+ },
+ {
+  "id": "3090-42",
+  "title": "Label OCR: without mmproj every image is HTTP 500, with it field accuracy 0.99",
+  "result_type": "positive",
+  "verdict": "A vision model is a working label reader on this card, and the failure mode to budget for is configuration, not accuracy: no mmproj is a hard 500 on every request. Unattended import wants the 30B, and the 8B is acceptable only with a human check on SKUs."
+ },
+ {
+  "id": "3090-43",
+  "title": "Six steps with failing tools: 0 of 2 chains finish without a rule, 2 of 2 with it",
+  "result_type": "positive",
+  "verdict": "Recovery is still an instruction, not a capability, and it does not decay over a longer chain. Any agent loop shipped on this card needs the retry rule in the system prompt, because the default behaviour is to give up at the first error and look like a broken tool."
+ },
+ {
+  "id": "3090-44",
+  "title": "Four 16k requests with 256-token answers: 16.9 s wall, 14.4 s p95, zero empty replies",
+  "result_type": "positive",
+  "verdict": "Four concurrent long-document chats fit on the card at about a quarter of a minute each, and the earlier zero was self-inflicted. Any reasoning model behind this server needs its answer budget set for the thinking block, or the client sees an empty string and blames the network."
+ },
+ {
+  "id": "3090-45",
+  "title": "Reasoning models in a narrow harness: 0 of 300, and Qwen4 Q4_K_M against IQ3",
+  "result_type": "negative",
+  "verdict": "Do not put a reasoning model behind a harness that does not collect the trace: it reads as a broken model, and a bigger budget only makes the trace longer. Between the two Qwen4 builds, IQ3 is the better default on this card because it wins the two tasks the shop runs at volume, and Q4_K_M stays for description writing."
+ },
+ {
+  "id": "3090-46",
+  "title": "Product descriptions: 18 of 20 for Qwen4 Q4_K_M, and the checker sets the ranking",
+  "result_type": "mixed",
+  "verdict": "This task is a constraint exercise, not a writing exercise: pick the model that obeys the format, then fix style in the prompt. Qwen4 Q4_K_M is the pick at 18 of 20 and IQ3 is the fallback if the larger file does not fit."
  }
 ]
