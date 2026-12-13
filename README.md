@@ -4,7 +4,7 @@ Field notes from one **RTX 3090 24 GB** running inside a Proxmox VM on the same 
 until December 2026. Every number here was measured on the card, not copied from a project README. Negative results
 are published on purpose: they are the expensive part of anyone's time.
 
-Closed experiments: **46** - 27 positive, 12 mixed, 6 negative, 1 with no measurable verdict.
+Closed experiments: **48** - 27 positive, 13 mixed, 7 negative, 1 with no measurable verdict.
 
 ## Test rig
 
@@ -76,6 +76,8 @@ re-measured rather than inherited. The most useful single number: a 30B MoE deco
 | [3090-44](results/3090-44.md) | Four 16k requests with 256-token answers: 16.9 s wall, 14.4 s p95, zero empty replies | **Positive.** Four concurrent long-document chats fit on the card at about a quarter of a minute each, and the earlier zero was self-inflicted. Any reasoning model behind this server needs its answer budget set for the thinking block, or the client sees an empty string and blames the network. |
 | [3090-45](results/3090-45.md) | Reasoning models in a narrow harness: 0 of 300, and Qwen4 Q4_K_M against IQ3 | **Negative.** Do not put a reasoning model behind a harness that does not collect the trace: it reads as a broken model, and a bigger budget only makes the trace longer. Between the two Qwen4 builds, IQ3 is the better default on this card because it wins the two tasks the shop runs at volume, and Q4_K_M stays for description writing. |
 | [3090-46](results/3090-46.md) | Product descriptions: 18 of 20 for Qwen4 Q4_K_M, and the checker sets the ranking | **Mixed.** This task is a constraint exercise, not a writing exercise: pick the model that obeys the format, then fix style in the prompt. Qwen4 Q4_K_M is the pick at 18 of 20 and IQ3 is the fallback if the larger file does not fit. |
+| [3090-C1](results/3090-C1.md) | Pass@1 on MBPP: five local builds at 100 tasks, and what 40 tasks hid | **Mixed.** Everything from 27B upwards lands within noise of everything else, and the same model scored 0.82 on 40 tasks and 0.71 on 200, so any pass@1 quoted on 40 tasks has to carry its interval. |
+| [3090-C2](results/3090-C2.md) | CWE classification: best local build names the right class 37 % of the time | **Negative.** At 37 % exact a local model is a triage aid, not a gate; the parser must tell a wrong number, an answer of none and unparsable output apart, because each fails differently. |
 
 ## Limitations of this dataset
 

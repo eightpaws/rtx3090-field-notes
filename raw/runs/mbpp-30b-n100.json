@@ -1,0 +1,709 @@
+{
+ "model": "/models/qwen3-30b-a3b.gguf",
+ "n": 100,
+ "passed": 78,
+ "pass_at_1": 0.78,
+ "empty_answers": 0,
+ "rows": [
+  {
+   "i": 1,
+   "ok": true,
+   "empty": false,
+   "bytes": 420,
+   "err": ""
+  },
+  {
+   "i": 2,
+   "ok": true,
+   "empty": false,
+   "bytes": 73,
+   "err": ""
+  },
+  {
+   "i": 3,
+   "ok": true,
+   "empty": false,
+   "bytes": 170,
+   "err": ""
+  },
+  {
+   "i": 4,
+   "ok": true,
+   "empty": false,
+   "bytes": 95,
+   "err": ""
+  },
+  {
+   "i": 5,
+   "ok": false,
+   "empty": false,
+   "bytes": 247,
+   "err": "Traceback (most recent call last):\n  File \"<string>\", line 15, in <module>\nAssertionError\n"
+  },
+  {
+   "i": 6,
+   "ok": true,
+   "empty": false,
+   "bytes": 84,
+   "err": ""
+  },
+  {
+   "i": 7,
+   "ok": true,
+   "empty": false,
+   "bytes": 87,
+   "err": ""
+  },
+  {
+   "i": 8,
+   "ok": true,
+   "empty": false,
+   "bytes": 70,
+   "err": ""
+  },
+  {
+   "i": 9,
+   "ok": true,
+   "empty": false,
+   "bytes": 128,
+   "err": ""
+  },
+  {
+   "i": 10,
+   "ok": true,
+   "empty": false,
+   "bytes": 52,
+   "err": ""
+  },
+  {
+   "i": 11,
+   "ok": true,
+   "empty": false,
+   "bytes": 238,
+   "err": ""
+  },
+  {
+   "i": 12,
+   "ok": true,
+   "empty": false,
+   "bytes": 90,
+   "err": ""
+  },
+  {
+   "i": 13,
+   "ok": false,
+   "empty": false,
+   "bytes": 100,
+   "err": "Traceback (most recent call last):\n  File \"<string>\", line 6, in <module>\nAssertionError\n"
+  },
+  {
+   "i": 14,
+   "ok": true,
+   "empty": false,
+   "bytes": 80,
+   "err": ""
+  },
+  {
+   "i": 15,
+   "ok": false,
+   "empty": false,
+   "bytes": 331,
+   "err": "Traceback (most recent call last):\n  File \"<string>\", line 17, in <module>\nAssertionError\n"
+  },
+  {
+   "i": 16,
+   "ok": false,
+   "empty": false,
+   "bytes": 183,
+   "err": "Traceback (most recent call last):\n  File \"<string>\", line 11, in <module>\nAssertionError\n"
+  },
+  {
+   "i": 17,
+   "ok": true,
+   "empty": false,
+   "bytes": 61,
+   "err": ""
+  },
+  {
+   "i": 18,
+   "ok": true,
+   "empty": false,
+   "bytes": 80,
+   "err": ""
+  },
+  {
+   "i": 19,
+   "ok": true,
+   "empty": false,
+   "bytes": 61,
+   "err": ""
+  },
+  {
+   "i": 20,
+   "ok": true,
+   "empty": false,
+   "bytes": 188,
+   "err": ""
+  },
+  {
+   "i": 21,
+   "ok": true,
+   "empty": false,
+   "bytes": 71,
+   "err": ""
+  },
+  {
+   "i": 22,
+   "ok": false,
+   "empty": false,
+   "bytes": 152,
+   "err": "Traceback (most recent call last):\n  File \"<string>\", line 11, in <module>\nAssertionError\n"
+  },
+  {
+   "i": 23,
+   "ok": true,
+   "empty": false,
+   "bytes": 95,
+   "err": ""
+  },
+  {
+   "i": 24,
+   "ok": true,
+   "empty": false,
+   "bytes": 61,
+   "err": ""
+  },
+  {
+   "i": 25,
+   "ok": true,
+   "empty": false,
+   "bytes": 223,
+   "err": ""
+  },
+  {
+   "i": 26,
+   "ok": false,
+   "empty": false,
+   "bytes": 126,
+   "err": "Traceback (most recent call last):\n  File \"<string>\", line 8, in <module>\nAssertionError\n"
+  },
+  {
+   "i": 27,
+   "ok": true,
+   "empty": false,
+   "bytes": 83,
+   "err": ""
+  },
+  {
+   "i": 28,
+   "ok": true,
+   "empty": false,
+   "bytes": 244,
+   "err": ""
+  },
+  {
+   "i": 29,
+   "ok": true,
+   "empty": false,
+   "bytes": 120,
+   "err": ""
+  },
+  {
+   "i": 30,
+   "ok": true,
+   "empty": false,
+   "bytes": 220,
+   "err": ""
+  },
+  {
+   "i": 31,
+   "ok": false,
+   "empty": false,
+   "bytes": 253,
+   "err": "Traceback (most recent call last):\n  File \"<string>\", line 12, in <module>\nAssertionError\n"
+  },
+  {
+   "i": 32,
+   "ok": true,
+   "empty": false,
+   "bytes": 265,
+   "err": ""
+  },
+  {
+   "i": 33,
+   "ok": false,
+   "empty": false,
+   "bytes": 47,
+   "err": "Traceback (most recent call last):\n  File \"<string>\", line 5, in <module>\nAssertionError\n"
+  },
+  {
+   "i": 34,
+   "ok": true,
+   "empty": false,
+   "bytes": 128,
+   "err": ""
+  },
+  {
+   "i": 35,
+   "ok": false,
+   "empty": false,
+   "bytes": 63,
+   "err": "Traceback (most recent call last):\n  File \"<string>\", line 5, in <module>\nAssertionError\n"
+  },
+  {
+   "i": 36,
+   "ok": true,
+   "empty": false,
+   "bytes": 227,
+   "err": ""
+  },
+  {
+   "i": 37,
+   "ok": true,
+   "empty": false,
+   "bytes": 164,
+   "err": ""
+  },
+  {
+   "i": 38,
+   "ok": true,
+   "empty": false,
+   "bytes": 202,
+   "err": ""
+  },
+  {
+   "i": 39,
+   "ok": false,
+   "empty": false,
+   "bytes": 571,
+   "err": "Traceback (most recent call last):\n  File \"<string>\", line 22, in <module>\nAssertionError\n"
+  },
+  {
+   "i": 40,
+   "ok": true,
+   "empty": false,
+   "bytes": 143,
+   "err": ""
+  },
+  {
+   "i": 41,
+   "ok": true,
+   "empty": false,
+   "bytes": 79,
+   "err": ""
+  },
+  {
+   "i": 42,
+   "ok": false,
+   "empty": false,
+   "bytes": 229,
+   "err": "Traceback (most recent call last):\n  File \"<string>\", line 12, in <module>\nAssertionError\n"
+  },
+  {
+   "i": 43,
+   "ok": false,
+   "empty": false,
+   "bytes": 183,
+   "err": "Traceback (most recent call last):\n  File \"<string>\", line 12, in <module>\nAssertionError\n"
+  },
+  {
+   "i": 44,
+   "ok": false,
+   "empty": false,
+   "bytes": 176,
+   "err": "Traceback (most recent call last):\n  File \"<string>\", line 12, in <module>\nAssertionError\n"
+  },
+  {
+   "i": 45,
+   "ok": true,
+   "empty": false,
+   "bytes": 117,
+   "err": ""
+  },
+  {
+   "i": 46,
+   "ok": true,
+   "empty": false,
+   "bytes": 60,
+   "err": ""
+  },
+  {
+   "i": 47,
+   "ok": true,
+   "empty": false,
+   "bytes": 176,
+   "err": ""
+  },
+  {
+   "i": 48,
+   "ok": false,
+   "empty": false,
+   "bytes": 76,
+   "err": "Traceback (most recent call last):\n  File \"<string>\", line 6, in <module>\nAssertionError\n"
+  },
+  {
+   "i": 49,
+   "ok": true,
+   "empty": false,
+   "bytes": 81,
+   "err": ""
+  },
+  {
+   "i": 50,
+   "ok": false,
+   "empty": false,
+   "bytes": 67,
+   "err": "Traceback (most recent call last):\n  File \"<string>\", line 5, in <module>\nAssertionError\n"
+  },
+  {
+   "i": 51,
+   "ok": true,
+   "empty": false,
+   "bytes": 54,
+   "err": ""
+  },
+  {
+   "i": 52,
+   "ok": true,
+   "empty": false,
+   "bytes": 62,
+   "err": ""
+  },
+  {
+   "i": 53,
+   "ok": true,
+   "empty": false,
+   "bytes": 75,
+   "err": ""
+  },
+  {
+   "i": 54,
+   "ok": true,
+   "empty": false,
+   "bytes": 287,
+   "err": ""
+  },
+  {
+   "i": 55,
+   "ok": false,
+   "empty": false,
+   "bytes": 49,
+   "err": "Traceback (most recent call last):\n  File \"<string>\", line 5, in <module>\nAssertionError\n"
+  },
+  {
+   "i": 56,
+   "ok": true,
+   "empty": false,
+   "bytes": 91,
+   "err": ""
+  },
+  {
+   "i": 57,
+   "ok": true,
+   "empty": false,
+   "bytes": 114,
+   "err": ""
+  },
+  {
+   "i": 58,
+   "ok": true,
+   "empty": false,
+   "bytes": 48,
+   "err": ""
+  },
+  {
+   "i": 59,
+   "ok": true,
+   "empty": false,
+   "bytes": 47,
+   "err": ""
+  },
+  {
+   "i": 60,
+   "ok": false,
+   "empty": false,
+   "bytes": 318,
+   "err": "Traceback (most recent call last):\n  File \"<string>\", line 15, in <module>\nAssertionError\n"
+  },
+  {
+   "i": 61,
+   "ok": true,
+   "empty": false,
+   "bytes": 236,
+   "err": ""
+  },
+  {
+   "i": 62,
+   "ok": true,
+   "empty": false,
+   "bytes": 42,
+   "err": ""
+  },
+  {
+   "i": 63,
+   "ok": true,
+   "empty": false,
+   "bytes": 85,
+   "err": ""
+  },
+  {
+   "i": 64,
+   "ok": true,
+   "empty": false,
+   "bytes": 66,
+   "err": ""
+  },
+  {
+   "i": 65,
+   "ok": true,
+   "empty": false,
+   "bytes": 201,
+   "err": ""
+  },
+  {
+   "i": 66,
+   "ok": true,
+   "empty": false,
+   "bytes": 59,
+   "err": ""
+  },
+  {
+   "i": 67,
+   "ok": true,
+   "empty": false,
+   "bytes": 301,
+   "err": ""
+  },
+  {
+   "i": 68,
+   "ok": true,
+   "empty": false,
+   "bytes": 152,
+   "err": ""
+  },
+  {
+   "i": 69,
+   "ok": true,
+   "empty": false,
+   "bytes": 198,
+   "err": ""
+  },
+  {
+   "i": 70,
+   "ok": false,
+   "empty": false,
+   "bytes": 188,
+   "err": "Traceback (most recent call last):\n  File \"<string>\", line 9, in <module>\nAssertionError\n"
+  },
+  {
+   "i": 71,
+   "ok": true,
+   "empty": false,
+   "bytes": 402,
+   "err": ""
+  },
+  {
+   "i": 72,
+   "ok": true,
+   "empty": false,
+   "bytes": 134,
+   "err": ""
+  },
+  {
+   "i": 73,
+   "ok": true,
+   "empty": false,
+   "bytes": 81,
+   "err": ""
+  },
+  {
+   "i": 74,
+   "ok": true,
+   "empty": false,
+   "bytes": 481,
+   "err": ""
+  },
+  {
+   "i": 75,
+   "ok": true,
+   "empty": false,
+   "bytes": 87,
+   "err": ""
+  },
+  {
+   "i": 76,
+   "ok": true,
+   "empty": false,
+   "bytes": 98,
+   "err": ""
+  },
+  {
+   "i": 77,
+   "ok": false,
+   "empty": false,
+   "bytes": 228,
+   "err": "Traceback (most recent call last):\n  File \"<string>\", line 13, in <module>\nAssertionError\n"
+  },
+  {
+   "i": 78,
+   "ok": true,
+   "empty": false,
+   "bytes": 110,
+   "err": ""
+  },
+  {
+   "i": 79,
+   "ok": true,
+   "empty": false,
+   "bytes": 49,
+   "err": ""
+  },
+  {
+   "i": 80,
+   "ok": true,
+   "empty": false,
+   "bytes": 65,
+   "err": ""
+  },
+  {
+   "i": 81,
+   "ok": false,
+   "empty": false,
+   "bytes": 91,
+   "err": "Traceback (most recent call last):\n  File \"<string>\", line 5, in <module>\n  File \"<string>\", line 3, in zip_tuples\nIndexError: tuple index out of range\n"
+  },
+  {
+   "i": 82,
+   "ok": true,
+   "empty": false,
+   "bytes": 93,
+   "err": ""
+  },
+  {
+   "i": 83,
+   "ok": false,
+   "empty": false,
+   "bytes": 55,
+   "err": "Traceback (most recent call last):\n  File \"<string>\", line 5, in <module>\nAssertionError\n"
+  },
+  {
+   "i": 84,
+   "ok": true,
+   "empty": false,
+   "bytes": 123,
+   "err": ""
+  },
+  {
+   "i": 85,
+   "ok": true,
+   "empty": false,
+   "bytes": 84,
+   "err": ""
+  },
+  {
+   "i": 86,
+   "ok": true,
+   "empty": false,
+   "bytes": 78,
+   "err": ""
+  },
+  {
+   "i": 87,
+   "ok": false,
+   "empty": false,
+   "bytes": 67,
+   "err": "Traceback (most recent call last):\n  File \"<string>\", line 5, in <module>\nAssertionError\n"
+  },
+  {
+   "i": 88,
+   "ok": true,
+   "empty": false,
+   "bytes": 111,
+   "err": ""
+  },
+  {
+   "i": 89,
+   "ok": true,
+   "empty": false,
+   "bytes": 36,
+   "err": ""
+  },
+  {
+   "i": 90,
+   "ok": true,
+   "empty": false,
+   "bytes": 63,
+   "err": ""
+  },
+  {
+   "i": 91,
+   "ok": true,
+   "empty": false,
+   "bytes": 73,
+   "err": ""
+  },
+  {
+   "i": 92,
+   "ok": true,
+   "empty": false,
+   "bytes": 180,
+   "err": ""
+  },
+  {
+   "i": 93,
+   "ok": true,
+   "empty": false,
+   "bytes": 48,
+   "err": ""
+  },
+  {
+   "i": 94,
+   "ok": true,
+   "empty": false,
+   "bytes": 72,
+   "err": ""
+  },
+  {
+   "i": 95,
+   "ok": true,
+   "empty": false,
+   "bytes": 65,
+   "err": ""
+  },
+  {
+   "i": 96,
+   "ok": true,
+   "empty": false,
+   "bytes": 136,
+   "err": ""
+  },
+  {
+   "i": 97,
+   "ok": true,
+   "empty": false,
+   "bytes": 164,
+   "err": ""
+  },
+  {
+   "i": 98,
+   "ok": true,
+   "empty": false,
+   "bytes": 123,
+   "err": ""
+  },
+  {
+   "i": 99,
+   "ok": true,
+   "empty": false,
+   "bytes": 47,
+   "err": ""
+  },
+  {
+   "i": 100,
+   "ok": true,
+   "empty": false,
+   "bytes": 202,
+   "err": ""
+  }
+ ]
+}
