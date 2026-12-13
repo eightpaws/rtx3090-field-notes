@@ -1,0 +1,9 @@
+{
+ "model": "/models/qwen2.5-coder-14b.gguf",
+ "task": "l7",
+ "n": 40,
+ "ok": 37,
+ "answer": "18/20",
+ "refuse": "19/20",
+ "sec": 0.7
+}

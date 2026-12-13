@@ -1,0 +1,26 @@
+{
+ "model": "qwen2.5-14b-instruct",
+ "sizes": [
+  32768,
+  49152
+ ],
+ "server_ctx": 32768,
+ "kv": "q8_0",
+ "best_tokens": 32174,
+ "rows": [
+  {
+   "target": 32768,
+   "ok": true,
+   "prompt_tokens": 32174,
+   "sec": 24.2,
+   "answer": "Пароль от шлюза теплицы: TRX-8842-FLOWER."
+  },
+  {
+   "target": 49152,
+   "ok": true,
+   "prompt_tokens": 32174,
+   "sec": 1.8,
+   "answer": "Пароль от шлюза теплицы: TRX-8842-FLOWER."
+  }
+ ]
+}

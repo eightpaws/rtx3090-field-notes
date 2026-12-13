@@ -1,0 +1,16 @@
+[
+ {
+  "file": "img01.jpg",
+  "seconds": 0.86,
+  "vram_gb": 0.0,
+  "transparent_share": 86.1,
+  "out": "/home/hermes/3090-runs/m3/cut_img01.png"
+ },
+ {
+  "file": "img03.jpg",
+  "seconds": 0.49,
+  "vram_gb": 0.0,
+  "transparent_share": 53.4,
+  "out": "/home/hermes/3090-runs/m3/cut_img03.png"
+ }
+]

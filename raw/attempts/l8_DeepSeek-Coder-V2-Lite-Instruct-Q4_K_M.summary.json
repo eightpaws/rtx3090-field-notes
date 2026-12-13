@@ -1,0 +1,10 @@
+{
+ "model": "/srv/media/models-dl/dscoder-v2-lite/DeepSeek-Coder-V2-Lite-Instruct-Q4_K_M.gguf",
+ "task": "l8",
+ "n": 300,
+ "acc": 0.423,
+ "macro_f1": 0.456,
+ "unknown": 96,
+ "sec": 0.21,
+ "set": "l8b_items.json"
+}

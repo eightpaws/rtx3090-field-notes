@@ -1,0 +1,15 @@
+{
+ "card": "A10",
+ "model": "/models/qwen2.5-7b-instruct.gguf",
+ "ncmoe": 0,
+ "timestamp": "2026-12-06T20:48:08",
+ "harness_sha256": "cf339e5f9873afc6",
+ "seed": 7,
+ "checks": {
+  "ready": false,
+  "no_draft_bench": [
+   "      pp512 |     4745.59 ± 168.94 |",
+   "      tg128 |        136.86 ± 0.07 |"
+  ]
+ }
+}

@@ -1,0 +1,32 @@
+[
+ {
+  "file": "img01.jpg",
+  "src": [
+   1024,
+   768
+  ],
+  "out": [
+   2480,
+   1860
+  ],
+  "seconds": 1.93,
+  "vram_gb": 7.1,
+  "sharp_esrgan": 10.13,
+  "sharp_bicubic": 6.35
+ },
+ {
+  "file": "img03.jpg",
+  "src": [
+   1024,
+   715
+  ],
+  "out": [
+   2480,
+   1731
+  ],
+  "seconds": 1.6,
+  "vram_gb": 7.1,
+  "sharp_esrgan": 3.0,
+  "sharp_bicubic": 1.62
+ }
+]

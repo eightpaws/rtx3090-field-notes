@@ -1,0 +1,9 @@
+{
+ "model": "mistral-small-3.2",
+ "task": "l1",
+ "n": 20,
+ "ok": 2,
+ "ok_relaxed": 0,
+ "sec": 7.09,
+ "chars": 901
+}

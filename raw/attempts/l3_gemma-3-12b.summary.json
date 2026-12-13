@@ -1,0 +1,8 @@
+{
+ "model": "/models/gemma-3-12b.gguf",
+ "task": "l3",
+ "n": 40,
+ "ok": 22,
+ "sim": 0.967,
+ "sec": 1.74
+}

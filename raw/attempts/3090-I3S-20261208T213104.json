@@ -1,0 +1,15 @@
+{
+ "card": "3090-I3S",
+ "label": "Qwen3-Coder-30B: pp512 и tg128",
+ "timestamp": "20261208T213104",
+ "exit_code": 0,
+ "checks": {
+  "source": "runner.log",
+  "lines": [
+   "2026-12-08 21:19:41 --- I3S Qwen3-Coder-30B: pp512 и tg128 (10 мин, нужно: кодер 30B скачан)",
+   "| qwen3moe 30B.A3B Q4_K - Medium |  17.28 GiB |    30.53 B | CUDA       |  99 |   1 |           pp512 |     5146.21 ± 490.78 |",
+   "| qwen3moe 30B.A3B Q4_K - Medium |  17.28 GiB |    30.53 B | CUDA       |  99 |   1 |           tg128 |        199.80 ± 0.37 |"
+  ]
+ },
+ "output_tail": ""
+}

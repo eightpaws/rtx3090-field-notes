@@ -1,0 +1,9 @@
+{
+ "model": "r1-distill-32b",
+ "task": "l8",
+ "n": 100,
+ "acc": 0.76,
+ "macro_f1": 0.788,
+ "unknown": 4,
+ "sec": 12.97
+}

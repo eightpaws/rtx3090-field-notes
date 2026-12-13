@@ -1,0 +1,10 @@
+{
+ "model": "/srv/media/models-dl/qwen4-q4km/Qwen4-35B-A3B-Q4_K_M.gguf",
+ "task": "l8",
+ "n": 300,
+ "acc": 0.787,
+ "macro_f1": 0.775,
+ "unknown": 1,
+ "sec": 0.22,
+ "set": "l8b_items.json"
+}

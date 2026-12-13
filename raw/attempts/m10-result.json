@@ -1,0 +1,82 @@
+[
+ {
+  "i": 1,
+  "text": "Здравствуйте! Это магазин фиалок BeautyFlora.",
+  "seconds": 2.86,
+  "audio_s": 2.51,
+  "rtf": 1.139,
+  "file": "/home/hermes/3090-runs/m10/phrase_01_real.wav"
+ },
+ {
+  "i": 2,
+  "text": "Набор махровых фиалок стоит шестьсот рублей, сейчас он в наличии.",
+  "seconds": 3.61,
+  "audio_s": 4.46,
+  "rtf": 0.809,
+  "file": "/home/hermes/3090-runs/m10/phrase_02_real.wav"
+ },
+ {
+  "i": 3,
+  "text": "Гортензия Зорро Блу закончилась, привезём через две недели.",
+  "seconds": 1.12,
+  "audio_s": 4.05,
+  "rtf": 0.277,
+  "file": "/home/hermes/3090-runs/m10/phrase_03_real.wav"
+ },
+ {
+  "i": 4,
+  "text": "Доставка почтой по России занимает от трёх до семи дней.",
+  "seconds": 1.15,
+  "audio_s": 3.85,
+  "rtf": 0.299,
+  "file": "/home/hermes/3090-runs/m10/phrase_04_real.wav"
+ },
+ {
+  "i": 5,
+  "text": "Фиалка любит рассеянный свет и умеренный полив.",
+  "seconds": 0.08,
+  "audio_s": 3.42,
+  "rtf": 0.023,
+  "file": "/home/hermes/3090-runs/m10/phrase_05_real.wav"
+ },
+ {
+  "i": 6,
+  "text": "Артикул набора махровых фиалок — ир пятьсот четыре.",
+  "seconds": 0.02,
+  "audio_s": 3.77,
+  "rtf": 0.005,
+  "file": "/home/hermes/3090-runs/m10/phrase_06_real.wav"
+ },
+ {
+  "i": 7,
+  "text": "Мы отправляем растения только с понедельника по среду.",
+  "seconds": 0.02,
+  "audio_s": 3.54,
+  "rtf": 0.006,
+  "file": "/home/hermes/3090-runs/m10/phrase_07_real.wav"
+ },
+ {
+  "i": 8,
+  "text": "В наличии более двухсот сортов фиалок и деток.",
+  "seconds": 0.02,
+  "audio_s": 3.45,
+  "rtf": 0.006,
+  "file": "/home/hermes/3090-runs/m10/phrase_08_real.wav"
+ },
+ {
+  "i": 9,
+  "text": "Если сорт не найден, напишите в службу заботы.",
+  "seconds": 0.02,
+  "audio_s": 3.31,
+  "rtf": 0.006,
+  "file": "/home/hermes/3090-runs/m10/phrase_09_real.wav"
+ },
+ {
+  "i": 10,
+  "text": "Спасибо, что выбрали наш магазин!",
+  "seconds": 0.02,
+  "audio_s": 2.34,
+  "rtf": 0.009,
+  "file": "/home/hermes/3090-runs/m10/phrase_10_real.wav"
+ }
+]

@@ -1,0 +1,8 @@
+{
+ "model": "/models/hermes-3-8b.gguf",
+ "task": "l6",
+ "n": 40,
+ "ok": 34,
+ "keep": 0.45,
+ "sec": 3.6
+}

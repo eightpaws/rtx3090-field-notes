@@ -1,0 +1,9 @@
+{
+ "model": "/models/qwen2.5-coder-14b.gguf",
+ "task": "l2",
+ "n": 8,
+ "ok": 0,
+ "ok_relaxed": 0,
+ "words": 499,
+ "sec": 17.2
+}

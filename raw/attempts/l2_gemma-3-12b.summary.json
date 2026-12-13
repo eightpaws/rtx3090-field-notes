@@ -1,0 +1,9 @@
+{
+ "model": "/models/gemma-3-12b.gguf",
+ "task": "l2",
+ "n": 8,
+ "ok": 2,
+ "ok_relaxed": 0,
+ "words": 621,
+ "sec": 16.4
+}

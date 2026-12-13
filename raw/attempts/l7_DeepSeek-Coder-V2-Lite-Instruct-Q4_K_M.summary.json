@@ -1,0 +1,9 @@
+{
+ "model": "/srv/media/models-dl/dscoder-v2-lite/DeepSeek-Coder-V2-Lite-Instruct-Q4_K_M.gguf",
+ "task": "l7",
+ "n": 40,
+ "ok": 36,
+ "answer": "16/20",
+ "refuse": "20/20",
+ "sec": 2.62
+}

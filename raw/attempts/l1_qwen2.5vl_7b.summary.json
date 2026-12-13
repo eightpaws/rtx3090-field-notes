@@ -1,0 +1,9 @@
+{
+ "model": "qwen2.5vl:7b",
+ "task": "l1",
+ "n": 20,
+ "ok": 11,
+ "ok_relaxed": 11,
+ "sec": 1.83,
+ "chars": 422
+}

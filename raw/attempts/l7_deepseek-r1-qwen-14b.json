@@ -1,0 +1,322 @@
+[
+ {
+  "title": "cuDNN 8: снят блок с трёх задач",
+  "kind": "answer",
+  "gold": "10",
+  "answer": "",
+  "ok": false,
+  "sec": 22.58
+ },
+ {
+  "title": "GPU Unlock: замер есть, разблокировку не ставил",
+  "kind": "answer",
+  "gold": "15",
+  "answer": "",
+  "ok": false,
+  "sec": 2.32
+ },
+ {
+  "title": "Апскейл под печать: ESRGAN против UltraSharp, SUPIR упёрся в канал",
+  "kind": "answer",
+  "gold": "25",
+  "answer": "",
+  "ok": false,
+  "sec": 2.33
+ },
+ {
+  "title": "LoRA на монстерах: обучение прошло, пользы не видно",
+  "kind": "answer",
+  "gold": "18",
+  "answer": "",
+  "ok": false,
+  "sec": 2.27
+ },
+ {
+  "title": "Весь пакет в контексте: 0 из 5",
+  "kind": "answer",
+  "gold": "45",
+  "answer": "",
+  "ok": false,
+  "sec": 2.21
+ },
+ {
+  "title": "URL и 301",
+  "kind": "answer",
+  "gold": "301",
+  "answer": "",
+  "ok": false,
+  "sec": 2.19
+ },
+ {
+  "title": "План на 24 часа (24-25.11)",
+  "kind": "answer",
+  "gold": "40",
+  "answer": "",
+  "ok": false,
+  "sec": 2.4
+ },
+ {
+  "title": "Olala-v1.0-mini-7A1B на V100: разблокирована, но медленная",
+  "kind": "answer",
+  "gold": "4060",
+  "answer": "",
+  "ok": false,
+  "sec": 2.26
+ },
+ {
+  "title": "Что умеет 4060 Ti, чего не умеет V100",
+  "kind": "answer",
+  "gold": "95",
+  "answer": "",
+  "ok": false,
+  "sec": 2.29
+ },
+ {
+  "title": "Смена фона с сохранением товара",
+  "kind": "answer",
+  "gold": "833",
+  "answer": "",
+  "ok": false,
+  "sec": 2.26
+ },
+ {
+  "title": "GPU - Tesla V100",
+  "kind": "answer",
+  "gold": "3090",
+  "answer": "",
+  "ok": false,
+  "sec": 2.24
+ },
+ {
+  "title": "Гибридный стенд - роли GPU и план",
+  "kind": "answer",
+  "gold": "4060",
+  "answer": "",
+  "ok": false,
+  "sec": 2.43
+ },
+ {
+  "title": "Безопасность",
+  "kind": "answer",
+  "gold": "200",
+  "answer": "",
+  "ok": false,
+  "sec": 2.23
+ },
+ {
+  "title": "Печать из библиотеки 640 px: x4 и A4",
+  "kind": "answer",
+  "gold": "11",
+  "answer": "",
+  "ok": false,
+  "sec": 2.38
+ },
+ {
+  "title": "Проверки 3090 - обзор",
+  "kind": "answer",
+  "gold": "1024",
+  "answer": "",
+  "ok": false,
+  "sec": 2.44
+ },
+ {
+  "title": "Результаты V100 - английские карточки",
+  "kind": "answer",
+  "gold": "22",
+  "answer": "",
+  "ok": false,
+  "sec": 2.28
+ },
+ {
+  "title": "Товарный конвейер: апскейл и dpi",
+  "kind": "answer",
+  "gold": "35",
+  "answer": "",
+  "ok": false,
+  "sec": 2.31
+ },
+ {
+  "title": "Чат-боты: виджет и демо-чат - архитектура",
+  "kind": "answer",
+  "gold": "4060",
+  "answer": "",
+  "ok": false,
+  "sec": 2.25
+ },
+ {
+  "title": "Как устроен импорт",
+  "kind": "answer",
+  "gold": "301",
+  "answer": "",
+  "ok": false,
+  "sec": 2.25
+ },
+ {
+  "title": "Ternary-Bonsai-2-27B - 27 млрд параметров в 6,8 ГБ",
+  "kind": "answer",
+  "gold": "75",
+  "answer": "",
+  "ok": false,
+  "sec": 2.31
+ },
+ {
+  "title": "Хранилища",
+  "kind": "refuse",
+  "gold": "в документе этого нет",
+  "answer": "",
+  "ok": false,
+  "sec": 2.21
+ },
+ {
+  "title": "Стратегия резервного копирования",
+  "kind": "refuse",
+  "gold": "в документе этого нет",
+  "answer": "",
+  "ok": false,
+  "sec": 2.3
+ },
+ {
+  "title": "Перекрёстные ссылки",
+  "kind": "refuse",
+  "gold": "в документе этого нет",
+  "answer": "",
+  "ok": false,
+  "sec": 2.19
+ },
+ {
+  "title": "Видео для товаров — рабочий рецепт",
+  "kind": "refuse",
+  "gold": "в документе этого нет",
+  "answer": "",
+  "ok": false,
+  "sec": 2.3
+ },
+ {
+  "title": "docgen - документы под корпоративный стиль",
+  "kind": "refuse",
+  "gold": "в документе этого нет",
+  "answer": "",
+  "ok": false,
+  "sec": 2.23
+ },
+ {
+  "title": "Оркестратор и роли Hermes - схема и эксплуатация",
+  "kind": "refuse",
+  "gold": "в документе этого нет",
+  "answer": "",
+  "ok": false,
+  "sec": 2.23
+ },
+ {
+  "title": "Генерация картинок",
+  "kind": "refuse",
+  "gold": "в документе этого нет",
+  "answer": "",
+  "ok": false,
+  "sec": 2.34
+ },
+ {
+  "title": "Мониторинг: srvstat и автоопрос",
+  "kind": "refuse",
+  "gold": "в документе этого нет",
+  "answer": "",
+  "ok": false,
+  "sec": 2.28
+ },
+ {
+  "title": "Перенос товаров из VamShop в WooCommerce - план",
+  "kind": "refuse",
+  "gold": "в документе этого нет",
+  "answer": "",
+  "ok": false,
+  "sec": 2.22
+ },
+ {
+  "title": "Пилот: промпт-экспандер для карточек",
+  "kind": "refuse",
+  "gold": "в документе этого нет",
+  "answer": "",
+  "ok": false,
+  "sec": 2.28
+ },
+ {
+  "title": "IC-Light: свет меняет, но цвет товара уезжает",
+  "kind": "refuse",
+  "gold": "в документе этого нет",
+  "answer": "",
+  "ok": false,
+  "sec": 2.26
+ },
+ {
+  "title": "Журнал прогонов 3090",
+  "kind": "refuse",
+  "gold": "в документе этого нет",
+  "answer": "",
+  "ok": false,
+  "sec": 2.42
+ },
+ {
+  "title": "Видео на V100 - сравнение шести движков",
+  "kind": "refuse",
+  "gold": "в документе этого нет",
+  "answer": "",
+  "ok": false,
+  "sec": 2.25
+ },
+ {
+  "title": "Что нужно от владельца",
+  "kind": "refuse",
+  "gold": "в документе этого нет",
+  "answer": "",
+  "ok": false,
+  "sec": 2.21
+ },
+ {
+  "title": "Перенос блога",
+  "kind": "refuse",
+  "gold": "в документе этого нет",
+  "answer": "",
+  "ok": false,
+  "sec": 2.13
+ },
+ {
+  "title": "Шапка на всю ширину",
+  "kind": "refuse",
+  "gold": "в документе этого нет",
+  "answer": "",
+  "ok": false,
+  "sec": 2.12
+ },
+ {
+  "title": "Маршрут загрузок и VPN - как выбирается",
+  "kind": "refuse",
+  "gold": "в документе этого нет",
+  "answer": "",
+  "ok": false,
+  "sec": 2.34
+ },
+ {
+  "title": "Музыкальная студия - портал ACE-Step",
+  "kind": "refuse",
+  "gold": "в документе этого нет",
+  "answer": "",
+  "ok": false,
+  "sec": 2.3
+ },
+ {
+  "title": "Распределённая студия - сервер ведёт, ПК помогает",
+  "kind": "refuse",
+  "gold": "в документе этого нет",
+  "answer": "",
+  "ok": false,
+  "sec": 2.25
+ },
+ {
+  "title": "Кодовый контур на реальных правках",
+  "kind": "refuse",
+  "gold": "в документе этого нет",
+  "answer": "",
+  "ok": false,
+  "sec": 2.22
+ }
+]

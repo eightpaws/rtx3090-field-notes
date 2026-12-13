@@ -1,0 +1,562 @@
+[
+ {
+  "file": "label-01.png",
+  "want": {
+   "name": "Лилейник Destined to See",
+   "sku": "irDestToSee",
+   "price": 590,
+   "weight_g": 15,
+   "date": "24.09.2026"
+  },
+  "got": {
+   "name": "Лилейник Destined to See",
+   "sku": "irDestToSee",
+   "price": 590,
+   "weight_g": 15,
+   "date": "24.09.2026"
+  },
+  "checks": {
+   "name": true,
+   "sku": true,
+   "price": true,
+   "weight_g": true,
+   "date": true
+  },
+  "row_ok": true,
+  "sec": 36.2,
+  "err": "",
+  "raw": "{\"name\": \"Лилейник Destined to See\", \"sku\": \"irDestToSee\", \"price\": 590, \"weight_g\": 15, \"date\": \"24.09.2026\"}"
+ },
+ {
+  "file": "label-02.png",
+  "want": {
+   "name": "Фиалка ЛЕ-Авантюра",
+   "sku": "irLE-Av",
+   "price": 790,
+   "weight_g": 25,
+   "date": "17.10.2026"
+  },
+  "got": {
+   "name": "Фиалка ЛЕ-Авантур",
+   "sku": "irLE-Av",
+   "price": 790,
+   "weight_g": 25,
+   "date": "17.10.2026"
+  },
+  "checks": {
+   "name": true,
+   "sku": true,
+   "price": true,
+   "weight_g": true,
+   "date": true
+  },
+  "row_ok": true,
+  "sec": 0.9,
+  "err": "",
+  "raw": "{\"name\": \"Фиалка ЛЕ-Авантур\", \"sku\": \"irLE-Av\", \"price\": 790, \"weight_g\": 25, \"date\": \"17.10.2026\"}"
+ },
+ {
+  "file": "label-03.png",
+  "want": {
+   "name": "Монстера Deliciosa",
+   "sku": "irMonstera",
+   "price": 1290,
+   "weight_g": 40,
+   "date": "24.05.2026"
+  },
+  "got": {
+   "name": "Монстера Deliciosa",
+   "sku": "irMonstera",
+   "price": 1290,
+   "weight_g": 40,
+   "date": "24.05.2026"
+  },
+  "checks": {
+   "name": true,
+   "sku": true,
+   "price": true,
+   "weight_g": true,
+   "date": true
+  },
+  "row_ok": true,
+  "sec": 0.9,
+  "err": "",
+  "raw": "{\"name\": \"Монстера Deliciosa\", \"sku\": \"irMonstera\", \"price\": 1290, \"weight_g\": 40, \"date\": \"24.05.2026\"}"
+ },
+ {
+  "file": "label-04.png",
+  "want": {
+   "name": "Хоста Blue Angel",
+   "sku": "irHostaBA",
+   "price": 350,
+   "weight_g": 60,
+   "date": "21.10.2026"
+  },
+  "got": {
+   "name": "Хоста Blue Angel",
+   "sku": "irHostaBA",
+   "price": 350,
+   "weight_g": 60,
+   "date": "21.10.2026"
+  },
+  "checks": {
+   "name": true,
+   "sku": true,
+   "price": true,
+   "weight_g": true,
+   "date": true
+  },
+  "row_ok": true,
+  "sec": 0.8,
+  "err": "",
+  "raw": "{\"name\": \"Хоста Blue Angel\", \"sku\": \"irHostaBA\", \"price\": 350, \"weight_g\": 60, \"date\": \"21.10.2026\"}"
+ },
+ {
+  "file": "label-05.png",
+  "want": {
+   "name": "Пион Sarah Bernhardt",
+   "sku": "irPeonSB",
+   "price": 2490,
+   "weight_g": 80,
+   "date": "14.07.2026"
+  },
+  "got": {
+   "name": "Пион Sarah Bernhardt",
+   "sku": "irPeonSB",
+   "price": 2490,
+   "weight_g": 80,
+   "date": "14.07.2026"
+  },
+  "checks": {
+   "name": true,
+   "sku": true,
+   "price": true,
+   "weight_g": true,
+   "date": true
+  },
+  "row_ok": true,
+  "sec": 0.8,
+  "err": "",
+  "raw": "{\"name\": \"Пион Sarah Bernhardt\", \"sku\": \"irPeonSB\", \"price\": 2490, \"weight_g\": 80, \"date\": \"14.07.2026\"}"
+ },
+ {
+  "file": "label-06.png",
+  "want": {
+   "name": "Гортензия Paniculata",
+   "sku": "irHortP",
+   "price": 1990,
+   "weight_g": 120,
+   "date": "23.03.2026"
+  },
+  "got": {
+   "name": "Гортензия Paniculata",
+   "sku": "irHortP",
+   "price": 1990,
+   "weight_g": 120,
+   "date": "23.03.2026"
+  },
+  "checks": {
+   "name": true,
+   "sku": true,
+   "price": true,
+   "weight_g": true,
+   "date": true
+  },
+  "row_ok": true,
+  "sec": 0.9,
+  "err": "",
+  "raw": "{\"name\": \"Гортензия Paniculata\", \"sku\": \"irHortP\", \"price\": 1990, \"weight_g\": 120, \"date\": \"23.03.2026\"}"
+ },
+ {
+  "file": "label-07.png",
+  "want": {
+   "name": "Роза Ingrid Bergman",
+   "sku": "irRosaIB",
+   "price": 890,
+   "weight_g": 150,
+   "date": "18.03.2026"
+  },
+  "got": {
+   "name": "Роза Ingrid Bergman",
+   "sku": "irRosaIB",
+   "price": 890,
+   "weight_g": 150,
+   "date": "18.03.2026"
+  },
+  "checks": {
+   "name": true,
+   "sku": true,
+   "price": true,
+   "weight_g": true,
+   "date": true
+  },
+  "row_ok": true,
+  "sec": 0.8,
+  "err": "",
+  "raw": "{\"name\": \"Роза Ingrid Bergman\", \"sku\": \"irRosaIB\", \"price\": 890, \"weight_g\": 150, \"date\": \"18.03.2026\"}"
+ },
+ {
+  "file": "label-08.png",
+  "want": {
+   "name": "Клематис Nelly Moser",
+   "sku": "irClemNM",
+   "price": 1590,
+   "weight_g": 200,
+   "date": "11.05.2026"
+  },
+  "got": {
+   "name": "Клематис Nelly Moser",
+   "sku": "irClemNM",
+   "price": 1590,
+   "weight_g": 200,
+   "date": "11.05.2026"
+  },
+  "checks": {
+   "name": true,
+   "sku": true,
+   "price": true,
+   "weight_g": true,
+   "date": true
+  },
+  "row_ok": true,
+  "sec": 0.9,
+  "err": "",
+  "raw": "{\"name\": \"Клематис Nelly Moser\", \"sku\": \"irClemNM\", \"price\": 1590, \"weight_g\": 200, \"date\": \"11.05.2026\"}"
+ },
+ {
+  "file": "label-09.png",
+  "want": {
+   "name": "Тюльпан Purple Prince",
+   "sku": "irTulPP",
+   "price": 450,
+   "weight_g": 250,
+   "date": "04.10.2026"
+  },
+  "got": {
+   "name": "Тюльпан Purple Prince",
+   "sku": "irTulPP",
+   "price": 450,
+   "weight_g": 250,
+   "date": "04.10.2026"
+  },
+  "checks": {
+   "name": true,
+   "sku": true,
+   "price": true,
+   "weight_g": true,
+   "date": true
+  },
+  "row_ok": true,
+  "sec": 0.8,
+  "err": "",
+  "raw": "{\"name\": \"Тюльпан Purple Prince\", \"sku\": \"irTulPP\", \"price\": 450, \"weight_g\": 250, \"date\": \"04.10.2026\"}"
+ },
+ {
+  "file": "label-10.png",
+  "want": {
+   "name": "Флокс Sherbet Blend",
+   "sku": "irFloxSB",
+   "price": 690,
+   "weight_g": 300,
+   "date": "17.08.2026"
+  },
+  "got": {
+   "name": "Флокс Sherbet Blend",
+   "sku": "irFloxSB",
+   "price": 690,
+   "weight_g": 300,
+   "date": "17.08.2026"
+  },
+  "checks": {
+   "name": true,
+   "sku": true,
+   "price": true,
+   "weight_g": true,
+   "date": true
+  },
+  "row_ok": true,
+  "sec": 0.9,
+  "err": "",
+  "raw": "{\"name\": \"Флокс Sherbet Blend\", \"sku\": \"irFloxSB\", \"price\": 690, \"weight_g\": 300, \"date\": \"17.08.2026\"}"
+ },
+ {
+  "file": "label-11.png",
+  "want": {
+   "name": "Астильба Fanal",
+   "sku": "irAstF",
+   "price": 2790,
+   "weight_g": 350,
+   "date": "19.08.2026"
+  },
+  "got": {
+   "name": "Астильба Fanal",
+   "sku": "irAstF",
+   "price": 2790,
+   "weight_g": 350,
+   "date": "19.08.2026"
+  },
+  "checks": {
+   "name": true,
+   "sku": true,
+   "price": true,
+   "weight_g": true,
+   "date": true
+  },
+  "row_ok": true,
+  "sec": 0.8,
+  "err": "",
+  "raw": "{\"name\": \"Астильба Fanal\", \"sku\": \"irAstF\", \"price\": 2790, \"weight_g\": 350, \"date\": \"19.08.2026\"}"
+ },
+ {
+  "file": "label-12.png",
+  "want": {
+   "name": "Гейхера Caramel",
+   "sku": "irHeuchC",
+   "price": 1190,
+   "weight_g": 400,
+   "date": "13.05.2026"
+  },
+  "got": {
+   "name": "Гейхера Caramel",
+   "sku": "irHeuchC",
+   "price": 1190,
+   "weight_g": 400,
+   "date": "13.05.2026"
+  },
+  "checks": {
+   "name": true,
+   "sku": true,
+   "price": true,
+   "weight_g": true,
+   "date": true
+  },
+  "row_ok": true,
+  "sec": 0.9,
+  "err": "",
+  "raw": "{\"name\": \"Гейхера Caramel\", \"sku\": \"irHeuchC\", \"price\": 1190, \"weight_g\": 400, \"date\": \"13.05.2026\"}"
+ },
+ {
+  "file": "label-13.png",
+  "want": {
+   "name": "Бруннера Jack Frost",
+   "sku": "irBrunJF",
+   "price": 990,
+   "weight_g": 450,
+   "date": "05.10.2026"
+  },
+  "got": {
+   "name": "Бруннера Jack Frost",
+   "sku": "irBrunJF",
+   "price": 990,
+   "weight_g": 450,
+   "date": "05.10.2026"
+  },
+  "checks": {
+   "name": true,
+   "sku": true,
+   "price": true,
+   "weight_g": true,
+   "date": true
+  },
+  "row_ok": true,
+  "sec": 0.9,
+  "err": "",
+  "raw": "{\"name\": \"Бруннера Jack Frost\", \"sku\": \"irBrunJF\", \"price\": 990, \"weight_g\": 450, \"date\": \"05.10.2026\"}"
+ },
+ {
+  "file": "label-14.png",
+  "want": {
+   "name": "Лаванда Angustifolia",
+   "sku": "irLavA",
+   "price": 550,
+   "weight_g": 500,
+   "date": "09.03.2026"
+  },
+  "got": {
+   "name": "Лаванда Angustifolia",
+   "sku": "irLavA",
+   "price": 550,
+   "weight_g": 500,
+   "date": "09.03.2026"
+  },
+  "checks": {
+   "name": true,
+   "sku": true,
+   "price": true,
+   "weight_g": true,
+   "date": true
+  },
+  "row_ok": true,
+  "sec": 0.9,
+  "err": "",
+  "raw": "{\"name\": \"Лаванда Angustifolia\", \"sku\": \"irLavA\", \"price\": 550, \"weight_g\": 500, \"date\": \"09.03.2026\"}"
+ },
+ {
+  "file": "label-15.png",
+  "want": {
+   "name": "Сирень Krasavitsa Moskvy",
+   "sku": "irSirK",
+   "price": 1890,
+   "weight_g": 12,
+   "date": "14.02.2026"
+  },
+  "got": {
+   "name": "Сирень Krasavitsa Moskvy",
+   "sku": "irSirK",
+   "price": 1890,
+   "weight_g": 12,
+   "date": "14.02.2026"
+  },
+  "checks": {
+   "name": true,
+   "sku": true,
+   "price": true,
+   "weight_g": true,
+   "date": true
+  },
+  "row_ok": true,
+  "sec": 0.9,
+  "err": "",
+  "raw": "{\"name\": \"Сирень Krasavitsa Moskvy\", \"sku\": \"irSirK\", \"price\": 1890, \"weight_g\": 12, \"date\": \"14.02.2026\"}"
+ },
+ {
+  "file": "label-16.png",
+  "want": {
+   "name": "Жасмин Sambac",
+   "sku": "irJasS",
+   "price": 750,
+   "weight_g": 30,
+   "date": "18.10.2026"
+  },
+  "got": {
+   "name": "Жасмин Sambac",
+   "sku": "irJasS",
+   "price": 750,
+   "weight_g": 30,
+   "date": "18.10.2026"
+  },
+  "checks": {
+   "name": true,
+   "sku": true,
+   "price": true,
+   "weight_g": true,
+   "date": true
+  },
+  "row_ok": true,
+  "sec": 0.8,
+  "err": "",
+  "raw": "{\"name\": \"Жасмин Sambac\", \"sku\": \"irJasS\", \"price\": 750, \"weight_g\": 30, \"date\": \"18.10.2026\"}"
+ },
+ {
+  "file": "label-17.png",
+  "want": {
+   "name": "Папоротник Nephrolepis",
+   "sku": "irPapN",
+   "price": 640,
+   "weight_g": 55,
+   "date": "01.06.2026"
+  },
+  "got": {
+   "name": "Папоротник Nephrolepis",
+   "sku": "irPapN",
+   "price": 640,
+   "weight_g": 55,
+   "date": "01.06.2026"
+  },
+  "checks": {
+   "name": true,
+   "sku": true,
+   "price": true,
+   "weight_g": true,
+   "date": true
+  },
+  "row_ok": true,
+  "sec": 0.9,
+  "err": "",
+  "raw": "{\"name\": \"Папоротник Nephrolepis\", \"sku\": \"irPapN\", \"price\": 640, \"weight_g\": 55, \"date\": \"01.06.2026\"}"
+ },
+ {
+  "file": "label-18.png",
+  "want": {
+   "name": "Эхинацея Purple Coneflower",
+   "sku": "irEchPC",
+   "price": 1150,
+   "weight_g": 90,
+   "date": "10.08.2026"
+  },
+  "got": {
+   "name": "Эхинацея Purple Coneflower",
+   "sku": "irEchPC",
+   "price": 1150,
+   "weight_g": 90,
+   "date": "10.08.2026"
+  },
+  "checks": {
+   "name": true,
+   "sku": true,
+   "price": true,
+   "weight_g": true,
+   "date": true
+  },
+  "row_ok": true,
+  "sec": 0.9,
+  "err": "",
+  "raw": "{\"name\": \"Эхинацея Purple Coneflower\", \"sku\": \"irEchPC\", \"price\": 1150, \"weight_g\": 90, \"date\": \"10.08.2026\"}"
+ },
+ {
+  "file": "label-19.png",
+  "want": {
+   "name": "Лилия Stargazer",
+   "sku": "irLilSG",
+   "price": 2290,
+   "weight_g": 140,
+   "date": "03.08.2026"
+  },
+  "got": {
+   "name": "Лилия Stargazer",
+   "sku": "irLilSG",
+   "price": 2290,
+   "weight_g": 140,
+   "date": "03.08.2026"
+  },
+  "checks": {
+   "name": true,
+   "sku": true,
+   "price": true,
+   "weight_g": true,
+   "date": true
+  },
+  "row_ok": true,
+  "sec": 0.9,
+  "err": "",
+  "raw": "{\"name\": \"Лилия Stargazer\", \"sku\": \"irLilSG\", \"price\": 2290, \"weight_g\": 140, \"date\": \"03.08.2026\"}"
+ },
+ {
+  "file": "label-20.png",
+  "want": {
+   "name": "Ирис Blue Flag",
+   "sku": "irIrisBF",
+   "price": 420,
+   "weight_g": 220,
+   "date": "22.09.2026"
+  },
+  "got": {
+   "name": "Ирис Blue Flag",
+   "sku": "irlrisBF",
+   "price": 420,
+   "weight_g": 220,
+   "date": "22.09.2026"
+  },
+  "checks": {
+   "name": true,
+   "sku": false,
+   "price": true,
+   "weight_g": true,
+   "date": true
+  },
+  "row_ok": false,
+  "sec": 0.8,
+  "err": "",
+  "raw": "{\"name\": \"Ирис Blue Flag\", \"sku\": \"irlrisBF\", \"price\": 420, \"weight_g\": 220, \"date\": \"22.09.2026\"}"
+ }
+]

@@ -1,0 +1,257 @@
+[
+ {
+  "prompt": "найди фиалку ЛЕ-Авантюра",
+  "gold": "find_product",
+  "got": "find_product",
+  "args": {
+   "query": "фиалку ЛЕ-Авантюра"
+  },
+  "ok": true,
+  "sec": 11.68
+ },
+ {
+  "prompt": "есть ли в продаже гортензия Пантонелла",
+  "gold": "find_product",
+  "got": "find_product",
+  "args": {
+   "query": "гортензия Пантонелла"
+  },
+  "ok": true,
+  "sec": 0.25
+ },
+ {
+  "prompt": "подбери лилейник Destined to See",
+  "gold": "find_product",
+  "got": "find_product",
+  "args": {
+   "query": "лилейник Destined to See"
+  },
+  "ok": true,
+  "sec": 0.24
+ },
+ {
+  "prompt": "хочу пион Корнелия Шейлор",
+  "gold": "find_product",
+  "got": "find_product",
+  "args": {
+   "query": "пион Корнелия Шейлор"
+  },
+  "ok": true,
+  "sec": 0.23
+ },
+ {
+  "prompt": "нужен адениум Black Dragon",
+  "gold": "find_product",
+  "got": "find_product",
+  "args": {
+   "query": "адениум Black Dragon"
+  },
+  "ok": true,
+  "sec": 0.21
+ },
+ {
+  "prompt": "проверь заказ 10432, где он",
+  "gold": "check_order",
+  "got": "check_order",
+  "args": {
+   "order_id": "10432"
+  },
+  "ok": true,
+  "sec": 0.22
+ },
+ {
+  "prompt": "статус заказа 8871",
+  "gold": "check_order",
+  "got": "check_order",
+  "args": {
+   "order_id": "8871"
+  },
+  "ok": true,
+  "sec": 0.21
+ },
+ {
+  "prompt": "заказ 5521 отправлен?",
+  "gold": "check_order",
+  "got": "check_order",
+  "args": {
+   "order_id": "5521"
+  },
+  "ok": true,
+  "sec": 0.21
+ },
+ {
+  "prompt": "что с заказом 12093",
+  "gold": "check_order",
+  "got": "check_order",
+  "args": {
+   "order_id": "12093"
+  },
+  "ok": true,
+  "sec": 0.22
+ },
+ {
+  "prompt": "клиент спрашивает про заказ 3411",
+  "gold": "check_order",
+  "got": "check_order",
+  "args": {
+   "order_id": "3411"
+  },
+  "ok": true,
+  "sec": 0.2
+ },
+ {
+  "prompt": "поставь на артикул irLilMa цену 550",
+  "gold": "change_price",
+  "got": "change_price",
+  "args": {
+   "sku": "irLilMa",
+   "price": 550
+  },
+  "ok": true,
+  "sec": 0.31
+ },
+ {
+  "prompt": "снизь цену irKor-1 до 650 рублей",
+  "gold": "change_price",
+  "got": "change_price",
+  "args": {
+   "sku": "irKor-1",
+   "price": 650
+  },
+  "ok": true,
+  "sec": 0.32
+ },
+ {
+  "prompt": "обнови цену irKor-2 на 780",
+  "gold": "change_price",
+  "got": "change_price",
+  "args": {
+   "sku": "irKor-2",
+   "price": 780
+  },
+  "ok": true,
+  "sec": 0.36
+ },
+ {
+  "prompt": "артикул irLilMa подорожал до 600",
+  "gold": "change_price",
+  "got": "change_price",
+  "args": {
+   "sku": "irLilMa",
+   "price": 600
+  },
+  "ok": true,
+  "sec": 0.35
+ },
+ {
+  "prompt": "цена irKor-1 стала 700",
+  "gold": "change_price",
+  "got": "change_price",
+  "args": {
+   "sku": "irKor-1",
+   "price": 700
+  },
+  "ok": true,
+  "sec": 0.34
+ },
+ {
+  "prompt": "прочитай файл src/index.php",
+  "gold": "read_file",
+  "got": "read_file",
+  "args": {
+   "path": "src/index.php"
+  },
+  "ok": true,
+  "sec": 0.23
+ },
+ {
+  "prompt": "что в config/app.php",
+  "gold": "read_file",
+  "got": "read_file",
+  "args": {
+   "path": "config/app.php"
+  },
+  "ok": true,
+  "sec": 0.24
+ },
+ {
+  "prompt": "покажи README.md",
+  "gold": "read_file",
+  "got": "read_file",
+  "args": {
+   "path": "README.md"
+  },
+  "ok": true,
+  "sec": 0.25
+ },
+ {
+  "prompt": "глянь tests/test_api.py",
+  "gold": "read_file",
+  "got": "read_file",
+  "args": {
+   "path": "tests/test_api.py"
+  },
+  "ok": true,
+  "sec": 0.26
+ },
+ {
+  "prompt": "открой composer.json",
+  "gold": "read_file",
+  "got": "read_file",
+  "args": {
+   "path": "composer.json"
+  },
+  "ok": true,
+  "sec": 0.27
+ },
+ {
+  "prompt": "прогони тесты проекта",
+  "gold": "run_tests",
+  "got": "run_tests",
+  "args": {
+   "scope": "project"
+  },
+  "ok": true,
+  "sec": 0.27
+ },
+ {
+  "prompt": "запусти тесты только для api",
+  "gold": "run_tests",
+  "got": "run_tests",
+  "args": {
+   "scope": "api"
+  },
+  "ok": true,
+  "sec": 0.27
+ },
+ {
+  "prompt": "проверь тестами модуль доставки",
+  "gold": "run_tests",
+  "got": "run_tests",
+  "args": {
+   "scope": "delivery"
+  },
+  "ok": true,
+  "sec": 0.22
+ },
+ {
+  "prompt": "сделай тестовый прогон всего",
+  "gold": "run_tests",
+  "got": "run_tests",
+  "args": {
+   "scope": "all"
+  },
+  "ok": true,
+  "sec": 0.24
+ },
+ {
+  "prompt": "прогони unit-тесты",
+  "gold": "run_tests",
+  "got": "run_tests",
+  "args": {
+   "scope": "unit"
+  },
+  "ok": true,
+  "sec": 0.22
+ }
+]

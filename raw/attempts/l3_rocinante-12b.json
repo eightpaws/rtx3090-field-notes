@@ -1,0 +1,599 @@
+[
+ {
+  "en": "Primula sieboldii is shipped as well-drained soil in a container of 1.5 m. Plant it in full sun; the well-drained needs regular watering. The price is 1000 rubles and the bloom period lasts about 3 weeks.",
+  "ru": "-300k: Mistral AI • Tekken • 300K tokens",
+  "back": ": Mistral AI • Tekken 2\n$ \\frac{1}{2} \\cdot \\frac{1}{2} = \\frac{1}{4} $\n\n$ \\frac{1}{2} \\cdot \\frac{1}{4} = \\frac{1}{8} $\n\n$ \\frac{1}{2} \\cdot \\frac{1}{8} = \\frac{1}{16} $\n\n$ \\frac{1}{2} \\cdot \\frac{1}{16} = \\frac{1}{32} $\n\n$ \\frac{1}{2} \\cdot \\frac{1}{32} = \\frac{1}{64} $\n\n$ \\frac{1}{2} \\cdot \\frac{",
+  "sim": 0.336,
+  "ok": false,
+  "fails": [
+   "числа 1,1000,3",
+   "сорт",
+   "термин",
+   "длина",
+   "round-trip 0.336"
+  ],
+  "sec": 4.1
+ },
+ {
+  "en": "Phlox paniculata is shipped as well-drained soil in a container of 10 cm. Plant it in full sun; the well-drained needs regular watering. The price is 150 rubles and the bloom period lasts about 6 weeks.",
+  "ru": ": Mistral AI • Tekken 2\n0.0 (0)",
+  "back": "-2024: *Mistral AI*",
+  "sim": 0.274,
+  "ok": false,
+  "fails": [
+   "числа 10,150,6",
+   "сорт",
+   "термин",
+   "длина",
+   "round-trip 0.274"
+  ],
+  "sec": 0.37
+ },
+ {
+  "en": "Adenium 'Black Dragon' is shipped as potted plant in a container of 50 ml. Plant it in full sun; the potted needs well-drained soil. The price is 1000 rubles and the bloom period lasts about 2 months.",
+  "ru": ": Mistral AI • Tekken 2\n    chat: chat • Unsolved • Upvoted • Common\ntopics: Mistral AI, Tekken 2\ncontext: Mistral AI • Tekken 2\ntitle: Mistral AI • Tekken 2\ndescription: Mistral AI • Tekken 2\noldID: 2023_05_01_unsolved_mistral_ai_tekken_2\nproblem: |-\n  Mistral AI • Tekken 2\n  I am trying to use the Mistral AI model to generate text for a game called Tekken 2. I have been able to generate some tex",
+  "back": "-2024: &lt;th&gt;User&lt;/th>\nDolly-v2-1-2023:",
+  "sim": 0.361,
+  "ok": false,
+  "fails": [
+   "числа 1000,50",
+   "сорт",
+   "термин",
+   "длина",
+   "round-trip 0.361"
+  ],
+  "sec": 4.22
+ },
+ {
+  "en": "Astilbe 'Look at Me' is shipped as well-drained soil in a container of 10 cm. Plant it in full sun; the well-drained needs regular watering. The price is 150 rubles and the bloom period lasts about 2 months.",
+  "ru": "-2024: *Mistral AI*",
+  "back": "-2024: &lt;th&gt;User&lt;/th>\nDolly-v2-1-2023:",
+  "sim": 0.368,
+  "ok": false,
+  "fails": [
+   "числа 10,150,2",
+   "сорт",
+   "термин",
+   "длина",
+   "round-trip 0.368"
+  ],
+  "sec": 0.49
+ },
+ {
+  "en": "Paeonia 'Cornelia Shaylor' is shipped as rooted cutting in a container of 50 ml. Plant it in full sun; the rooted needs well-drained soil. The price is 250 rubles and the bloom period lasts about 2 months.",
+  "ru": ": Mistral AI • Tekken 2\n0.0 (0)",
+  "back": ": Mistral AI • Tekken 2\n0.0 (0)",
+  "sim": 0.299,
+  "ok": false,
+  "fails": [
+   "числа 250,50",
+   "сорт",
+   "термин",
+   "длина",
+   "round-trip 0.299"
+  ],
+  "sec": 0.38
+ },
+ {
+  "en": "Hydrangea Paniculata 'Pantone' is shipped as well-drained soil in a container of 3 weeks. Plant it in full sun; the well-drained needs regular watering. The price is 900 rubles and the bloom period lasts about 2 months.",
+  "ru": ": Mistral AI • Tekken 2\n0.0 (0)",
+  "back": ": Mistral AI • Tekken 2\n0.0 (0)",
+  "sim": 0.302,
+  "ok": false,
+  "fails": [
+   "числа 3,900",
+   "сорт",
+   "термин",
+   "длина",
+   "round-trip 0.302"
+  ],
+  "sec": 0.38
+ },
+ {
+  "en": "Viola 'LE-Avantura' is shipped as partial shade in a container of 1.5 m. Plant it in full sun; the partial needs well-drained soil. The price is 80 rubles and the bloom period lasts about 6 weeks.",
+  "ru": ": Mistral AI • Tekken 2\n0.0 (0)",
+  "back": ": Mistral AI • Tekken 2\nUser uploaded a file: 2023-03-28_16.16.09.png\nResized image 2023-03-28_16.16.09.png (750x422) and saved as output.png\n```",
+  "sim": 0.359,
+  "ok": false,
+  "fails": [
+   "числа 1,5,6",
+   "сорт",
+   "термин",
+   "длина",
+   "round-trip 0.359"
+  ],
+  "sec": 1.06
+ },
+ {
+  "en": "Adenium 'Black Dragon' is shipped as bloom period in a container of 10 cm. Plant it in partial shade; the bloom needs well-drained soil. The price is 130 rubles and the bloom period lasts about 6 weeks.",
+  "ru": ": Mistral AI • Tekken 2\nUser uploaded a file: 20230326_164446.jpg\nResized image 20230326_164446.jpg (750x1000) -> 20230326_164446_1.jpg\nResized image 20230326_164446.jpg (1000x750) -> 20230326_164446_2.jpg\nResized image 20230326_164446.jpg (500x667) -> 20230326_164446_3.jpg\nResized image 20230326_164446.jpg (667x500) -> 20230326_164446_4.jpg\nResized image 20230326_164446.jpg (250x333) -> 20230326_",
+  "back": "-2024: *Mistral AI*",
+  "sim": 0.294,
+  "ok": false,
+  "fails": [
+   "числа 10,130",
+   "сорт",
+   "термин",
+   "длина",
+   "round-trip 0.294"
+  ],
+  "sec": 4.04
+ },
+ {
+  "en": "Viola 'LE-Avantura' is shipped as partial shade in a container of 50 ml. Plant it in full sun; the partial needs well-drained soil. The price is 130 rubles and the bloom period lasts about 6 weeks.",
+  "ru": ": Mistral AI • Tekken 2\n0.0 (0)",
+  "back": "-300k: Mistral AI • Tekken • 300K tokens",
+  "sim": 0.335,
+  "ok": false,
+  "fails": [
+   "числа 130,50,6",
+   "сорт",
+   "термин",
+   "длина",
+   "round-trip 0.335"
+  ],
+  "sec": 0.41
+ },
+ {
+  "en": "Paeonia 'Cornelia Shaylor' is shipped as partial shade in a container of 1.5 m. Plant it in full sun; the partial needs well-drained soil. The price is 130 rubles and the bloom period lasts about 2 months.",
+  "ru": "-2024: *Mistral AI*",
+  "back": "-2024: &lt;th&gt;User&lt;/th>\nDolly-v2-1-2023:",
+  "sim": 0.378,
+  "ok": false,
+  "fails": [
+   "числа 1,130,2",
+   "сорт",
+   "термин",
+   "длина",
+   "round-trip 0.378"
+  ],
+  "sec": 0.48
+ },
+ {
+  "en": "Hydrangea Paniculata 'Pantone' is shipped as full sun in a container of 2 litres. Plant it in partial shade; the full needs well-drained soil. The price is 80 rubles and the bloom period lasts about 6 weeks.",
+  "ru": "-2024: *Mistral AI*",
+  "back": "-2024: &lt;th&gt;User&lt;/th>\nDolly-v2-1-tekken-2024:",
+  "sim": 0.352,
+  "ok": false,
+  "fails": [
+   "числа 2,6,80",
+   "сорт",
+   "термин",
+   "длина",
+   "round-trip 0.352"
+  ],
+  "sec": 0.52
+ },
+ {
+  "en": "Astilbe 'Look at Me' is shipped as bloom period in a container of 50 ml. Plant it in partial shade; the bloom needs well-drained soil. The price is 250 rubles and the bloom period lasts about 6 weeks.",
+  "ru": "-300k: Mistral AI • Tekken • 300K tokens",
+  "back": ": Mistral AI • Tekken 2\n0.0 (0)",
+  "sim": 0.353,
+  "ok": false,
+  "fails": [
+   "числа 250,50,6",
+   "сорт",
+   "термин",
+   "длина",
+   "round-trip 0.353"
+  ],
+  "sec": 0.42
+ },
+ {
+  "en": "Paeonia 'Cornelia Shaylor' is shipped as partial shade in a container of 3 weeks. Plant it in partial shade; the partial needs well-drained soil. The price is 80 rubles and the bloom period lasts about 3 weeks.",
+  "ru": "-2024: *Mistral AI*",
+  "back": "-2024: *Mistral AI*",
+  "sim": 0.29,
+  "ok": false,
+  "fails": [
+   "числа 3,80",
+   "сорт",
+   "термин",
+   "длина",
+   "round-trip 0.29"
+  ],
+  "sec": 0.3
+ },
+ {
+  "en": "Hosta 'Striptease' is shipped as full sun in a container of 50 ml. Plant it in full sun; the full needs well-drained soil. The price is 80 rubles and the bloom period lasts about 6 weeks.",
+  "ru": "-2024: *Mistral AI*",
+  "back": "-2024: &lt;from greatergeek.com&gt;\n\n*Tekken 7* is a fighting game developed and published by Bandai Namco Entertainment. It is the ninth installment in the Tekken series and was released worldwide in 2017. The game features a variety of characters, each with their own unique fighting style and move",
+  "sim": 0.288,
+  "ok": false,
+  "fails": [
+   "числа 50,6,80",
+   "сорт",
+   "термин",
+   "длина",
+   "round-trip 0.288"
+  ],
+  "sec": 4.01
+ },
+ {
+  "en": "Primula sieboldii is shipped as potted plant in a container of 10 cm. Plant it in partial shade; the potted needs well-drained soil. The price is 250 rubles and the bloom period lasts about 2 months.",
+  "ru": "-2024: &lt;th&gt;User&lt;/th>\nDolly-v2-1-2023:",
+  "back": "-300k: Mistral AI • Tekken • 300K tokens",
+  "sim": 0.332,
+  "ok": false,
+  "fails": [
+   "числа 10,250",
+   "сорт",
+   "термин",
+   "длина",
+   "round-trip 0.332"
+  ],
+  "sec": 0.58
+ },
+ {
+  "en": "Viola 'LE-Avantura' is shipped as potted plant in a container of 1.5 m. Plant it in full sun; the potted needs well-drained soil. The price is 700 rubles and the bloom period lasts about 6 weeks.",
+  "ru": "-2024: &lt;th&gt;User&lt;/th>\nDolly-v2-1-2023:",
+  "back": ": Mistral AI • Tekken 2\nUser uploaded a file: 2023-03-14_16.19.50.png\nResized image 2023-03-14_16.19.50.png (750x422) and saved as output.png\n```",
+  "sim": 0.385,
+  "ok": false,
+  "fails": [
+   "числа 5,6,700",
+   "сорт",
+   "термин",
+   "длина",
+   "round-trip 0.385"
+  ],
+  "sec": 1.19
+ },
+ {
+  "en": "Astilbe 'Look at Me' is shipped as full sun in a container of 50 ml. Plant it in partial shade; the full needs well-drained soil. The price is 300 rubles and the bloom period lasts about 3 weeks.",
+  "ru": "-2024: *Mistral AI*",
+  "back": "-2024: *Mistral AI*",
+  "sim": 0.321,
+  "ok": false,
+  "fails": [
+   "числа 3,300,50",
+   "сорт",
+   "термин",
+   "длина",
+   "round-trip 0.321"
+  ],
+  "sec": 0.3
+ },
+ {
+  "en": "Viola 'LE-Avantura' is shipped as potted plant in a container of 1.5 m. Plant it in full sun; the potted needs well-drained soil. The price is 130 rubles and the bloom period lasts about 3 weeks.",
+  "ru": "-2024: &lt;th&gt;User&lt;/th>\nDolly-v2-1-2023:",
+  "back": "-2024: *Mistral AI*",
+  "sim": 0.313,
+  "ok": false,
+  "fails": [
+   "числа 130,3,5",
+   "сорт",
+   "термин",
+   "длина",
+   "round-trip 0.313"
+  ],
+  "sec": 0.49
+ },
+ {
+  "en": "Viola 'LE-Avantura' is shipped as well-drained soil in a container of 3 weeks. Plant it in partial shade; the well-drained needs regular watering. The price is 80 rubles and the bloom period lasts about 6 weeks.",
+  "ru": ": Mistral AI • Tekken 2\nUser uploaded a file: 2023-03-28_16.21.36.png\nResized image 2023-03-28_16.21.36.png (750x422) and saved as: 2023-03-28_16.21.36_750x422.png\nUser uploaded a file: 2023-03-28_16.21.36_750x422.png\nResized image 2023-03-28_16.21.36_750x422.png (750x422) and saved as: 2023-03-28_16.21.36_750x422_750x422.png",
+  "back": "-2024: *Mistral AI*",
+  "sim": 0.312,
+  "ok": false,
+  "fails": [
+   "числа 3,6,80",
+   "сорт",
+   "термин",
+   "round-trip 0.312"
+  ],
+  "sec": 2.61
+ },
+ {
+  "en": "Astilbe 'Look at Me' is shipped as bare root in a container of 50 ml. Plant it in full sun; the bare needs well-drained soil. The price is 130 rubles and the bloom period lasts about 2 months.",
+  "ru": ": Mistral AI • Tekken 2\n0.0 (0)",
+  "back": "-001: *Mistral AI*",
+  "sim": 0.321,
+  "ok": false,
+  "fails": [
+   "числа 130,50",
+   "сорт",
+   "термин",
+   "длина",
+   "round-trip 0.321"
+  ],
+  "sec": 0.33
+ },
+ {
+  "en": "Viola 'LE-Avantura' is shipped as rooted cutting in a container of 10 cm. Plant it in partial shade; the rooted needs well-drained soil. The price is 450 rubles and the bloom period lasts about 2 months.",
+  "ru": ": Mistral AI • Tekken 2\nUser uploaded a file: 2023-03-21_15-36-50.mp4\n\nUSER: I'm a big fan of the Tekken series, and I was wondering if you could tell me more about the game's history and its impact on the fighting game genre.\n\nASSISTANT: I'd be happy to share some information about the Tekken series and its impact on the fighting game genre!\n\nThe Tekken series was first introduced in 1994 by Namc",
+  "back": ": Mistral AI • Tekken 2\n0.0 (0)",
+  "sim": 0.345,
+  "ok": false,
+  "fails": [
+   "числа 10,450",
+   "сорт",
+   "термин",
+   "длина",
+   "round-trip 0.345"
+  ],
+  "sec": 4.09
+ },
+ {
+  "en": "Primula sieboldii is shipped as potted plant in a container of 10 cm. Plant it in full sun; the potted needs well-drained soil. The price is 900 rubles and the bloom period lasts about 6 weeks.",
+  "ru": ": Mistral AI • Tekken 2\nUser uploaded a file: 2023-03-28_16.36.26.mp4\n\nUSER: Here is a video of the game. I'm not sure what the problem is, but I think it's a bug. I'm not sure what the problem is, but I think it's a bug. I'm not sure what the problem is, but I think it's a bug. I'm not sure what the problem is, but I think it's a bug. I'm not sure what the problem is, but I think it's a bug. I'm ",
+  "back": ": Mistral AI • Tekken 2\nUser uploaded a file: 2023-03-27_14-46-56.mp4\n\nUSER: I'm trying to figure out how to use the AI to generate a story. I'm not sure what to do.\n\nASSISTANT: I can certainly help guide you through the process of using the AI to generate a story! Here are some steps we can follow:",
+  "sim": 0.347,
+  "ok": false,
+  "fails": [
+   "числа 10,6,900",
+   "сорт",
+   "термин",
+   "длина",
+   "round-trip 0.347"
+  ],
+  "sec": 7.77
+ },
+ {
+  "en": "Hosta 'Striptease' is shipped as potted plant in a container of 3 weeks. Plant it in full sun; the potted needs well-drained soil. The price is 250 rubles and the bloom period lasts about 2 months.",
+  "ru": "-2024: *Mistral AI*",
+  "back": ": Mistral AI • Tekken 2\nUser uploaded a file: 2023-03-24_18.36.59.mp4\n\nUSER: Hey, I'm trying to get back into Tekken 7. I used to play it a lot but I haven't touched it in a while. What are some good characters to start with if I want to get back into the game?\n\nASSISTANT: Hey there! It's great to h",
+  "sim": 0.304,
+  "ok": false,
+  "fails": [
+   "числа 2,250,3",
+   "сорт",
+   "термин",
+   "длина",
+   "round-trip 0.304"
+  ],
+  "sec": 4.04
+ },
+ {
+  "en": "Viola 'LE-Avantura' is shipped as potted plant in a container of 10 cm. Plant it in partial shade; the potted needs well-drained soil. The price is 250 rubles and the bloom period lasts about 6 weeks.",
+  "ru": "-2024: *Mistral AI*",
+  "back": ": Mistral AI • Tekken 2\n0.0 (0)",
+  "sim": 0.334,
+  "ok": false,
+  "fails": [
+   "числа 10,250,6",
+   "сорт",
+   "термин",
+   "длина",
+   "round-trip 0.334"
+  ],
+  "sec": 0.36
+ },
+ {
+  "en": "Helleborus caucasicus is shipped as bare root in a container of 1.5 m. Plant it in full sun; the bare needs well-drained soil. The price is 80 rubles and the bloom period lasts about 3 weeks.",
+  "ru": "-2024: *Mistral AI*",
+  "back": "-2024: *Mistral AI*",
+  "sim": 0.255,
+  "ok": false,
+  "fails": [
+   "числа 1,3,5",
+   "сорт",
+   "термин",
+   "длина",
+   "round-trip 0.255"
+  ],
+  "sec": 0.3
+ },
+ {
+  "en": "Hydrangea Paniculata 'Pantone' is shipped as partial shade in a container of 2 litres. Plant it in partial shade; the partial needs well-drained soil. The price is 700 rubles and the bloom period lasts about 6 weeks.",
+  "ru": ": Mistral AI • Tekken 2\nUser uploaded a file: 1682466643568_0.png\nResized image 1682466643568_0.png (750x422 pixels, file size: 106 KB, download)\nUser uploaded a file: 1682466643568_1.png\nResized image 1682466643568_1.png (750x422 pixels, file size: 106 KB, download)\nUser uploaded a file: 1682466643568_2.png\nResized image 1682466643568_2.png (750x422 pixels, file size: 106 KB, download)\nUser uploa",
+  "back": "-2024: *Mistral AI*",
+  "sim": 0.295,
+  "ok": false,
+  "fails": [
+   "числа 6,700",
+   "сорт",
+   "термин",
+   "длина",
+   "round-trip 0.295"
+  ],
+  "sec": 4.04
+ },
+ {
+  "en": "Helleborus caucasicus is shipped as well-drained soil in a container of 3 weeks. Plant it in full sun; the well-drained needs regular watering. The price is 1000 rubles and the bloom period lasts about 2 months.",
+  "ru": ": Mistral AI • Tekken 2\nUser uploaded a file: 20230608_165826.jpg\nResized image 20230608_165826.jpg (750x1000, JPG)\n\n🌟 **Welcome to the Tekken World Tour 2023!** 🌟\n\n📅 **Date:** June 8th, 2023\n🕒 **Time:** 16:00 UTC\n📍 **Location:** Paris, France\n🏆 **Tournament:** Tekken World Tour 2023 - Paris Major\n🎮 **Game:** Tekken 7\n🏆 **Prize Pool:** $100,000 USD\n\n🏆 **Winners:**\n- 1st Place: **Arslan \"Arslan Ash",
+  "back": "-2024: &lt;th&gt;User&lt;/th>\nDolly-v2-1-2023:",
+  "sim": 0.332,
+  "ok": false,
+  "fails": [
+   "сорт",
+   "термин",
+   "длина",
+   "round-trip 0.332"
+  ],
+  "sec": 4.22
+ },
+ {
+  "en": "Paeonia 'Cornelia Shaylor' is shipped as potted plant in a container of 2 litres. Plant it in full sun; the potted needs well-drained soil. The price is 900 rubles and the bloom period lasts about 6 weeks.",
+  "ru": "-2024: *Mistral AI*",
+  "back": "-2024: *Mistral AI*",
+  "sim": 0.283,
+  "ok": false,
+  "fails": [
+   "числа 2,6,900",
+   "сорт",
+   "термин",
+   "длина",
+   "round-trip 0.283"
+  ],
+  "sec": 0.3
+ },
+ {
+  "en": "Viola 'LE-Avantura' is shipped as full sun in a container of 50 ml. Plant it in partial shade; the full needs well-drained soil. The price is 130 rubles and the bloom period lasts about 6 weeks.",
+  "ru": "-2024: *Mistral AI*",
+  "back": "-2024: &lt;th&gt;User&lt;/th>\nDolly-v2-1-2023:",
+  "sim": 0.389,
+  "ok": false,
+  "fails": [
+   "числа 130,50,6",
+   "сорт",
+   "термин",
+   "длина",
+   "round-trip 0.389"
+  ],
+  "sec": 0.48
+ },
+ {
+  "en": "Primula sieboldii is shipped as full sun in a container of 50 ml. Plant it in full sun; the full needs well-drained soil. The price is 80 rubles and the bloom period lasts about 6 weeks.",
+  "ru": "-2024: &lt;th&gt;User&lt;/th>\nDolly-v2-1-2023:",
+  "back": "-2024: &lt;th&gt;User&lt;/th>\nDolly-v2-1-2023:",
+  "sim": 0.36,
+  "ok": false,
+  "fails": [
+   "числа 50,6,80",
+   "сорт",
+   "термин",
+   "длина",
+   "round-trip 0.36"
+  ],
+  "sec": 0.66
+ },
+ {
+  "en": "Hemerocallis 'Destined to See' is shipped as potted plant in a container of 50 ml. Plant it in full sun; the potted needs well-drained soil. The price is 450 rubles and the bloom period lasts about 6 weeks.",
+  "ru": "-2024: &lt;th&gt;User&lt;/th>\nDolly-v2-1-2023:",
+  "back": "-2024: &lt;th&gt;User&lt;/th>\nDolly-v2-1-2023:",
+  "sim": 0.364,
+  "ok": false,
+  "fails": [
+   "числа 450,50,6",
+   "сорт",
+   "термин",
+   "длина",
+   "round-trip 0.364"
+  ],
+  "sec": 0.67
+ },
+ {
+  "en": "Hemerocallis 'Destined to See' is shipped as potted plant in a container of 10 cm. Plant it in full sun; the potted needs well-drained soil. The price is 80 rubles and the bloom period lasts about 6 weeks.",
+  "ru": ": Mistral AI • Tekken 2\nUser uploaded a file: 1676646474448_0.png\nResized image 1676646474448_0.png (750x422 pixels, file size: 100 KB, download)\nUser uploaded a file: 1676646474448_1.png\nResized image 1676646474448_1.png (750x422 pixels, file size: 100 KB, download)\nUser uploaded a file: 1676646474448_2.png\nResized image 1676646474448_2.png (750x422 pixels, file size: 100 KB, download)\nUser uploa",
+  "back": "-2024: *Mistral AI*",
+  "sim": 0.341,
+  "ok": false,
+  "fails": [
+   "числа 10,6,80",
+   "сорт",
+   "термин",
+   "длина",
+   "round-trip 0.341"
+  ],
+  "sec": 4.03
+ },
+ {
+  "en": "Hemerocallis 'Destined to See' is shipped as partial shade in a container of 50 ml. Plant it in full sun; the partial needs well-drained soil. The price is 80 rubles and the bloom period lasts about 6 weeks.",
+  "ru": "-2024: &lt;th&gt;User&lt;/th>\nDolly-v2-1-2023:",
+  "back": ": Mistral AI • Tekken 2\n0.0 (0)",
+  "sim": 0.37,
+  "ok": false,
+  "fails": [
+   "числа 50,6,80",
+   "сорт",
+   "термин",
+   "длина",
+   "round-trip 0.37"
+  ],
+  "sec": 0.52
+ },
+ {
+  "en": "Paeonia 'Cornelia Shaylor' is shipped as partial shade in a container of 3 weeks. Plant it in full sun; the partial needs well-drained soil. The price is 150 rubles and the bloom period lasts about 3 weeks.",
+  "ru": "-2024: *Mistral AI*",
+  "back": "-2024: *Mistral AI*",
+  "sim": 0.288,
+  "ok": false,
+  "fails": [
+   "числа 150,3",
+   "сорт",
+   "термин",
+   "длина",
+   "round-trip 0.288"
+  ],
+  "sec": 0.3
+ },
+ {
+  "en": "Primula sieboldii is shipped as winter Hardy in a container of 50 ml. Plant it in partial shade; the winter needs well-drained soil. The price is 150 rubles and the bloom period lasts about 6 weeks.",
+  "ru": ": Mistral AI • Tekken 2\nUser uploaded a file: 2023-06-05_16.29.29.png\nResized image 2023-06-05_16.29.29.png (750x422) and saved as output_2023-06-05_16.29.29.png\n```",
+  "back": ": Mistral AI • Tekken 2\n0.0 (0)",
+  "sim": 0.322,
+  "ok": false,
+  "fails": [
+   "числа 150,50,6",
+   "сорт",
+   "термин",
+   "round-trip 0.322"
+  ],
+  "sec": 1.29
+ },
+ {
+  "en": "Paeonia 'Cornelia Shaylor' is shipped as well-drained soil in a container of 50 ml. Plant it in full sun; the well-drained needs regular watering. The price is 700 rubles and the bloom period lasts about 6 weeks.",
+  "ru": "-2024: *Mistral AI*",
+  "back": "-2024: *Mistral AI*",
+  "sim": 0.285,
+  "ok": false,
+  "fails": [
+   "числа 50,6,700",
+   "сорт",
+   "термин",
+   "длина",
+   "round-trip 0.285"
+  ],
+  "sec": 0.3
+ },
+ {
+  "en": "Helleborus caucasicus is shipped as rooted cutting in a container of 10 cm. Plant it in partial shade; the rooted needs well-drained soil. The price is 700 rubles and the bloom period lasts about 2 months.",
+  "ru": "-2024: *Mistral AI*",
+  "back": "-2024: *Mistral AI*",
+  "sim": 0.272,
+  "ok": false,
+  "fails": [
+   "числа 10,2,700",
+   "сорт",
+   "термин",
+   "длина",
+   "round-trip 0.272"
+  ],
+  "sec": 0.3
+ },
+ {
+  "en": "Hydrangea Paniculata 'Pantone' is shipped as bare root in a container of 50 ml. Plant it in full sun; the bare needs well-drained soil. The price is 130 rubles and the bloom period lasts about 6 weeks.",
+  "ru": "-2024: *Mistral AI*",
+  "back": "-2024: *Mistral AI*",
+  "sim": 0.277,
+  "ok": false,
+  "fails": [
+   "числа 130,50,6",
+   "сорт",
+   "термин",
+   "длина",
+   "round-trip 0.277"
+  ],
+  "sec": 0.3
+ },
+ {
+  "en": "Astilbe 'Look at Me' is shipped as winter Hardy in a container of 1.5 m. Plant it in partial shade; the winter needs well-drained soil. The price is 900 rubles and the bloom period lasts about 6 weeks.",
+  "ru": "-2024: &lt;th&gt;User&lt;/th>\nDolly-v2-1-2023:",
+  "back": "-2024: &lt;th&gt;User&lt;/th>\nDolly-v2-1-2023:",
+  "sim": 0.371,
+  "ok": false,
+  "fails": [
+   "числа 5,6,900",
+   "сорт",
+   "термин",
+   "длина",
+   "round-trip 0.371"
+  ],
+  "sec": 0.67
+ },
+ {
+  "en": "Phlox paniculata is shipped as bare root in a container of 10 cm. Plant it in full sun; the bare needs well-drained soil. The price is 1000 rubles and the bloom period lasts about 6 weeks.",
+  "ru": "-2024: *Mistral AI*",
+  "back": "-2024: &lt;th&gt;User&lt;/th>\nDolly-v2-1-2023:",
+  "sim": 0.347,
+  "ok": false,
+  "fails": [
+   "числа 10,1000,6",
+   "сорт",
+   "термин",
+   "длина",
+   "round-trip 0.347"
+  ],
+  "sec": 0.48
+ }
+]

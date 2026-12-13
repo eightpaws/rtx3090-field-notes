@@ -1,0 +1,14 @@
+[
+ {
+  "ctx": 32768,
+  "ok": false,
+  "sec": 0.0,
+  "answer": "ОШИБКА HTTP Error 400: Bad Request"
+ },
+ {
+  "ctx": 65536,
+  "ok": false,
+  "sec": 0.1,
+  "answer": "ОШИБКА HTTP Error 400: Bad Request"
+ }
+]

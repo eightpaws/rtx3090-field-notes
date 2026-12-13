@@ -1,0 +1,37 @@
+{
+ "card": "H9",
+ "timestamp": "2026-12-06T21:02:24",
+ "checks": {
+  "integrity": {
+   "magic": "GGUF",
+   "size": 12109566624
+  },
+  "vram_before_mib": 266,
+  "load": {
+   "ready": true,
+   "peak_vram_mib": 11831
+  },
+  "answer": {
+   "bytes": 114,
+   "empty": false
+  },
+  "determinism": {
+   "distinct": 2
+  },
+  "json_schema": {
+   "valid": false
+  },
+  "prompt_tokens": 2468,
+  "clients_wall_s": {
+   "1": 0.26,
+   "8": 0.97
+  },
+  "bench": [
+   "          pp512 |     5622.12 ± 259.69 |",
+   "          tg128 |        201.32 ± 0.32 |"
+  ],
+  "thermals": "56, 1800 MHz, 261.59 W"
+ },
+ "model": "/srv/media/models-dl/gpt-oss-20b/gpt-oss-20b-MXFP4.gguf",
+ "ncmoe": 0
+}

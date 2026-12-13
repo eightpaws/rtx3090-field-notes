@@ -1,0 +1,8 @@
+{
+ "model": "/srv/media/models-dl/qwen38-27b/Qwen3.8-27B-UD-IQ4_XS.gguf",
+ "task": "l3",
+ "n": 40,
+ "ok": 10,
+ "sim": 0.951,
+ "sec": 3.4
+}

@@ -1,0 +1,29 @@
+{
+ "card": "3090-A10",
+ "label": "speculation 0.5B",
+ "timestamp": "20261207T220759",
+ "exit_code": 0,
+ "checks": {
+  "7b": {
+   "base": {
+    "predicted_per_second": 105.8,
+    "prompt_per_second": 154.9,
+    "predicted_n": 128
+   },
+   "with_draft": {
+    "error": "<urlopen error [Errno 111] Connection refused>"
+   },
+   "gain_pct": null
+  },
+  "14b": {
+   "base": {
+    "error": "<urlopen error [Errno 111] Connection refused>"
+   },
+   "with_draft": {
+    "error": "<urlopen error [Errno 111] Connection refused>"
+   },
+   "gain_pct": null
+  }
+ },
+ "output_tail": ""
+}

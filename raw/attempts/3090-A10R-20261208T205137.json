@@ -1,0 +1,63 @@
+{
+ "card": "3090-A10R",
+ "label": "speculation 0.5B (retry)",
+ "timestamp": "20261208T205137",
+ "exit_code": 0,
+ "checks": {
+  "draft": "/srv/media/models-dl/draft-05b/qwen2.5-0.5b-instruct-q8_0.gguf",
+  "7b": {
+   "base": {
+    "tg": 124.2,
+    "pp": 210.0,
+    "predicted_n": 128,
+    "draft_n": 0,
+    "draft_accepted": 0
+   },
+   "with_draft": {
+    "tg": 159.5,
+    "pp": 212.9,
+    "predicted_n": 128,
+    "draft_n": 95,
+    "draft_accepted": 95
+   },
+   "gain_pct": 28.4,
+   "tried": [
+    {
+     "args": [
+      "--spec-draft-ngl",
+      "99"
+     ],
+     "up": true
+    }
+   ]
+  },
+  "14b": {
+   "base": {
+    "tg": 75.0,
+    "pp": 201.3,
+    "predicted_n": 128,
+    "draft_n": 0,
+    "draft_accepted": 0
+   },
+   "with_draft": {
+    "tg": 113.7,
+    "pp": 156.9,
+    "predicted_n": 128,
+    "draft_n": 96,
+    "draft_accepted": 94
+   },
+   "gain_pct": 51.6,
+   "tried": [
+    {
+     "args": [
+      "--spec-draft-ngl",
+      "99"
+     ],
+     "up": true
+    }
+   ]
+  },
+  "server_log_tail": "92.715 I slot print_timing: id  0 | task 0 |       total time =    1722.29 ms /   134 tokens\n0.22.692.734 I slot print_timing: id  0 | task 0 |    graphs reused =        127\n0.22.692.744 I slot print_timing: id  0 | task 0 |   graph reallocs =          0    /     0        (same size) / (changed size)\n0.22.692.809 I slot      release: id  0 | task 0 | stop processing: n_tokens = 133, truncated = 0\n0 | task 0 |    graphs reused =         32\n0.04.587.011 I slot print_timing: id  0 | task 0 |   graph reallocs =          0    /     0        (same size) / (changed size)\n0.04.587.027 I slot print_timing: id  0 | task 0 | draft acceptance = 0.97917 (   94 accepted /    96 generated), mean len =  3.94\n0.04.587.127 I slot      release: id  0 | task 0 | stop processing: n_tokens = 133, truncated = 0\n"
+ },
+ "output_tail": ""
+}

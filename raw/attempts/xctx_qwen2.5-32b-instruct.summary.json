@@ -1,0 +1,26 @@
+{
+ "model": "qwen2.5-32b-instruct",
+ "sizes": [
+  16384,
+  32768
+ ],
+ "server_ctx": 33792,
+ "kv": "q8_0",
+ "best_ctx": 32768,
+ "rows": [
+  {
+   "ctx": 16384,
+   "ok": true,
+   "sec": 16.8,
+   "prompt_tokens": 15918,
+   "answer": "TRX-8842-FLOWER."
+  },
+  {
+   "ctx": 32768,
+   "ok": true,
+   "sec": 35.1,
+   "prompt_tokens": 31753,
+   "answer": "TRX-8842-FLOWER."
+  }
+ ]
+}

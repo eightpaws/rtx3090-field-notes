@@ -1,0 +1,61 @@
+{
+ "card": "3090-Q6",
+ "label": "20 кадров в Ozon 900x1200",
+ "timestamp": "20261208T213722",
+ "exit_code": 0,
+ "checks": {
+  "n": 20,
+  "wall_s": 8.7,
+  "size_ok": true,
+  "max_kb": 334.7,
+  "under_10mb": true,
+  "rows": [
+   {
+    "file": "a4_01_ozon.jpg",
+    "size": [
+     900,
+     1200
+    ],
+    "kb": 167.8,
+    "sec": 0.51
+   },
+   {
+    "file": "a4_02_ozon.jpg",
+    "size": [
+     900,
+     1200
+    ],
+    "kb": 334.7,
+    "sec": 0.47
+   },
+   {
+    "file": "a4_03_ozon.jpg",
+    "size": [
+     900,
+     1200
+    ],
+    "kb": 264.4,
+    "sec": 0.48
+   },
+   {
+    "file": "a4_04_ozon.jpg",
+    "size": [
+     900,
+     1200
+    ],
+    "kb": 316.4,
+    "sec": 0.48
+   },
+   {
+    "file": "a4_05_ozon.jpg",
+    "size": [
+     900,
+     1200
+    ],
+    "kb": 314.7,
+    "sec": 0.48
+   }
+  ]
+ },
+ "output_tail": ""
+}

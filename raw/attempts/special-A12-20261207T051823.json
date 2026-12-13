@@ -1,0 +1,15 @@
+{
+ "card": "A12",
+ "model": "/models/qwen3-30b-a3b.gguf",
+ "ncmoe": 0,
+ "timestamp": "2026-12-07T05:18:11",
+ "harness_sha256": "cf339e5f9873afc6",
+ "seed": 7,
+ "checks": {
+  "ready": true,
+  "tools": {
+   "tasks": 12,
+   "valid_calls": 8
+  }
+ }
+}

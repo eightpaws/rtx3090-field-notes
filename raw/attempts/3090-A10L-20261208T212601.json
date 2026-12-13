@@ -1,0 +1,43 @@
+{
+ "card": "3090-A10L",
+ "label": "speculation 0.5B на 512 токенах",
+ "timestamp": "20261208T212601",
+ "exit_code": 0,
+ "checks": {
+  "7b": {
+   "base": {
+    "tg": 124.5,
+    "pp": 242.7,
+    "predicted_n": 215,
+    "draft_n": 0,
+    "draft_accepted": 0
+   },
+   "with_draft": {
+    "tg": 124.8,
+    "pp": 309.1,
+    "predicted_n": 215,
+    "draft_n": 0,
+    "draft_accepted": 0
+   },
+   "gain_pct": 0.2
+  },
+  "14b": {
+   "base": {
+    "tg": 74.7,
+    "pp": 195.2,
+    "predicted_n": 512,
+    "draft_n": 0,
+    "draft_accepted": 0
+   },
+   "with_draft": {
+    "tg": 74.7,
+    "pp": 230.0,
+    "predicted_n": 512,
+    "draft_n": 0,
+    "draft_accepted": 0
+   },
+   "gain_pct": 0.0
+  }
+ },
+ "output_tail": ""
+}

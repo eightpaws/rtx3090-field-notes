@@ -1,0 +1,33 @@
+{
+ "card": "3090-Q2",
+ "label": "27B 32k + needle",
+ "timestamp": "20261207T221806",
+ "exit_code": 0,
+ "checks": {
+  "ready": true,
+  "model": "/srv/media/models-dl/qwen38-27b/Qwen3.8-27B-UD-IQ4_XS.gguf",
+  "long_prompt": {
+   "prompt_tokens": 32225,
+   "prefill_tps": 1269,
+   "decode_tps": 40,
+   "wall_s": 26.6,
+   "answer": "\n\n<think>\nThe user is asking a question in Russian: \"в каком ящике лежит партия сирени Нобл?\" which translates to \"in which box is the batch of Noble lilac?\"\n\nLooking through the text",
+   "needle_found": false
+  },
+  "needle": {
+   "0.1": {
+    "found": false,
+    "answer": "\n\n<think>\nThe user is asking a question in Russian: \"в каком ящике лежит партия сирени Нобл?\" which translates to \""
+   },
+   "0.5": {
+    "found": false,
+    "answer": "\n\n<think>\nThe user is asking \"в каком ящике лежит партия сирени Нобл?\" (In which box is the batch of Noble"
+   },
+   "0.9": {
+    "found": false,
+    "answer": "\n\n<think>\nThe user is asking a question in Russian: \"в каком ящике лежит партия сирени Нобл?\" which translates to \""
+   }
+  }
+ },
+ "output_tail": ""
+}

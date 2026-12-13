@@ -1,0 +1,14 @@
+[
+ {
+  "file": "8marta.jpg",
+  "answer": "ОШИБКА HTTP Error 500: Internal Server Error"
+ },
+ {
+  "file": "biznes.jpg",
+  "answer": "ОШИБКА HTTP Error 500: Internal Server Error"
+ },
+ {
+  "file": "dostavka.jpg",
+  "answer": "ОШИБКА HTTP Error 500: Internal Server Error"
+ }
+]

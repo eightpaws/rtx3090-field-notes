@@ -1,0 +1,10 @@
+{
+ "model": "/models/rocinante-12b.gguf",
+ "task": "l8",
+ "n": 300,
+ "acc": 0.0,
+ "macro_f1": 0,
+ "unknown": 300,
+ "sec": 0.15,
+ "set": "l8b_items.json"
+}

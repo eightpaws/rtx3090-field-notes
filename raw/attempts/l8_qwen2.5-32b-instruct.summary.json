@@ -1,0 +1,9 @@
+{
+ "model": "/models/qwen2.5-32b-instruct.gguf",
+ "task": "l8",
+ "n": 300,
+ "acc": 0.947,
+ "macro_f1": 0.948,
+ "unknown": 0,
+ "sec": 0.13
+}

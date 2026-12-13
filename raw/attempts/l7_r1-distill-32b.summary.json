@@ -1,0 +1,9 @@
+{
+ "model": "r1-distill-32b",
+ "task": "l7",
+ "n": 40,
+ "ok": 26,
+ "answer": "11/20",
+ "refuse": "15/20",
+ "sec": 8.63
+}

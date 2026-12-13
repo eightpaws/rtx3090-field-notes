@@ -1,0 +1,23 @@
+{
+ "card": "3090-Q4",
+ "label": "полный цикл карточки",
+ "timestamp": "20261207T231210",
+ "exit_code": 0,
+ "checks": {
+  "sdxl_1024": {
+   "sec": 9.84,
+   "vram_gb": 8.95
+  },
+  "cutout_error": "Unrecognized model in /srv/media/models-dl/biorefnet. Should have a `model_type` key in its config.json.",
+  "upscale_a4": {
+   "sec": 7.78,
+   "out": "/home/hermes/3090-runs/q4_card_a4.png",
+   "size": [
+    2480,
+    3508
+   ]
+  },
+  "total_s": 17.6
+ },
+ "output_tail": ""
+}

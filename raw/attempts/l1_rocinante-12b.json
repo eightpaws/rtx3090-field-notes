@@ -1,0 +1,299 @@
+[
+ {
+  "id": "product:2721",
+  "title": "Фиалка Strawberry Wave, укорененный",
+  "text": "-300k: *Mistral AI*",
+  "sec": 0.17,
+  "chars": 19,
+  "fails": [
+   "длина 19",
+   "сорт",
+   "числа 300"
+  ],
+  "soft": [],
+  "ok": false,
+  "ok_relaxed": false
+ },
+ {
+  "id": "product:4328",
+  "title": "Адениум Orange Narcissus",
+  "text": "-001: *The following is an automatically generated report placed on a public repository, using a general template.*\n\n*This is a report on the performance of the Mistral AI model, specifically the v7-tekken-001 model, in the context of a conversation with a user.*\n\n**Model Name:** v7-tekken-001\n\n**User:** Assistant\n\n**Date:** 2023-03-14 12:34:21\n\n**Interaction:**\n\n1. User: Hello!\n\n2. Assistant: Hi there! How can I help you today?\n\n3. User: Can you tell me about the latest advancements in AI?\n\n4. Assistant: Sure! AI has been making significant strides in recent years. One of the most notable advancements is the development of large language models like myself. These models are trained on vast amounts of data and can generate human-like text, making them useful for a wide range of applications, from chatbots to content creation tools. Another exciting area of progress is in the field of computer vision, where AI is being used to analyze images and videos with increasing accuracy and sophistication. For example, AI is now being used in autonomous vehicles to detect and respond to objects on the road. There have also been significant advancements in natural language processing, with AI now able to understand and generate human language with greater nuance and complexity than ever before.\n\n5. User: That's really interesting. Do you think AI will replace human jobs?\n\n6. Assistant: It's a complex question. While AI has the potential to automate certain tasks and jobs, it's also creating new opportunities and industries. According to a report by the World Economic Forum, while AI may displace 85 million jobs by 2025, it could also create 97 million new jobs in the same period. However, it's important for society to invest in education and training programs to help workers adapt to the changing job market and ensure that the benefits of AI are distributed equitably.\n\n7. User: Thanks for the information. Have a great day!\n\n8. Assistant: You're welcome! Feel free to ask if you have any other questions. Have a wonderful day!\n\n**Analysis:**\n\n* The user initiated a conversation by saying hello and asking about the latest advancements in AI.\n* The assistant provided a detailed and informative response, highlighting some of the key areas of progress in AI, such as large language models, computer vision, and natural language processing.\n* The user then asked a follow-up question about the potential impact of AI on employment, to which the assistant provided a nuanced and balanced response, acknowledging both the potential for job displacement and the creation of new opportunities.\n* The conversation concluded with the user expressing gratitude and the assistant wishing them a good day.\n* Overall, the assistant's responses were accurate, informative, and demonstrated a good understanding of the subject matter. The conversation flowed smoothly, with the assistant providing relevant and engaging information in response to the user's questions.",
+  "sec": 6.87,
+  "chars": 2976,
+  "fails": [
+   "длина 2976",
+   "сорт",
+   "числа 001,03,12",
+   "markdown"
+  ],
+  "soft": [],
+  "ok": false,
+  "ok_relaxed": false
+ },
+ {
+  "id": "product:3783",
+  "title": "Фиалка Pat Champagne, детка",
+  "text": "User uploaded a file: 2023-03-19_19.04.29_0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+  "sec": 7.76,
+  "chars": 715,
+  "fails": [
+   "сорт",
+   "числа 0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000,03,04"
+  ],
+  "soft": [
+   "длина 715"
+  ],
+  "ok": false,
+  "ok_relaxed": false
+ },
+ {
+  "id": "product:3827",
+  "title": "Лилейник, Eye on America",
+  "text": ": Mistral AI • Tekken 2\nUser uploaded a file: 1668474044572_0.txt\n\n### Transcript of Automated Chatbot Conversation Session\nMe: Hello!\n\n*You are in a cozy living room. The walls are painted a soft blue, and the furniture is arranged in a comfortable seating area. A bookshelf filled with novels and non-fiction books stands against one wall. The room is well-lit by a large window that looks out onto a peaceful garden.*\n\nChatbot: Hello! Welcome to my home. How can I assist you today?",
+  "sec": 1.48,
+  "chars": 485,
+  "fails": [
+   "сорт",
+   "числа 1668474044572",
+   "markdown"
+  ],
+  "soft": [],
+  "ok": false,
+  "ok_relaxed": false
+ },
+ {
+  "id": "product:2420",
+  "title": "Фиалка Reigning Beauty",
+  "text": ": Mistral AI • Tekken 2\n0.0 (0)",
+  "sec": 0.2,
+  "chars": 31,
+  "fails": [
+   "длина 31",
+   "сорт"
+  ],
+  "soft": [],
+  "ok": false,
+  "ok_relaxed": false
+ },
+ {
+  "id": "product:3754",
+  "title": "Примула зибольда белая",
+  "text": "-3: Mistral AI • Tekken 3 • 2023",
+  "sec": 0.21,
+  "chars": 32,
+  "fails": [
+   "длина 32",
+   "сорт",
+   "числа 2023"
+  ],
+  "soft": [],
+  "ok": false,
+  "ok_relaxed": false
+ },
+ {
+  "id": "product:3773",
+  "title": "Аквилегия",
+  "text": "-001: *Mistral AI*",
+  "sec": 0.14,
+  "chars": 18,
+  "fails": [
+   "длина 18",
+   "числа 001"
+  ],
+  "soft": [],
+  "ok": false,
+  "ok_relaxed": false
+ },
+ {
+  "id": "product:2915",
+  "title": "Хоста Tokudama Flavocircinalis",
+  "text": ": Mistral AI • Tekken 2\n0.0 (0)",
+  "sec": 0.2,
+  "chars": 31,
+  "fails": [
+   "длина 31",
+   "сорт"
+  ],
+  "soft": [],
+  "ok": false,
+  "ok_relaxed": false
+ },
+ {
+  "id": "product:2423",
+  "title": "Гортензия Грандифлора",
+  "text": "-2024: &lt;th&gt;User&lt;/th>\nDolly-v2-11b: &lt;th&gt;Assistant&lt;/th&gt;",
+  "sec": 0.43,
+  "chars": 74,
+  "fails": [
+   "длина 74",
+   "сорт",
+   "числа 11,2024"
+  ],
+  "soft": [],
+  "ok": false,
+  "ok_relaxed": false
+ },
+ {
+  "id": "product:3483",
+  "title": "Фиалка ЛЕ-Айседора",
+  "text": "-300k: Mistral AI • Tekken • 300K tokens",
+  "sec": 0.23,
+  "chars": 40,
+  "fails": [
+   "длина 40",
+   "сорт",
+   "числа 300"
+  ],
+  "soft": [],
+  "ok": false,
+  "ok_relaxed": false
+ },
+ {
+  "id": "product:4728",
+  "title": "Фиалка АВ-Шелковые розы",
+  "text": "-3-20230307-0945-8f.sav\nimport java.io.FileInputStream;\nimport java.io.FileOutputStream;\nimport java.io.IOException;\nimport java.io.ObjectInputStream;\nimport java.io.ObjectOutputStream;\nimport java.io.Serializable;\n\npublic class SavableClass implements Serializable{\n\tint x, y;\n\n\tpublic SavableClass(int x, int y) {\n\t\tthis.x = x;\n\t\tthis.y = y;\n\t}\n\n\tpublic void save(String fileName) throws IOException{\n\t\tObjectOutputStream out = new ObjectOutputStream(new FileOutputStream(fileName));\n\t\tout.writeObject(this);\n\t\tout.close();\n\t}\n\n\tpublic static SavableClass load(String fileName) throws IOException, ClassNotFoundException{\n\t\tObjectInputStream in = new ObjectInputStream(new FileInputStream(fileName));\n\t\tSavableClass sc = (SavableClass) in.readObject();\n\t\tin.close();\n\t\treturn sc;\n\t}\n\n\tpublic static void main(String[] args) throws IOException, ClassNotFoundException{\n\t\tSavableClass sc = new SavableClass(10, 20);\n\t\tsc.save(\"test.sav\");\n\t\tSavableClass loaded = SavableClass.load(\"test.sav\");\n\t\tSystem.out.println(\"x: \" + loaded.x + \" y: \" + loaded.y);\n\t}\n}",
+  "sec": 3.16,
+  "chars": 1058,
+  "fails": [
+   "длина 1058",
+   "сорт",
+   "числа 0945,10,20"
+  ],
+  "soft": [],
+  "ok": false,
+  "ok_relaxed": false
+ },
+ {
+  "id": "product:2210",
+  "title": "Фиалка Зима улыбается",
+  "text": ": Mistral AI • Tekken 2\n$ \\text{The character is a human. The character is a woman. The character is a fighter. The character is a martial artist. The character is a boxer. The character is a boxer. The character is a boxer. The character is a boxer. The character is a boxer. The character is a boxer. The character is a boxer. The character is a boxer. The character is a boxer. The character is a boxer. The character is a boxer. The character is a boxer. The character is a boxer. The character is a boxer. The character is a boxer. The character is a boxer. The character is a boxer. The character is a boxer. The character is a boxer. The character is a boxer. The character is a boxer. The character is a boxer. The character is a boxer. The character is a boxer. The character is a boxer. The character is a boxer. The character is a boxer. The character is a boxer. The character is a boxer. The character is a boxer. The character is a boxer. The character is a boxer. The character is a boxer. The character is a boxer. The character is a boxer. The character is a boxer. The character is a boxer. The character is a boxer. The character is a boxer. The character is a boxer. The character is a boxer. The character is a boxer. The character is a boxer. The character is a boxer. The character is a boxer. The character is a boxer. The character is a boxer. The character is a boxer. The character is a boxer. The character is a boxer. The character is a boxer. The character is a boxer. The character is a boxer. The character is a boxer. The character is a boxer. The character is a boxer. The character is a boxer. The character is a boxer. The character is a boxer. The character is a boxer. The character is a boxer. The character is a boxer. The character is a boxer. The character is a boxer. The character is a boxer. The character is a boxer. The character is a boxer. The character is a boxer. The character is a boxer. The character is a boxer. The character is a boxer. The character is a boxer. The character is a boxer. The character is a boxer. The character is a boxer. The character is a boxer. The character is a boxer. The character is a boxer. The character is a boxer. The character is a boxer. The character is a boxer. The character is a boxer. The character is a boxer. The character is a boxer. The character is a boxer. The character is a boxer. The character is a boxer. The character is a boxer. The character is a boxer. The character is a boxer. The character is a boxer. The character is a boxer. The character is a boxer. The character is a boxer. The character is",
+  "sec": 7.77,
+  "chars": 2607,
+  "fails": [
+   "длина 2607",
+   "сорт"
+  ],
+  "soft": [],
+  "ok": false,
+  "ok_relaxed": false
+ },
+ {
+  "id": "product:2247",
+  "title": "Астильба Розовая",
+  "text": "-750k: *Mistral AI*",
+  "sec": 0.2,
+  "chars": 19,
+  "fails": [
+   "длина 19",
+   "сорт",
+   "числа 750"
+  ],
+  "soft": [],
+  "ok": false,
+  "ok_relaxed": false
+ },
+ {
+  "id": "product:3476",
+  "title": "Фиалка РС-Елизавета",
+  "text": "-001: *Mistral AI*",
+  "sec": 0.14,
+  "chars": 18,
+  "fails": [
+   "длина 18",
+   "сорт",
+   "числа 001"
+  ],
+  "soft": [],
+  "ok": false,
+  "ok_relaxed": false
+ },
+ {
+  "id": "product:3509",
+  "title": "Фиалка ЛЕ-Айседора, укорененный",
+  "text": "-300k: *Mistral AI*",
+  "sec": 0.15,
+  "chars": 19,
+  "fails": [
+   "длина 19",
+   "сорт",
+   "числа 300"
+  ],
+  "soft": [],
+  "ok": false,
+  "ok_relaxed": false
+ },
+ {
+  "id": "product:4815",
+  "title": "Адениум, Мультипрививка 26",
+  "text": "@0.4b\n```",
+  "sec": 0.09,
+  "chars": 9,
+  "fails": [
+   "длина 9",
+   "сорт"
+  ],
+  "soft": [],
+  "ok": false,
+  "ok_relaxed": false
+ },
+ {
+  "id": "product:3043",
+  "title": "Фиалка ЕК-Седая Дама, детка",
+  "text": "-3-16k-20230324",
+  "sec": 0.18,
+  "chars": 15,
+  "fails": [
+   "длина 15",
+   "сорт",
+   "числа 16,20230324"
+  ],
+  "soft": [],
+  "ok": false,
+  "ok_relaxed": false
+ },
+ {
+  "id": "product:3706",
+  "title": "Лилейник, Tequila and Lime",
+  "text": ": *Mistral AI*",
+  "sec": 0.1,
+  "chars": 14,
+  "fails": [
+   "длина 14",
+   "сорт"
+  ],
+  "soft": [],
+  "ok": false,
+  "ok_relaxed": false
+ },
+ {
+  "id": "product:1991",
+  "title": "Фиалка Rosie Ruffles sport",
+  "text": "-2024: &lt;th>Prompt&lt;/th>\n      <th>Response&lt;/th>\n    </tr>\n  </thead>\n  <tbody>\n    <tr>\n      <td>\n        &lt;th>User&lt;/th>\n      </td>\n      <td>\n        &lt;th>Assistant&lt;/th>\n      </td>\n    </tr>\n    <tr>\n      <td>\n        &lt;th>User&lt;/th>\n      </td>\n      <td>\n        &lt;th>Assistant&lt;/th>\n      </td>\n    </tr>\n    <tr>\n      <td>\n        &lt;th>User&lt;/th>\n      </td>\n      <td>\n        &lt;th>Assistant&lt;/th>\n      </td>\n    </tr>\n    <tr>\n      <td>\n        &lt;th>User&lt;/th>\n      </td>\n      <td>\n        &lt;th>Assistant&lt;/th>\n      </td>\n    </tr>\n    <tr>\n      <td>\n        &lt;th>User&lt;/th>\n      </td>\n      <td>\n        &lt;th>Assistant&lt;/th>\n      </td>\n    </tr>\n    <tr>\n      <td>\n        &lt;th>User&lt;/th>\n      </td>\n      <td>\n        &lt;th>Assistant&lt;/th>\n      </td>\n    </tr>\n    <tr>\n      <td>\n        &lt;th>User&lt;/th>\n      </td>\n      <td>\n        &lt;th>Assistant&lt;/th>\n      </td>\n    </tr>\n    <tr>\n      <td>\n        &lt;th>User&lt;/th>\n      </td>\n      <td>\n        &lt;th>Assistant&lt;/th>\n      </td>\n    </tr>\n    <tr>\n      <td>\n        &lt;th>User&lt;/th>\n      </td>\n      <td>\n        &lt;th>Assistant&lt;/th>\n      </td>\n    </tr>\n    <tr>\n      <td>\n        &lt;th>User&lt;/th>\n      </td>\n      <td>\n        &lt;th>Assistant&lt;/th>\n      </td>\n    </tr>\n    <tr>\n      <td>\n        &lt;th>User&lt;/th>\n      </td>\n      <td>\n        &lt;th>Assistant&lt;/th>\n      </td>\n    </tr>\n    <tr>\n      <td>\n        &lt;th>User&lt;/th>\n      </td>\n      <td>\n        &lt;th>Assistant&lt;/th>\n      </td>\n    </tr>\n    <tr>\n      <td>\n        &lt;th>User&lt;/th>\n      </td>\n      <td>\n        &lt;th>Assistant&lt;/th>\n      </td>\n    </tr>\n    <tr>\n      <td>\n        &lt;th>User&lt;/th>\n      </td>\n      <td>\n        &lt;th>Assistant&lt;/th>\n      </td>\n    </tr>\n    <tr>\n      <td>\n        &lt;th>User&lt;/th>",
+  "sec": 7.74,
+  "chars": 1898,
+  "fails": [
+   "длина 1898",
+   "сорт",
+   "числа 2024"
+  ],
+  "soft": [],
+  "ok": false,
+  "ok_relaxed": false
+ },
+ {
+  "id": "product:3744",
+  "title": "Примула зибольда, Dansing Ladies",
+  "text": "-300k\\tekken-300k\\models\\7B\\model-7B\\config.json {\n---\nmodel_name: \"7B\"\nintermediate_size: 4096\nvocab_size: 52000\nmax_position_embeddings: 2048\nnum_attention_heads: 8\nnum_hidden_layers: 7\nhidden_size: 4096\nmultiple_of_data_per_head: 1\nnum_key_value_heads: 8\nmax_new_tokens: 2048\nrepetition_penalty: 1.0\n pad_token_id: 50256\n bos_token_id: 50256\n eos_token_id: 50256\n decoder_start_token_id: 50256\n max_sequence_length: 2048\n transformers_version: 4.21.3\narchitectures:\n- MistralLarge\nmodel_type: \"transformers\"\nis_encoder_decoder: false\nis_decoder: false\nis_encoder: false\nis_generation: true\nis_pretrained: true\nis_packed: false\nis_parallelizable: true\nis_gradient_checkpointing_supported: true\nis_flash_attention_supported: true\nis_3d_attention_supported: false\nis_gradient_accumulation_supported: true\nis_gradient_checkpointing_supported: true\nis_gradient_accumulation_supported: true\nis_flash_attention_supported: true\nis_gradient_accumulation_supported: true\nis_gradient_checkpointing_supported: true\nis_flash_attention_supported: true\nis_gradient_accumulation_supported: true\nis_gradient_checkpointing_supported: true\nis_flash_attention_supported: true\nis_gradient_accumulation_supported: true\nis_gradient_checkpointing_supported: true\nis_flash_attention_supported: true\nis_gradient_accumulation_supported: true\nis_gradient_checkpointing_supported: true\nis_flash_attention_supported: true\nis_gradient_accumulation_supported: true\nis_gradient_checkpointing_supported: true\nis_flash_attention_supported: true\nis_gradient_accumulation_supported: true\nis_gradient_checkpointing_supported: true\nis_flash_attention_supported: true\nis_gradient_accumulation_supported: true\nis_gradient_checkpointing_supported: true\nis_flash_attention_supported: true\nis_gradient_accumulation_supported: true\nis_gradient_checkpointing_supported: true\nis_flash_attention_supported: true\nis_gradient_accumulation_supported: true\nis_gradient_checkpointing_supported: true\nis_flash_attention_supported: true\nis_gradient_accumulation_supported: true\nis_gradient_checkpointing_supported: true\nis_flash_attention_supported: true\nis_gradient_accumulation_supported: true\nis_gradient_checkpointing_supported: true\nis_flash_attention_supported: true\nis_gradient_accumulation_supported: true",
+  "sec": 7.81,
+  "chars": 2261,
+  "fails": [
+   "длина 2261",
+   "сорт",
+   "числа 2048,21,300",
+   "markdown"
+  ],
+  "soft": [],
+  "ok": false,
+  "ok_relaxed": false
+ }
+]

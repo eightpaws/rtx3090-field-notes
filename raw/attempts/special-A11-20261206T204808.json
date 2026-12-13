@@ -1,0 +1,15 @@
+{
+ "card": "A11",
+ "model": "/models/qwen3-30b-a3b.gguf",
+ "ncmoe": 0,
+ "timestamp": "2026-12-06T20:48:03",
+ "harness_sha256": "cf339e5f9873afc6",
+ "seed": 7,
+ "checks": {
+  "ready": true,
+  "infill_ms": {
+   "p50": 1.0,
+   "p95": 1.3
+  }
+ }
+}

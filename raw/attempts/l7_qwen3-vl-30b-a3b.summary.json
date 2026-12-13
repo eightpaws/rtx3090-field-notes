@@ -1,0 +1,9 @@
+{
+ "model": "qwen3-vl-30b-a3b",
+ "task": "l7",
+ "n": 40,
+ "ok": 37,
+ "answer": "17/20",
+ "refuse": "20/20",
+ "sec": 0.49
+}

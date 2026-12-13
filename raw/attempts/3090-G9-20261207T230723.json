@@ -1,0 +1,37 @@
+{
+ "card": "3090-G9",
+ "label": "30B context ladder fp16 vs q8",
+ "timestamp": "20261207T230723",
+ "exit_code": 0,
+ "checks": {
+  "q8": {
+   "32768": {
+    "pp32768": 1726.18,
+    "tg32": 188.77,
+    "rc": 0
+   },
+   "65536": {
+    "pp65536": 1275.99,
+    "tg32": 183.93,
+    "rc": 0
+   },
+   "131072": {
+    "rc": 1,
+    "err": "llama_bench: error: failed to create context with model '/models/qwen3-30b-a3b.gguf'"
+   }
+  },
+  "fp16": {
+   "32768": {
+    "pp32768": 1840.25,
+    "tg32": 195.53,
+    "rc": 0
+   },
+   "65536": {
+    "pp65536": 1375.39,
+    "tg32": 194.16,
+    "rc": 0
+   }
+  }
+ },
+ "output_tail": ""
+}

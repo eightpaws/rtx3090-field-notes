@@ -1,0 +1,8 @@
+{
+ "model": "/models/qwen2.5-14b-instruct.gguf",
+ "task": "l6",
+ "n": 40,
+ "ok": 27,
+ "keep": 0.27,
+ "sec": 3.8
+}
