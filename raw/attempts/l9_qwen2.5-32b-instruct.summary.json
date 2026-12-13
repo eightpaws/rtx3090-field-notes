@@ -1,0 +1,6 @@
+{
+ "model": "/models/qwen2.5-32b-instruct.gguf",
+ "task": "l9",
+ "n": 2,
+ "best_ctx": 0
+}

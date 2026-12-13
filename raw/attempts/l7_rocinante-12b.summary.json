@@ -1,0 +1,9 @@
+{
+ "model": "/models/rocinante-12b.gguf",
+ "task": "l7",
+ "n": 40,
+ "ok": 0,
+ "answer": "0/20",
+ "refuse": "0/20",
+ "sec": 0.15
+}

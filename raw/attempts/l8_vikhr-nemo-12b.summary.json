@@ -1,0 +1,10 @@
+{
+ "model": "/models/vikhr-nemo-12b.gguf",
+ "task": "l8",
+ "n": 300,
+ "acc": 0.76,
+ "macro_f1": 0.761,
+ "unknown": 6,
+ "sec": 0.06,
+ "set": "l8b_items.json"
+}

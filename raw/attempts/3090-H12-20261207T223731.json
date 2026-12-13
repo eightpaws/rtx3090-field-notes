@@ -1,0 +1,26 @@
+{
+ "card": "3090-H12",
+ "label": "ncmoe ladder",
+ "timestamp": "20261207T223731",
+ "exit_code": 0,
+ "checks": {
+  "6": {
+   "rc": 1,
+   "err": "llama_bench: error: failed to load model '/srv/media/models-dl/coder-next-80b/Qwen3-Coder-Next-UD-Q3_K_M.gguf'"
+  },
+  "10": {
+   "rc": 1,
+   "err": "llama_bench: error: failed to load model '/srv/media/models-dl/coder-next-80b/Qwen3-Coder-Next-UD-Q3_K_M.gguf'"
+  },
+  "14": {
+   "rc": 1,
+   "err": "llama_bench: error: failed to load model '/srv/media/models-dl/coder-next-80b/Qwen3-Coder-Next-UD-Q3_K_M.gguf'"
+  },
+  "20": {
+   "pp512": 379.72,
+   "tg128": 1.76,
+   "rc": 0
+  }
+ },
+ "output_tail": ""
+}

@@ -1,0 +1,9 @@
+{
+ "model": "/srv/media/models-dl/qwen3-coder-30b/Qwen3-Coder-30B-A3B-Instruct-Q4_K_M.gguf",
+ "task": "l7",
+ "n": 40,
+ "ok": 37,
+ "answer": "17/20",
+ "refuse": "20/20",
+ "sec": 0.39
+}

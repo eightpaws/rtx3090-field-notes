@@ -1,0 +1,20 @@
+[
+ {
+  "ctx": 32000,
+  "ok": true,
+  "sec": 23.97,
+  "answer": "Пароль от шлюза теплицы: TRX-8842-FLOWER."
+ },
+ {
+  "ctx": 64000,
+  "ok": false,
+  "sec": 6.2,
+  "answer": "ОШИБКА HTTP Error 400: Bad Request"
+ },
+ {
+  "ctx": 96000,
+  "ok": false,
+  "sec": 0.2,
+  "answer": "ОШИБКА HTTP Error 400: Bad Request"
+ }
+]

@@ -1,0 +1,15 @@
+{
+ "qwen2.5-14b-instruct": {
+  "n": 20,
+  "ok": 10,
+  "pct": 50.0,
+  "sec_avg": 2.91,
+  "chars_avg": 424,
+  "tok_avg": 144,
+  "total_sec": 58.3,
+  "fails": {
+   "длина": 6,
+   "штамп": 4
+  }
+ }
+}

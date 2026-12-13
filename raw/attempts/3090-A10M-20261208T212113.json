@@ -1,0 +1,25 @@
+{
+ "card": "3090-A10M",
+ "label": "speculation 0.5B на MoE 30B",
+ "timestamp": "20261208T212113",
+ "exit_code": 0,
+ "checks": {
+  "model": "qwen3-30b-a3b.gguf",
+  "base": {
+   "tg": 171.8,
+   "pp": 169.8,
+   "predicted_n": 128,
+   "draft_n": 0,
+   "draft_accepted": 0
+  },
+  "with_draft": {
+   "tg": 172.4,
+   "pp": 235.3,
+   "predicted_n": 128,
+   "draft_n": 0,
+   "draft_accepted": 0
+  },
+  "gain_pct": 0.3
+ },
+ "output_tail": ""
+}

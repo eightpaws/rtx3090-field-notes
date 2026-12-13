@@ -40,6 +40,38 @@
   "excerpt": ""
  },
  {
+  "file": "mbpp-27b-n100.json",
+  "card": "",
+  "label": "label was not in English",
+  "timestamp": "",
+  "command": "",
+  "excerpt": ""
+ },
+ {
+  "file": "mbpp-30b-n100.json",
+  "card": "",
+  "label": "label was not in English",
+  "timestamp": "",
+  "command": "",
+  "excerpt": ""
+ },
+ {
+  "file": "mbpp-32b-n100.json",
+  "card": "",
+  "label": "label was not in English",
+  "timestamp": "",
+  "command": "",
+  "excerpt": ""
+ },
+ {
+  "file": "mbpp-coder30b-n100.json",
+  "card": "",
+  "label": "label was not in English",
+  "timestamp": "",
+  "command": "",
+  "excerpt": ""
+ },
+ {
   "file": "mbpp-gpt-oss-20b.json",
   "card": "",
   "label": "label was not in English",
@@ -89,6 +121,14 @@
  },
  {
   "file": "mbpp-qwen4-iq3.json",
+  "card": "",
+  "label": "label was not in English",
+  "timestamp": "",
+  "command": "",
+  "excerpt": ""
+ },
+ {
+  "file": "mbpp-qwen4-n100.json",
   "card": "",
   "label": "label was not in English",
   "timestamp": "",

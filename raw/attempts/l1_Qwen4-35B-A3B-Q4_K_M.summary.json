@@ -1,0 +1,9 @@
+{
+ "model": "/srv/media/models-dl/qwen4-q4km/Qwen4-35B-A3B-Q4_K_M.gguf",
+ "task": "l1",
+ "n": 20,
+ "ok": 18,
+ "ok_relaxed": 16,
+ "sec": 6.19,
+ "chars": 566
+}

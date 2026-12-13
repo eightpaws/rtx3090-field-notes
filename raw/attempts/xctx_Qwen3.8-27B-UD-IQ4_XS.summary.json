@@ -1,0 +1,26 @@
+{
+ "model": "Qwen3.8-27B-UD-IQ4_XS",
+ "sizes": [
+  24576,
+  49152
+ ],
+ "server_ctx": 50176,
+ "kv": "q8_0",
+ "best_ctx": 49152,
+ "rows": [
+  {
+   "ctx": 24576,
+   "ok": true,
+   "sec": 10.6,
+   "prompt_tokens": 14417,
+   "answer": "TRX-8842-FLOWER"
+  },
+  {
+   "ctx": 49152,
+   "ok": true,
+   "sec": 23.1,
+   "prompt_tokens": 28767,
+   "answer": "TRX-8842-FLOWER"
+  }
+ ]
+}

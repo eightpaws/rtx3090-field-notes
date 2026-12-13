@@ -1,0 +1,21 @@
+{
+ "card": "A13",
+ "model": "/models/qwen2.5-14b-instruct.gguf",
+ "ncmoe": 0,
+ "timestamp": "2026-12-06T20:56:10",
+ "harness_sha256": "cf339e5f9873afc6",
+ "seed": 7,
+ "checks": {
+  "context_ladder": {
+   "4096": [
+    "     pp4096 |       2609.42 ± 0.00 |"
+   ],
+   "16384": [
+    "    pp16384 |       1924.31 ± 0.00 |"
+   ],
+   "32768": [
+    "    pp32768 |       1415.48 ± 0.00 |"
+   ]
+  }
+ }
+}

@@ -1,0 +1,9 @@
+{
+ "model": "qwen2.5-coder-14b",
+ "task": "l8",
+ "n": 300,
+ "acc": 0.917,
+ "macro_f1": 0.92,
+ "unknown": 1,
+ "sec": 0.15
+}

@@ -1,0 +1,10 @@
+{
+ "model": "/models/hermes-3-8b.gguf",
+ "task": "l8",
+ "n": 300,
+ "acc": 0.723,
+ "macro_f1": 0.731,
+ "unknown": 36,
+ "sec": 0.05,
+ "set": "l8b_items.json"
+}

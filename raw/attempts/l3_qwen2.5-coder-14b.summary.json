@@ -1,0 +1,8 @@
+{
+ "model": "/models/qwen2.5-coder-14b.gguf",
+ "task": "l3",
+ "n": 40,
+ "ok": 29,
+ "sim": 0.958,
+ "sec": 1.99
+}

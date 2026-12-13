@@ -1,0 +1,8 @@
+{
+ "model": "/models/vikhr-nemo-12b.gguf",
+ "task": "l6",
+ "n": 40,
+ "ok": 25,
+ "keep": 0.26,
+ "sec": 3.9
+}

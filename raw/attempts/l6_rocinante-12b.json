@@ -1,0 +1,481 @@
+[
+ {
+  "title": "Загрузка моделей под 3090 - план",
+  "ok": false,
+  "fails": [
+   "числа 0.00",
+   "выдумал 2024"
+  ],
+  "sec": 0.17,
+  "nums_keep": 0.0,
+  "words": 3,
+  "text": "-2024: *Mistral AI*"
+ },
+ {
+  "title": "Гибридный стенд - роли GPU и план",
+  "ok": false,
+  "fails": [
+   "числа 0.00",
+   "выдумал 2024"
+  ],
+  "sec": 0.15,
+  "nums_keep": 0.0,
+  "words": 3,
+  "text": "-2024: *Mistral AI*"
+ },
+ {
+  "title": "Черновики: грунт и болезни по листьям",
+  "ok": false,
+  "fails": [
+   "числа 0.00",
+   "выдумал 2024"
+  ],
+  "sec": 0.15,
+  "nums_keep": 0.0,
+  "words": 3,
+  "text": "-2024: *Mistral AI*"
+ },
+ {
+  "title": "Мониторинг: srvstat и автоопрос",
+  "ok": false,
+  "fails": [
+   "числа 0.00",
+   "выдумал 2024"
+  ],
+  "sec": 0.15,
+  "nums_keep": 0.0,
+  "words": 3,
+  "text": "-2024: *Mistral AI*"
+ },
+ {
+  "title": "ИИ-стенд на V100",
+  "ok": false,
+  "fails": [
+   "числа 0.00",
+   "выдумал 2024"
+  ],
+  "sec": 0.15,
+  "nums_keep": 0.0,
+  "words": 3,
+  "text": "-2024: *Mistral AI*"
+ },
+ {
+  "title": "Чат-боты: виджет и демо-чат - архитектура",
+  "ok": false,
+  "fails": [
+   "числа 0.00",
+   "выдумал 2024"
+  ],
+  "sec": 0.15,
+  "nums_keep": 0.0,
+  "words": 3,
+  "text": "-2024: *Mistral AI*"
+ },
+ {
+  "title": "Ternary-Bonsai-2-27B - 27 млрд параметров в 6,8 ГБ",
+  "ok": false,
+  "fails": [
+   "числа 0.00",
+   "выдумал 2024"
+  ],
+  "sec": 0.15,
+  "nums_keep": 0.0,
+  "words": 3,
+  "text": "-2024: *Mistral AI*"
+ },
+ {
+  "title": "Оркестратор и роли Hermes - схема и эксплуатация",
+  "ok": false,
+  "fails": [
+   "числа 0.00",
+   "выдумал 2024"
+  ],
+  "sec": 0.15,
+  "nums_keep": 0.0,
+  "words": 3,
+  "text": "-2024: *Mistral AI*"
+ },
+ {
+  "title": "Маршрут загрузок и VPN - как выбирается",
+  "ok": false,
+  "fails": [
+   "числа 0.00",
+   "выдумал 2024"
+  ],
+  "sec": 0.15,
+  "nums_keep": 0.0,
+  "words": 3,
+  "text": "-2024: *Mistral AI*"
+ },
+ {
+  "title": "Кэш nginx",
+  "ok": false,
+  "fails": [
+   "числа 0.00",
+   "выдумал 2024"
+  ],
+  "sec": 0.15,
+  "nums_keep": 0.0,
+  "words": 3,
+  "text": "-2024: *Mistral AI*"
+ },
+ {
+  "title": "Две машины в одной студии - что где считать",
+  "ok": false,
+  "fails": [
+   "числа 0.00",
+   "выдумал 2024"
+  ],
+  "sec": 0.15,
+  "nums_keep": 0.0,
+  "words": 3,
+  "text": "-2024: *Mistral AI*"
+ },
+ {
+  "title": "Музыкальная студия - портал ACE-Step",
+  "ok": false,
+  "fails": [
+   "числа 0.00",
+   "выдумал 2024"
+  ],
+  "sec": 0.15,
+  "nums_keep": 0.0,
+  "words": 3,
+  "text": "-2024: *Mistral AI*"
+ },
+ {
+  "title": "RAG магазина: грязные вопросы - лидеры 4060 и 3090",
+  "ok": false,
+  "fails": [
+   "числа 0.00",
+   "выдумал 2024"
+  ],
+  "sec": 0.15,
+  "nums_keep": 0.0,
+  "words": 3,
+  "text": "-2024: *Mistral AI*"
+ },
+ {
+  "title": "Журнал прогонов 3090",
+  "ok": false,
+  "fails": [
+   "числа 0.00",
+   "выдумал 2024"
+  ],
+  "sec": 0.15,
+  "nums_keep": 0.0,
+  "words": 3,
+  "text": "-2024: *Mistral AI*"
+ },
+ {
+  "title": "Апскейл под печать: ESRGAN против UltraSharp, SUPIR упёрся в канал",
+  "ok": false,
+  "fails": [
+   "числа 0.00",
+   "выдумал 2024"
+  ],
+  "sec": 0.15,
+  "nums_keep": 0.0,
+  "words": 3,
+  "text": "-2024: *Mistral AI*"
+ },
+ {
+  "title": "Как устроен импорт",
+  "ok": false,
+  "fails": [
+   "числа 0.00",
+   "выдумал 2024"
+  ],
+  "sec": 0.15,
+  "nums_keep": 0.0,
+  "words": 3,
+  "text": "-2024: *Mistral AI*"
+ },
+ {
+  "title": "Результаты V100 - английские карточки",
+  "ok": false,
+  "fails": [
+   "числа 0.00",
+   "выдумал 2024"
+  ],
+  "sec": 0.15,
+  "nums_keep": 0.0,
+  "words": 3,
+  "text": "-2024: *Mistral AI*"
+ },
+ {
+  "title": "Реестр советов про заработок на ИИ",
+  "ok": false,
+  "fails": [
+   "числа 0.02"
+  ],
+  "sec": 0.15,
+  "nums_keep": 0.02,
+  "words": 3,
+  "text": "-2024: *Mistral AI*"
+ },
+ {
+  "title": "3090: матрица выбора модели под тип запроса",
+  "ok": false,
+  "fails": [
+   "числа 0.00",
+   "выдумал 2024"
+  ],
+  "sec": 0.15,
+  "nums_keep": 0.0,
+  "words": 3,
+  "text": "-2024: *Mistral AI*"
+ },
+ {
+  "title": "Смена фона с сохранением товара",
+  "ok": false,
+  "fails": [
+   "числа 0.00",
+   "выдумал 2024"
+  ],
+  "sec": 0.15,
+  "nums_keep": 0.0,
+  "words": 3,
+  "text": "-2024: *Mistral AI*"
+ },
+ {
+  "title": "Стратегия резервного копирования",
+  "ok": false,
+  "fails": [
+   "числа 0.00",
+   "выдумал 2024"
+  ],
+  "sec": 0.15,
+  "nums_keep": 0.0,
+  "words": 3,
+  "text": "-2024: *Mistral AI*"
+ },
+ {
+  "title": "Уведомление в Роскомнадзор - черновик",
+  "ok": false,
+  "fails": [
+   "числа 0.00",
+   "выдумал 2024"
+  ],
+  "sec": 0.15,
+  "nums_keep": 0.0,
+  "words": 3,
+  "text": "-2024: *Mistral AI*"
+ },
+ {
+  "title": "GPU Unlock: замер есть, разблокировку не ставил",
+  "ok": false,
+  "fails": [
+   "числа 0.00",
+   "выдумал 2024"
+  ],
+  "sec": 0.15,
+  "nums_keep": 0.0,
+  "words": 3,
+  "text": "-2024: *Mistral AI*"
+ },
+ {
+  "title": "Генерация картинок",
+  "ok": false,
+  "fails": [
+   "числа 0.00",
+   "выдумал 2024"
+  ],
+  "sec": 0.15,
+  "nums_keep": 0.0,
+  "words": 3,
+  "text": "-2024: *Mistral AI*"
+ },
+ {
+  "title": "Переезд на beautyflora.ru - чек-лист",
+  "ok": false,
+  "fails": [
+   "числа 0.00",
+   "выдумал 2024"
+  ],
+  "sec": 0.15,
+  "nums_keep": 0.0,
+  "words": 3,
+  "text": "-2024: *Mistral AI*"
+ },
+ {
+  "title": "3090: конвейер прогонов - регламент",
+  "ok": false,
+  "fails": [
+   "числа 0.00",
+   "выдумал 2024"
+  ],
+  "sec": 0.15,
+  "nums_keep": 0.0,
+  "words": 3,
+  "text": "-2024: *Mistral AI*"
+ },
+ {
+  "title": "Автоматика: disk-guard",
+  "ok": false,
+  "fails": [
+   "числа 0.00",
+   "выдумал 2024"
+  ],
+  "sec": 0.15,
+  "nums_keep": 0.0,
+  "words": 3,
+  "text": "-2024: *Mistral AI*"
+ },
+ {
+  "title": "Базовая настройка узла",
+  "ok": false,
+  "fails": [
+   "числа 0.00",
+   "выдумал 2024"
+  ],
+  "sec": 0.15,
+  "nums_keep": 0.0,
+  "words": 3,
+  "text": "-2024: *Mistral AI*"
+ },
+ {
+  "title": "Бэклог тестов ИИ-моделей",
+  "ok": false,
+  "fails": [
+   "числа 0.00",
+   "выдумал 2024"
+  ],
+  "sec": 0.15,
+  "nums_keep": 0.0,
+  "words": 3,
+  "text": "-2024: *Mistral AI*"
+ },
+ {
+  "title": "Доработка очереди - список",
+  "ok": false,
+  "fails": [
+   "числа 0.00",
+   "выдумал 2024"
+  ],
+  "sec": 0.15,
+  "nums_keep": 0.0,
+  "words": 3,
+  "text": "-2024: *Mistral AI*"
+ },
+ {
+  "title": "Olala-v1.0-mini-7A1B на V100: разблокирована, но медленная",
+  "ok": false,
+  "fails": [
+   "числа 0.00",
+   "выдумал 2024"
+  ],
+  "sec": 0.15,
+  "nums_keep": 0.0,
+  "words": 3,
+  "text": "-2024: *Mistral AI*"
+ },
+ {
+  "title": "Кэш-сервер - squid и общий склад моделей",
+  "ok": false,
+  "fails": [
+   "числа 0.00",
+   "выдумал 2024"
+  ],
+  "sec": 0.15,
+  "nums_keep": 0.0,
+  "words": 3,
+  "text": "-2024: *Mistral AI*"
+ },
+ {
+  "title": "Nemotron-Bolt-E4B на V100 - быстрая модель для текстов",
+  "ok": false,
+  "fails": [
+   "числа 0.00",
+   "выдумал 2024"
+  ],
+  "sec": 0.15,
+  "nums_keep": 0.0,
+  "words": 3,
+  "text": "-2024: *Mistral AI*"
+ },
+ {
+  "title": "Избранное на сайте",
+  "ok": false,
+  "fails": [
+   "числа 0.00",
+   "выдумал 2024"
+  ],
+  "sec": 0.15,
+  "nums_keep": 0.0,
+  "words": 3,
+  "text": "-2024: *Mistral AI*"
+ },
+ {
+  "title": "VLM-контролёр карточек: Qwen2.5-VL-3B говорит годно всему",
+  "ok": false,
+  "fails": [
+   "числа 0.00",
+   "выдумал 2024"
+  ],
+  "sec": 0.15,
+  "nums_keep": 0.0,
+  "words": 3,
+  "text": "-2024: *Mistral AI*"
+ },
+ {
+  "title": "Восстановление",
+  "ok": false,
+  "fails": [
+   "числа 0.00",
+   "выдумал 2024"
+  ],
+  "sec": 0.15,
+  "nums_keep": 0.0,
+  "words": 3,
+  "text": "-2024: *Mistral AI*"
+ },
+ {
+  "title": "ACE-Step 1.5 - музыка и вокал на ai-gpu",
+  "ok": false,
+  "fails": [
+   "числа 0.00",
+   "выдумал 2024"
+  ],
+  "sec": 0.15,
+  "nums_keep": 0.0,
+  "words": 3,
+  "text": "-2024: *Mistral AI*"
+ },
+ {
+  "title": "URL и 301",
+  "ok": false,
+  "fails": [
+   "числа 0.00",
+   "выдумал 2024"
+  ],
+  "sec": 0.15,
+  "nums_keep": 0.0,
+  "words": 3,
+  "text": "-2024: *Mistral AI*"
+ },
+ {
+  "title": "docgen - документы под корпоративный стиль",
+  "ok": false,
+  "fails": [
+   "числа 0.00",
+   "выдумал 2024"
+  ],
+  "sec": 0.15,
+  "nums_keep": 0.0,
+  "words": 3,
+  "text": "-2024: *Mistral AI*"
+ },
+ {
+  "title": "Inkling 2 Mini на V100: циклы loop-ядра не покупают качество",
+  "ok": false,
+  "fails": [
+   "числа 0.00",
+   "выдумал 2024"
+  ],
+  "sec": 0.15,
+  "nums_keep": 0.0,
+  "words": 3,
+  "text": "-2024: *Mistral AI*"
+ }
+]

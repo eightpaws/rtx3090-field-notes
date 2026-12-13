@@ -1,0 +1,26 @@
+{
+ "model": "gemma-3-12b",
+ "sizes": [
+  32768,
+  65536
+ ],
+ "server_ctx": 66560,
+ "kv": "q8_0",
+ "best_ctx": 65536,
+ "rows": [
+  {
+   "ctx": 32768,
+   "ok": true,
+   "sec": 8.1,
+   "prompt_tokens": 20520,
+   "answer": "TRX-8842-FLOWER"
+  },
+  {
+   "ctx": 65536,
+   "ok": true,
+   "sec": 17.6,
+   "prompt_tokens": 40973,
+   "answer": "TRX-8842-FLOWER"
+  }
+ ]
+}

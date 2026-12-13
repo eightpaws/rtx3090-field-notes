@@ -1,0 +1,37 @@
+{
+ "card": "A6",
+ "timestamp": "2026-12-06T20:57:56",
+ "checks": {
+  "integrity": {
+   "magic": "GGUF",
+   "size": 19851336576
+  },
+  "vram_before_mib": 266,
+  "load": {
+   "ready": true,
+   "peak_vram_mib": 21345
+  },
+  "answer": {
+   "bytes": 787,
+   "empty": false
+  },
+  "determinism": {
+   "distinct": 1
+  },
+  "json_schema": {
+   "valid": true
+  },
+  "prompt_tokens": 2430,
+  "clients_wall_s": {
+   "1": 0.55,
+   "8": 1.07
+  },
+  "bench": [
+   "          pp512 |       1297.47 ± 4.15 |",
+   "          tg128 |         38.04 ± 0.01 |"
+  ],
+  "thermals": "65, 1800 MHz, 273.35 W"
+ },
+ "model": "/models/qwen2.5-32b-instruct.gguf",
+ "ncmoe": 0
+}

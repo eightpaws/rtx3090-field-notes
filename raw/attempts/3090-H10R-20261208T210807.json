@@ -1,0 +1,31 @@
+{
+ "card": "3090-H10R",
+ "label": "vision qwen3-vl (retry)",
+ "timestamp": "20261208T210807",
+ "exit_code": 1,
+ "checks": {
+  "unloaded": [
+   "qwen2.5-7b-instruct:latest",
+   "qwen2.5vl:7b"
+  ],
+  "images": [
+   {
+    "file": "8marta.jpg",
+    "sec": 11.3,
+    "answer": "ОШИБКА HTTP Error 500: Internal Server Error"
+   },
+   {
+    "file": "biznes.jpg",
+    "sec": 0.0,
+    "answer": "ОШИБКА HTTP Error 500: Internal Server Error"
+   },
+   {
+    "file": "dostavka.jpg",
+    "sec": 0.0,
+    "answer": "ОШИБКА HTTP Error 500: Internal Server Error"
+   }
+  ],
+  "failed": 3
+ },
+ "output_tail": ""
+}

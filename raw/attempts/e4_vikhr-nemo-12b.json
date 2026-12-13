@@ -1,0 +1,32 @@
+[
+ {
+  "variant": "base",
+  "prompt": "Поставь скидку 10 процентов на лилейник Destined to See, но только если он в наличии.",
+  "ok": false,
+  "steps": 1,
+  "discount": null,
+  "find_failed": false
+ },
+ {
+  "variant": "base",
+  "prompt": "Если фиалка ЛЕ-Авантюра есть в наличии, дай на неё скидку 15 процентов.",
+  "ok": false,
+  "steps": 1,
+  "discount": null,
+  "find_failed": false
+ },
+ {
+  "variant": "retry",
+  "prompt": "Поставь скидку 10 процентов на лилейник Destined to See, но только если он в наличии.",
+  "ok": false,
+  "steps": 1,
+  "err": "HTTP Error 400: Bad Request"
+ },
+ {
+  "variant": "retry",
+  "prompt": "Если фиалка ЛЕ-Авантюра есть в наличии, дай на неё скидку 15 процентов.",
+  "ok": false,
+  "steps": 1,
+  "err": "HTTP Error 400: Bad Request"
+ }
+]

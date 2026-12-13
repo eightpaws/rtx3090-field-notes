@@ -1,0 +1,6 @@
+{
+ "model": "/srv/media/models-dl/qwen38-27b/Qwen3.8-27B-UD-IQ4_XS.gguf",
+ "task": "l9",
+ "n": 2,
+ "best_ctx": 0
+}

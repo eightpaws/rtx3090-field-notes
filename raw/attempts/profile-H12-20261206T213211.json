@@ -1,0 +1,19 @@
+{
+ "card": "H12",
+ "timestamp": "2026-12-06T21:28:24",
+ "checks": {
+  "integrity": {
+   "magic": "GGUF",
+   "size": 35937513472
+  },
+  "vram_before_mib": 266,
+  "load": {
+   "ready": false,
+   "peak_vram_mib": 527
+  },
+  "bench": [],
+  "thermals": "46, 1785 MHz, 107.79 W"
+ },
+ "model": "/srv/media/models-dl/coder-next-80b/Qwen3-Coder-Next-UD-Q3_K_M.gguf",
+ "ncmoe": 0
+}

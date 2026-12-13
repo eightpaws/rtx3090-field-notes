@@ -1,0 +1,81 @@
+{
+ "card": "3090-Q5",
+ "label": "пять карточек 3:4 1200x1600",
+ "timestamp": "20261208T213616",
+ "exit_code": 0,
+ "checks": {
+  "n": 5,
+  "rows": [
+   {
+    "item": "violet",
+    "gen_s": 9.5,
+    "cut_s": 40.13,
+    "up_s": 2.75,
+    "size": [
+     1200,
+     1600
+    ],
+    "jpg_kb": 149.0,
+    "bg_brightness": 255.0,
+    "cut_error": null
+   },
+   {
+    "item": "hydrangea",
+    "gen_s": 6.19,
+    "cut_s": 29.42,
+    "up_s": 2.47,
+    "size": [
+     1200,
+     1600
+    ],
+    "jpg_kb": 174.3,
+    "bg_brightness": 255.0,
+    "cut_error": null
+   },
+   {
+    "item": "lily",
+    "gen_s": 6.18,
+    "cut_s": 29.36,
+    "up_s": 2.47,
+    "size": [
+     1200,
+     1600
+    ],
+    "jpg_kb": 197.7,
+    "bg_brightness": 255.0,
+    "cut_error": null
+   },
+   {
+    "item": "tulips",
+    "gen_s": 6.18,
+    "cut_s": 29.4,
+    "up_s": 2.46,
+    "size": [
+     1200,
+     1600
+    ],
+    "jpg_kb": 173.3,
+    "bg_brightness": 255.0,
+    "cut_error": null
+   },
+   {
+    "item": "seedlings",
+    "gen_s": 6.18,
+    "cut_s": 29.41,
+    "up_s": 2.48,
+    "size": [
+     1200,
+     1600
+    ],
+    "jpg_kb": 205.8,
+    "bg_brightness": 255.0,
+    "cut_error": null
+   }
+  ],
+  "sec_avg": 40.9,
+  "white_bg_ok": true,
+  "size_ok": true,
+  "cut_errors": 0
+ },
+ "output_tail": ""
+}

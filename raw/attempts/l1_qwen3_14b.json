@@ -1,0 +1,222 @@
+[
+ {
+  "id": "product:3504",
+  "title": "Фиалка АВ-Прелестница, укорененный",
+  "text": "",
+  "sec": 0.0,
+  "tokens": 0,
+  "fails": [
+   "ошибка: HTTP Error 404: Not Found"
+  ],
+  "ok": false
+ },
+ {
+  "id": "product:4312",
+  "title": "Адениум Black Dragon, 1",
+  "text": "",
+  "sec": 0.0,
+  "tokens": 0,
+  "fails": [
+   "ошибка: HTTP Error 404: Not Found"
+  ],
+  "ok": false
+ },
+ {
+  "id": "product:3489",
+  "title": "Фиалка Ян-Каприз, детка",
+  "text": "",
+  "sec": 0.0,
+  "tokens": 0,
+  "fails": [
+   "ошибка: HTTP Error 404: Not Found"
+  ],
+  "ok": false
+ },
+ {
+  "id": "product:4162",
+  "title": "Лилейник, Destined to See",
+  "text": "",
+  "sec": 0.0,
+  "tokens": 0,
+  "fails": [
+   "ошибка: HTTP Error 404: Not Found"
+  ],
+  "ok": false
+ },
+ {
+  "id": "product:1912",
+  "title": "Фиалка Apache Warbonnet",
+  "text": "",
+  "sec": 0.0,
+  "tokens": 0,
+  "fails": [
+   "ошибка: HTTP Error 404: Not Found"
+  ],
+  "ok": false
+ },
+ {
+  "id": "product:4821",
+  "title": "Гортензия Пантонелла",
+  "text": "",
+  "sec": 0.0,
+  "tokens": 0,
+  "fails": [
+   "ошибка: HTTP Error 404: Not Found"
+  ],
+  "ok": false
+ },
+ {
+  "id": "product:2276",
+  "title": "Примула Зибольда, розовая",
+  "text": "",
+  "sec": 0.0,
+  "tokens": 0,
+  "fails": [
+   "ошибка: HTTP Error 404: Not Found"
+  ],
+  "ok": false
+ },
+ {
+  "id": "product:2298",
+  "title": "Физостегия розовая",
+  "text": "",
+  "sec": 0.0,
+  "tokens": 0,
+  "fails": [
+   "ошибка: HTTP Error 404: Not Found"
+  ],
+  "ok": false
+ },
+ {
+  "id": "product:4746",
+  "title": "Фиалка АВ-Пена Морская, спорт",
+  "text": "",
+  "sec": 0.0,
+  "tokens": 0,
+  "fails": [
+   "ошибка: HTTP Error 404: Not Found"
+  ],
+  "ok": false
+ },
+ {
+  "id": "product:2338",
+  "title": "Хоста Striptease",
+  "text": "",
+  "sec": 0.0,
+  "tokens": 0,
+  "fails": [
+   "ошибка: HTTP Error 404: Not Found"
+  ],
+  "ok": false
+ },
+ {
+  "id": "product:3563",
+  "title": "Фиалка ЛЕ-Авантюра",
+  "text": "",
+  "sec": 0.0,
+  "tokens": 0,
+  "fails": [
+   "ошибка: HTTP Error 404: Not Found"
+  ],
+  "ok": false
+ },
+ {
+  "id": "product:3458",
+  "title": "Фиалка DS-Сияющий колокольчик",
+  "text": "",
+  "sec": 0.0,
+  "tokens": 0,
+  "fails": [
+   "ошибка: HTTP Error 404: Not Found"
+  ],
+  "ok": false
+ },
+ {
+  "id": "product:3387",
+  "title": "Астильба Look at Me",
+  "text": "",
+  "sec": 0.0,
+  "tokens": 0,
+  "fails": [
+   "ошибка: HTTP Error 404: Not Found"
+  ],
+  "ok": false
+ },
+ {
+  "id": "product:2088",
+  "title": "Фиалка РС-Тайный Знак",
+  "text": "",
+  "sec": 0.0,
+  "tokens": 0,
+  "fails": [
+   "ошибка: HTTP Error 404: Not Found"
+  ],
+  "ok": false
+ },
+ {
+  "id": "product:3935",
+  "title": "Фиалка Ян-Каприз, укорененный",
+  "text": "",
+  "sec": 0.0,
+  "tokens": 0,
+  "fails": [
+   "ошибка: HTTP Error 404: Not Found"
+  ],
+  "ok": false
+ },
+ {
+  "id": "product:4135",
+  "title": "Адениум Golden Swan, 1",
+  "text": "",
+  "sec": 0.0,
+  "tokens": 0,
+  "fails": [
+   "ошибка: HTTP Error 404: Not Found"
+  ],
+  "ok": false
+ },
+ {
+  "id": "product:2796",
+  "title": "Фиалка РС-Сиреневый Мираж, детка",
+  "text": "",
+  "sec": 0.0,
+  "tokens": 0,
+  "fails": [
+   "ошибка: HTTP Error 404: Not Found"
+  ],
+  "ok": false
+ },
+ {
+  "id": "product:3939",
+  "title": "Лилейник Ikebana Star",
+  "text": "",
+  "sec": 0.0,
+  "tokens": 0,
+  "fails": [
+   "ошибка: HTTP Error 404: Not Found"
+  ],
+  "ok": false
+ },
+ {
+  "id": "product:1921",
+  "title": "Фиалка Circus Blue",
+  "text": "",
+  "sec": 0.0,
+  "tokens": 0,
+  "fails": [
+   "ошибка: HTTP Error 404: Not Found"
+  ],
+  "ok": false
+ },
+ {
+  "id": "product:4945",
+  "title": "Гортензия Ред вельвет",
+  "text": "",
+  "sec": 0.0,
+  "tokens": 0,
+  "fails": [
+   "ошибка: HTTP Error 404: Not Found"
+  ],
+  "ok": false
+ }
+]

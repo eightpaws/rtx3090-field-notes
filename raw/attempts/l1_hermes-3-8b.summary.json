@@ -1,0 +1,9 @@
+{
+ "model": "/models/hermes-3-8b.gguf",
+ "task": "l1",
+ "n": 20,
+ "ok": 11,
+ "ok_relaxed": 10,
+ "sec": 1.55,
+ "chars": 583
+}

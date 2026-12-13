@@ -1,0 +1,25 @@
+{
+ "card": "3090-A13",
+ "label": "14B context ladder fp16-KV",
+ "timestamp": "20261207T230226",
+ "exit_code": 0,
+ "checks": {
+  "fp16": {
+   "32768": {
+    "pp32768": 1185.19,
+    "tg32": 77.7,
+    "rc": 0
+   },
+   "65536": {
+    "pp65536": 791.32,
+    "tg32": 76.35,
+    "rc": 0
+   },
+   "131072": {
+    "rc": 1,
+    "err": "llama_bench: error: failed to create context with model '/models/qwen2.5-14b-instruct.gguf'"
+   }
+  }
+ },
+ "output_tail": ""
+}

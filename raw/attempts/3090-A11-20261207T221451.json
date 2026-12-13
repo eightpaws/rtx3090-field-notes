@@ -1,0 +1,14 @@
+{
+ "card": "3090-A11",
+ "label": "FIM latency",
+ "timestamp": "20261207T221451",
+ "exit_code": 0,
+ "checks": {
+  "n": 200,
+  "p50_ms": 204.4,
+  "p95_ms": 249.3,
+  "min_ms": 191.3,
+  "max_ms": 341.0
+ },
+ "output_tail": ""
+}

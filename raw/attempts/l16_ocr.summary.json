@@ -1,0 +1,9 @@
+{
+ "model": "qwen3-vl-30b-a3b",
+ "n": 20,
+ "field_acc": 0.99,
+ "rows_ok": 19,
+ "row_acc": 0.95,
+ "errors": [],
+ "sec": 52.6
+}

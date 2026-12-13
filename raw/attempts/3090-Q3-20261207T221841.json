@@ -1,0 +1,26 @@
+{
+ "card": "3090-Q3",
+ "label": "30B 64k np2",
+ "timestamp": "20261207T221841",
+ "exit_code": 0,
+ "checks": {
+  "ready": true,
+  "concurrency": {
+   "1": {
+    "wall_s": 9.5,
+    "each": [
+     9.5
+    ]
+   },
+   "2": {
+    "wall_s": 11.0,
+    "each": [
+     10.9,
+     11.0
+    ]
+   }
+  },
+  "slots": "n/a"
+ },
+ "output_tail": ""
+}

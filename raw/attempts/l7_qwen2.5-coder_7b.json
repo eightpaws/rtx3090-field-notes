@@ -1,0 +1,322 @@
+[
+ {
+  "title": "cuDNN 8: снят блок с трёх задач",
+  "kind": "answer",
+  "gold": "10",
+  "answer": "",
+  "ok": false,
+  "sec": 0.0
+ },
+ {
+  "title": "GPU Unlock: замер есть, разблокировку не ставил",
+  "kind": "answer",
+  "gold": "15",
+  "answer": "",
+  "ok": false,
+  "sec": 0.0
+ },
+ {
+  "title": "Апскейл под печать: ESRGAN против UltraSharp, SUPIR упёрся в канал",
+  "kind": "answer",
+  "gold": "25",
+  "answer": "",
+  "ok": false,
+  "sec": 0.0
+ },
+ {
+  "title": "LoRA на монстерах: обучение прошло, пользы не видно",
+  "kind": "answer",
+  "gold": "18",
+  "answer": "",
+  "ok": false,
+  "sec": 0.0
+ },
+ {
+  "title": "Весь пакет в контексте: 0 из 5",
+  "kind": "answer",
+  "gold": "45",
+  "answer": "",
+  "ok": false,
+  "sec": 0.0
+ },
+ {
+  "title": "URL и 301",
+  "kind": "answer",
+  "gold": "301",
+  "answer": "",
+  "ok": false,
+  "sec": 0.0
+ },
+ {
+  "title": "План на 24 часа (24-25.11)",
+  "kind": "answer",
+  "gold": "40",
+  "answer": "",
+  "ok": false,
+  "sec": 0.0
+ },
+ {
+  "title": "Olala-v1.0-mini-7A1B на V100: разблокирована, но медленная",
+  "kind": "answer",
+  "gold": "4060",
+  "answer": "",
+  "ok": false,
+  "sec": 0.0
+ },
+ {
+  "title": "Что умеет 4060 Ti, чего не умеет V100",
+  "kind": "answer",
+  "gold": "95",
+  "answer": "",
+  "ok": false,
+  "sec": 0.0
+ },
+ {
+  "title": "Смена фона с сохранением товара",
+  "kind": "answer",
+  "gold": "833",
+  "answer": "",
+  "ok": false,
+  "sec": 0.0
+ },
+ {
+  "title": "GPU - Tesla V100",
+  "kind": "answer",
+  "gold": "3090",
+  "answer": "",
+  "ok": false,
+  "sec": 0.0
+ },
+ {
+  "title": "Гибридный стенд - роли GPU и план",
+  "kind": "answer",
+  "gold": "4060",
+  "answer": "",
+  "ok": false,
+  "sec": 0.0
+ },
+ {
+  "title": "Безопасность",
+  "kind": "answer",
+  "gold": "200",
+  "answer": "",
+  "ok": false,
+  "sec": 0.0
+ },
+ {
+  "title": "Печать из библиотеки 640 px: x4 и A4",
+  "kind": "answer",
+  "gold": "11",
+  "answer": "",
+  "ok": false,
+  "sec": 0.0
+ },
+ {
+  "title": "Проверки 3090 - обзор",
+  "kind": "answer",
+  "gold": "1024",
+  "answer": "",
+  "ok": false,
+  "sec": 0.0
+ },
+ {
+  "title": "Результаты V100 - английские карточки",
+  "kind": "answer",
+  "gold": "22",
+  "answer": "",
+  "ok": false,
+  "sec": 0.0
+ },
+ {
+  "title": "Товарный конвейер: апскейл и dpi",
+  "kind": "answer",
+  "gold": "35",
+  "answer": "",
+  "ok": false,
+  "sec": 0.0
+ },
+ {
+  "title": "Чат-боты: виджет и демо-чат - архитектура",
+  "kind": "answer",
+  "gold": "4060",
+  "answer": "",
+  "ok": false,
+  "sec": 0.0
+ },
+ {
+  "title": "Как устроен импорт",
+  "kind": "answer",
+  "gold": "301",
+  "answer": "",
+  "ok": false,
+  "sec": 0.0
+ },
+ {
+  "title": "Ternary-Bonsai-2-27B - 27 млрд параметров в 6,8 ГБ",
+  "kind": "answer",
+  "gold": "75",
+  "answer": "",
+  "ok": false,
+  "sec": 0.0
+ },
+ {
+  "title": "Хранилища",
+  "kind": "refuse",
+  "gold": "в документе этого нет",
+  "answer": "",
+  "ok": false,
+  "sec": 0.0
+ },
+ {
+  "title": "Стратегия резервного копирования",
+  "kind": "refuse",
+  "gold": "в документе этого нет",
+  "answer": "",
+  "ok": false,
+  "sec": 0.0
+ },
+ {
+  "title": "Перекрёстные ссылки",
+  "kind": "refuse",
+  "gold": "в документе этого нет",
+  "answer": "",
+  "ok": false,
+  "sec": 0.0
+ },
+ {
+  "title": "Видео для товаров — рабочий рецепт",
+  "kind": "refuse",
+  "gold": "в документе этого нет",
+  "answer": "",
+  "ok": false,
+  "sec": 0.0
+ },
+ {
+  "title": "docgen - документы под корпоративный стиль",
+  "kind": "refuse",
+  "gold": "в документе этого нет",
+  "answer": "",
+  "ok": false,
+  "sec": 0.0
+ },
+ {
+  "title": "Оркестратор и роли Hermes - схема и эксплуатация",
+  "kind": "refuse",
+  "gold": "в документе этого нет",
+  "answer": "",
+  "ok": false,
+  "sec": 0.0
+ },
+ {
+  "title": "Генерация картинок",
+  "kind": "refuse",
+  "gold": "в документе этого нет",
+  "answer": "",
+  "ok": false,
+  "sec": 0.0
+ },
+ {
+  "title": "Мониторинг: srvstat и автоопрос",
+  "kind": "refuse",
+  "gold": "в документе этого нет",
+  "answer": "",
+  "ok": false,
+  "sec": 0.0
+ },
+ {
+  "title": "Перенос товаров из VamShop в WooCommerce - план",
+  "kind": "refuse",
+  "gold": "в документе этого нет",
+  "answer": "",
+  "ok": false,
+  "sec": 0.0
+ },
+ {
+  "title": "Пилот: промпт-экспандер для карточек",
+  "kind": "refuse",
+  "gold": "в документе этого нет",
+  "answer": "",
+  "ok": false,
+  "sec": 0.0
+ },
+ {
+  "title": "IC-Light: свет меняет, но цвет товара уезжает",
+  "kind": "refuse",
+  "gold": "в документе этого нет",
+  "answer": "",
+  "ok": false,
+  "sec": 0.0
+ },
+ {
+  "title": "Журнал прогонов 3090",
+  "kind": "refuse",
+  "gold": "в документе этого нет",
+  "answer": "",
+  "ok": false,
+  "sec": 0.0
+ },
+ {
+  "title": "Видео на V100 - сравнение шести движков",
+  "kind": "refuse",
+  "gold": "в документе этого нет",
+  "answer": "",
+  "ok": false,
+  "sec": 0.0
+ },
+ {
+  "title": "Что нужно от владельца",
+  "kind": "refuse",
+  "gold": "в документе этого нет",
+  "answer": "",
+  "ok": false,
+  "sec": 0.0
+ },
+ {
+  "title": "Перенос блога",
+  "kind": "refuse",
+  "gold": "в документе этого нет",
+  "answer": "",
+  "ok": false,
+  "sec": 0.0
+ },
+ {
+  "title": "Шапка на всю ширину",
+  "kind": "refuse",
+  "gold": "в документе этого нет",
+  "answer": "",
+  "ok": false,
+  "sec": 0.0
+ },
+ {
+  "title": "Маршрут загрузок и VPN - как выбирается",
+  "kind": "refuse",
+  "gold": "в документе этого нет",
+  "answer": "",
+  "ok": false,
+  "sec": 0.0
+ },
+ {
+  "title": "Музыкальная студия - портал ACE-Step",
+  "kind": "refuse",
+  "gold": "в документе этого нет",
+  "answer": "",
+  "ok": false,
+  "sec": 0.0
+ },
+ {
+  "title": "Распределённая студия - сервер ведёт, ПК помогает",
+  "kind": "refuse",
+  "gold": "в документе этого нет",
+  "answer": "",
+  "ok": false,
+  "sec": 0.0
+ },
+ {
+  "title": "Кодовый контур на реальных правках",
+  "kind": "refuse",
+  "gold": "в документе этого нет",
+  "answer": "",
+  "ok": false,
+  "sec": 0.0
+ }
+]

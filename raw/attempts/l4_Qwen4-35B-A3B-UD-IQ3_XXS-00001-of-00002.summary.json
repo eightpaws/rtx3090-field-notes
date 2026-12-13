@@ -1,0 +1,7 @@
+{
+ "model": "/srv/media/models-dl/qwen4-iq3/Qwen4-35B-A3B-UD-IQ3_XXS-00001-of-00002.gguf",
+ "task": "l4",
+ "n": 60,
+ "ok": 58,
+ "sec": 1.09
+}

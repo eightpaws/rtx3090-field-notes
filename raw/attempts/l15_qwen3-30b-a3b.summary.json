@@ -1,0 +1,8 @@
+{
+ "model": "/models/qwen3-30b-a3b.gguf",
+ "task": "l15",
+ "n": 4,
+ "ok": 0,
+ "words": 786,
+ "sec": 10.9
+}

@@ -1,0 +1,18 @@
+[
+ {
+  "gif": "/home/hermes/3090-runs/m6/cogvideo_1.gif",
+  "png": "/home/hermes/3090-runs/m6/cogvideo_1_frame10.png",
+  "sec": 57.1,
+  "vram_gb": 11.6,
+  "frames": 25,
+  "size": "720x480"
+ },
+ {
+  "gif": "/home/hermes/3090-runs/m6/cogvideo_2.gif",
+  "png": "/home/hermes/3090-runs/m6/cogvideo_2_frame10.png",
+  "sec": 55.8,
+  "vram_gb": 11.6,
+  "frames": 25,
+  "size": "720x480"
+ }
+]

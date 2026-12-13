@@ -1,0 +1,222 @@
+[
+ {
+  "id": "product:2721",
+  "title": "Фиалка Strawberry Wave, укорененный",
+  "text": "",
+  "sec": 0.0,
+  "tokens": 0,
+  "fails": [
+   "ошибка: HTTP Error 404: Not Found"
+  ],
+  "ok": false
+ },
+ {
+  "id": "product:4328",
+  "title": "Адениум Orange Narcissus",
+  "text": "",
+  "sec": 0.0,
+  "tokens": 0,
+  "fails": [
+   "ошибка: HTTP Error 404: Not Found"
+  ],
+  "ok": false
+ },
+ {
+  "id": "product:3783",
+  "title": "Фиалка Pat Champagne, детка",
+  "text": "",
+  "sec": 0.0,
+  "tokens": 0,
+  "fails": [
+   "ошибка: HTTP Error 404: Not Found"
+  ],
+  "ok": false
+ },
+ {
+  "id": "product:3827",
+  "title": "Лилейник, Eye on America",
+  "text": "",
+  "sec": 0.0,
+  "tokens": 0,
+  "fails": [
+   "ошибка: HTTP Error 404: Not Found"
+  ],
+  "ok": false
+ },
+ {
+  "id": "product:2420",
+  "title": "Фиалка Reigning Beauty",
+  "text": "",
+  "sec": 0.0,
+  "tokens": 0,
+  "fails": [
+   "ошибка: HTTP Error 404: Not Found"
+  ],
+  "ok": false
+ },
+ {
+  "id": "product:3754",
+  "title": "Примула зибольда белая",
+  "text": "",
+  "sec": 0.0,
+  "tokens": 0,
+  "fails": [
+   "ошибка: HTTP Error 404: Not Found"
+  ],
+  "ok": false
+ },
+ {
+  "id": "product:3773",
+  "title": "Аквилегия",
+  "text": "",
+  "sec": 0.0,
+  "tokens": 0,
+  "fails": [
+   "ошибка: HTTP Error 404: Not Found"
+  ],
+  "ok": false
+ },
+ {
+  "id": "product:2915",
+  "title": "Хоста Tokudama Flavocircinalis",
+  "text": "",
+  "sec": 0.0,
+  "tokens": 0,
+  "fails": [
+   "ошибка: HTTP Error 404: Not Found"
+  ],
+  "ok": false
+ },
+ {
+  "id": "product:2423",
+  "title": "Гортензия Грандифлора",
+  "text": "",
+  "sec": 0.0,
+  "tokens": 0,
+  "fails": [
+   "ошибка: HTTP Error 404: Not Found"
+  ],
+  "ok": false
+ },
+ {
+  "id": "product:3483",
+  "title": "Фиалка ЛЕ-Айседора",
+  "text": "",
+  "sec": 0.0,
+  "tokens": 0,
+  "fails": [
+   "ошибка: HTTP Error 404: Not Found"
+  ],
+  "ok": false
+ },
+ {
+  "id": "product:4728",
+  "title": "Фиалка АВ-Шелковые розы",
+  "text": "",
+  "sec": 0.0,
+  "tokens": 0,
+  "fails": [
+   "ошибка: HTTP Error 404: Not Found"
+  ],
+  "ok": false
+ },
+ {
+  "id": "product:2210",
+  "title": "Фиалка Зима улыбается",
+  "text": "",
+  "sec": 0.0,
+  "tokens": 0,
+  "fails": [
+   "ошибка: HTTP Error 404: Not Found"
+  ],
+  "ok": false
+ },
+ {
+  "id": "product:2247",
+  "title": "Астильба Розовая",
+  "text": "",
+  "sec": 0.0,
+  "tokens": 0,
+  "fails": [
+   "ошибка: HTTP Error 404: Not Found"
+  ],
+  "ok": false
+ },
+ {
+  "id": "product:3476",
+  "title": "Фиалка РС-Елизавета",
+  "text": "",
+  "sec": 0.0,
+  "tokens": 0,
+  "fails": [
+   "ошибка: HTTP Error 404: Not Found"
+  ],
+  "ok": false
+ },
+ {
+  "id": "product:3509",
+  "title": "Фиалка ЛЕ-Айседора, укорененный",
+  "text": "",
+  "sec": 0.0,
+  "tokens": 0,
+  "fails": [
+   "ошибка: HTTP Error 404: Not Found"
+  ],
+  "ok": false
+ },
+ {
+  "id": "product:4815",
+  "title": "Адениум, Мультипрививка 26",
+  "text": "",
+  "sec": 0.0,
+  "tokens": 0,
+  "fails": [
+   "ошибка: HTTP Error 404: Not Found"
+  ],
+  "ok": false
+ },
+ {
+  "id": "product:3043",
+  "title": "Фиалка ЕК-Седая Дама, детка",
+  "text": "",
+  "sec": 0.0,
+  "tokens": 0,
+  "fails": [
+   "ошибка: HTTP Error 404: Not Found"
+  ],
+  "ok": false
+ },
+ {
+  "id": "product:3706",
+  "title": "Лилейник, Tequila and Lime",
+  "text": "",
+  "sec": 0.0,
+  "tokens": 0,
+  "fails": [
+   "ошибка: HTTP Error 404: Not Found"
+  ],
+  "ok": false
+ },
+ {
+  "id": "product:1991",
+  "title": "Фиалка Rosie Ruffles sport",
+  "text": "",
+  "sec": 0.0,
+  "tokens": 0,
+  "fails": [
+   "ошибка: HTTP Error 404: Not Found"
+  ],
+  "ok": false
+ },
+ {
+  "id": "product:3744",
+  "title": "Примула зибольда, Dansing Ladies",
+  "text": "",
+  "sec": 0.0,
+  "tokens": 0,
+  "fails": [
+   "ошибка: HTTP Error 404: Not Found"
+  ],
+  "ok": false
+ }
+]

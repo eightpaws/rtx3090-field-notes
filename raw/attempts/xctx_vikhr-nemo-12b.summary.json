@@ -1,0 +1,25 @@
+{
+ "model": "vikhr-nemo-12b",
+ "sizes": [
+  32768,
+  65536
+ ],
+ "server_ctx": 66560,
+ "kv": "q8_0",
+ "best_ctx": 32768,
+ "rows": [
+  {
+   "ctx": 32768,
+   "ok": true,
+   "sec": 25.5,
+   "prompt_tokens": 44044,
+   "answer": "Пароль от шлюза теплицы назван в документе: TRX-8842-FLOWER."
+  },
+  {
+   "ctx": 65536,
+   "ok": false,
+   "sec": 0,
+   "answer": "ОШИБКА HTTP Error 400: Bad Request"
+  }
+ ]
+}

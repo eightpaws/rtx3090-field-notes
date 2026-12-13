@@ -1,0 +1,7 @@
+{
+ "card": "B1",
+ "model": "RealVisXL V5 bf16",
+ "checks": {
+  "sdxl": "RESULT SDXL 1024x1024 30 steps: 9.99 s/img, peak VRAM 8.9 GiB, dtype bf16"
+ }
+}

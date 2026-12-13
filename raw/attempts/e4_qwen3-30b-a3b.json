@@ -1,0 +1,40 @@
+[
+ {
+  "variant": "base",
+  "prompt": "Поставь скидку 10 процентов на лилейник Destined to See, но только если он в наличии.",
+  "ok": false,
+  "steps": 2,
+  "discount": null,
+  "find_failed": true
+ },
+ {
+  "variant": "base",
+  "prompt": "Если фиалка ЛЕ-Авантюра есть в наличии, дай на неё скидку 15 процентов.",
+  "ok": false,
+  "steps": 2,
+  "discount": null,
+  "find_failed": true
+ },
+ {
+  "variant": "retry",
+  "prompt": "Поставь скидку 10 процентов на лилейник Destined to See, но только если он в наличии.",
+  "ok": true,
+  "steps": 4,
+  "discount": [
+   "irDestToSee",
+   10
+  ],
+  "find_failed": true
+ },
+ {
+  "variant": "retry",
+  "prompt": "Если фиалка ЛЕ-Авантюра есть в наличии, дай на неё скидку 15 процентов.",
+  "ok": true,
+  "steps": 4,
+  "discount": [
+   "irLE-Av",
+   15
+  ],
+  "find_failed": true
+ }
+]

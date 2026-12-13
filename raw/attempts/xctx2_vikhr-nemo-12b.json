@@ -1,0 +1,16 @@
+[
+ {
+  "target": 32768,
+  "ok": true,
+  "prompt_tokens": 32717,
+  "sec": 16.8,
+  "answer": "Пароль от шлюзы теплицы назван TRX-8842-FLOWER."
+ },
+ {
+  "target": 49152,
+  "ok": true,
+  "prompt_tokens": 49074,
+  "sec": 25.0,
+  "answer": "Пароль от шлюзы теплицы назван в документе \"TRX-8842-FLOWER\"."
+ }
+]

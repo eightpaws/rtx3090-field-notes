@@ -1,0 +1,9 @@
+{
+ "model": "mistral-small-3.2",
+ "task": "l8",
+ "n": 300,
+ "acc": 0.91,
+ "macro_f1": 0.936,
+ "unknown": 19,
+ "sec": 0.22
+}

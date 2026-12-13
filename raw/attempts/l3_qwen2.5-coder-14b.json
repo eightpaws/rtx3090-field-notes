@@ -1,0 +1,387 @@
+[
+ {
+  "en": "Primula sieboldii is shipped as well-drained soil in a container of 1.5 m. Plant it in full sun; the well-drained needs regular watering. The price is 1000 rubles and the bloom period lasts about 3 weeks.",
+  "ru": "Primula sieboldii поставляется в контейнере объемом 1.5 м с хорошо дренированной почвой. Усадите в полусолнечном месте; хорошо дренированная почва требует регулярного полива. Цена составляет 1000 рублей, и срок цветения составляет около 3 недель.",
+  "back": "Primula sieboldii is supplied in a container with a volume of 1.5 m³ with well-drained soil. Plant in a partially sunny location; well-drained soil requires regular watering. The price is 1000 rubles, and the flowering period is about 3 weeks.",
+  "sim": 0.964,
+  "ok": true,
+  "fails": [],
+  "sec": 2.1
+ },
+ {
+  "en": "Phlox paniculata is shipped as well-drained soil in a container of 10 cm. Plant it in full sun; the well-drained needs regular watering. The price is 150 rubles and the bloom period lasts about 6 weeks.",
+  "ru": "Phlox paniculata поставляется в горшочном контейнере объемом 10 см с хорошо дренированной почвой. Усадите растение на солнечном участке; хорошо дренированная почва требует регулярного полива. Цена составляет 150 рублей, а срок цветения составляет около 6 недель.",
+  "back": "Phlox paniculata is supplied in a 10 cm pot with well-drained soil. Plant the flower in a sunny spot; well-drained soil requires regular watering. The price is 150 rubles, and the flowering period is about 6 weeks.",
+  "sim": 0.957,
+  "ok": true,
+  "fails": [],
+  "sec": 2.05
+ },
+ {
+  "en": "Adenium 'Black Dragon' is shipped as potted plant in a container of 50 ml. Plant it in full sun; the potted needs well-drained soil. The price is 1000 rubles and the bloom period lasts about 2 months.",
+  "ru": "Adenium 'Black Dragon' поставляется как горшечный растение в контейнере объемом 50 мл. Усадите его на полную солнечность; горшок требует хорошо дренируемой почвы. Цена составляет 1000 рублей, а период цветения составляет около 2 месяцев.",
+  "back": "Adenium 'Black Dragon' is supplied as a potted plant in a 50 ml container. Plant it in full sun; the pot requires well-draining soil. The price is 1000 rubles, and the flowering period is about 2 months.",
+  "sim": 0.98,
+  "ok": true,
+  "fails": [],
+  "sec": 1.94
+ },
+ {
+  "en": "Astilbe 'Look at Me' is shipped as well-drained soil in a container of 10 cm. Plant it in full sun; the well-drained needs regular watering. The price is 150 rubles and the bloom period lasts about 2 months.",
+  "ru": "Astilbe 'Look at Me' поставляется в горшочном контейнере объемом 10 см с хорошо дренированной почвой. Усадите в полную солнечность; хорошо дренированная почва требует регулярного полива. Цена составляет 150 рублей, и срок цветения составляет около 2 месяцев.",
+  "back": "Astilbe 'Look at Me' is supplied in a 10 cm pot with well-drained soil. Plant in full sun; well-drained soil requires regular watering. The price is 150 rubles, and the flowering period is about 2 months.",
+  "sim": 0.969,
+  "ok": true,
+  "fails": [],
+  "sec": 2.03
+ },
+ {
+  "en": "Paeonia 'Cornelia Shaylor' is shipped as rooted cutting in a container of 50 ml. Plant it in full sun; the rooted needs well-drained soil. The price is 250 rubles and the bloom period lasts about 2 months.",
+  "ru": "Paeonia 'Cornelia Shaylor' поставляется как пророщенный оттенок в контейнере объемом 50 мл. Усадите в полную солнечность; пророщенный нуждается в хорошо дренируемой почве. Цена составляет 250 рублей, а срок цветения составляет около 2 месяцев.",
+  "back": "Paeonia 'Cornelia Shaylor' is supplied as a potted seedling in a 50 ml container. Plant in full sun; potted plants require well-draining soil. The price is 250 rubles, and the flowering period is about 2 months.",
+  "sim": 0.959,
+  "ok": false,
+  "fails": [
+   "термин"
+  ],
+  "sec": 2.0
+ },
+ {
+  "en": "Hydrangea Paniculata 'Pantone' is shipped as well-drained soil in a container of 3 weeks. Plant it in full sun; the well-drained needs regular watering. The price is 900 rubles and the bloom period lasts about 2 months.",
+  "ru": "Гидрангейя Паникулата 'Пантон' поставляется в хорошо дренированной почве в контейнере на 3 недели. Усадите в полную солнечность; хорошо дренированная почва требует регулярного полива. Цена составляет 900 рублей, а срок цветения составляет около 2 месяцев.",
+  "back": "Hydrangea paniculata 'Panton' is supplied in a well-drained soil in a container for 3 weeks. Plant in full sun; well-drained soil requires regular watering. The price is 900 rubles, and the flowering period is about 2 months.",
+  "sim": 0.956,
+  "ok": false,
+  "fails": [
+   "сорт"
+  ],
+  "sec": 2.14
+ },
+ {
+  "en": "Viola 'LE-Avantura' is shipped as partial shade in a container of 1.5 m. Plant it in full sun; the partial needs well-drained soil. The price is 80 rubles and the bloom period lasts about 6 weeks.",
+  "ru": "Viola 'LE-Avantura' поставляется как растение для полутени. В контейнере высотой 1,5 м. Усадите в полную солнечность; для полутени нужна хорошо дренированная почва. Цена 80 рублей, период цветения составляет около 6 недель.",
+  "back": "Viola 'LE-Avantura' is supplied as a plant for partial shade. In a container height of 1.5 m. Plant in full sun; partial shade requires well-drained soil. Price 80 rubles, the flowering period is about 6 weeks.",
+  "sim": 0.969,
+  "ok": true,
+  "fails": [],
+  "sec": 1.96
+ },
+ {
+  "en": "Adenium 'Black Dragon' is shipped as bloom period in a container of 10 cm. Plant it in partial shade; the bloom needs well-drained soil. The price is 130 rubles and the bloom period lasts about 6 weeks.",
+  "ru": "Adenium 'Black Dragon' поставляется в цветущем состоянии в контейнере диаметром 10 см. Усадите растение в полутень; цветение требует хорошо дренируемой почвы. Цена составляет 130 рублей, и цветение длится около 6 недель.",
+  "back": "Adenium 'Black Dragon' is supplied in a flowering condition in a container with a diameter of 10 cm. Plant the plant in partial shade; flowering requires well-drained soil. The price is 130 rubles, and the flowering period lasts about 6 weeks.",
+  "sim": 0.969,
+  "ok": true,
+  "fails": [],
+  "sec": 1.93
+ },
+ {
+  "en": "Viola 'LE-Avantura' is shipped as partial shade in a container of 50 ml. Plant it in full sun; the partial needs well-drained soil. The price is 130 rubles and the bloom period lasts about 6 weeks.",
+  "ru": "Viola 'LE-Avantura' поставляется в условиях полутени на коробке объемом 50 мл. Усадите в полную солнечность; для полутени нужна хорошо дренированная почва. Цена составляет 130 рублей, и срок цветения составляет около 6 недель.",
+  "back": "Viola 'LE-Avantura' is supplied in half-shade conditions in a 50 ml box. Plant in full sun; half-shade requires well-drained soil. The price is 130 rubles, and the flowering period is about 6 weeks.",
+  "sim": 0.966,
+  "ok": true,
+  "fails": [],
+  "sec": 1.9
+ },
+ {
+  "en": "Paeonia 'Cornelia Shaylor' is shipped as partial shade in a container of 1.5 m. Plant it in full sun; the partial needs well-drained soil. The price is 130 rubles and the bloom period lasts about 2 months.",
+  "ru": "Paeonia 'Cornelia Shaylor' поставляется в условиях полутени на коробке объемом 1,5 м. Усадите в полную солнечность; полутень требует хорошо дренированной почвы. Цена составляет 130 рублей, и срок цветения составляет около 2 месяцев.",
+  "back": "Paeonia 'Cornelia Shaylor' is supplied in partial shade conditions in a box measuring 1.5 m. Plant in full sun; partial shade requires well-drained soil. The price is 130 rubles, and the flowering period is approximately 2 months.",
+  "sim": 0.971,
+  "ok": true,
+  "fails": [],
+  "sec": 1.91
+ },
+ {
+  "en": "Hydrangea Paniculata 'Pantone' is shipped as full sun in a container of 2 litres. Plant it in partial shade; the full needs well-drained soil. The price is 80 rubles and the bloom period lasts about 6 weeks.",
+  "ru": "Гортензия панцикулата 'Pantone' поставляется в полусолнечном солнце в контейнере объемом 2 литра. Усадите в полутень; полные потребуют хорошо дренированной почвы. Цена 80 рублей, период цветения составляет около 6 недель.",
+  "back": "Pantone pansy 'Pantone' is supplied in partial shade in a 2-liter container. Plant in partial shade; full sunners will require well-drained soil. Price is 80 rubles, the flowering period is about 6 weeks.",
+  "sim": 0.872,
+  "ok": false,
+  "fails": [
+   "сорт",
+   "round-trip 0.872"
+  ],
+  "sec": 1.93
+ },
+ {
+  "en": "Astilbe 'Look at Me' is shipped as bloom period in a container of 50 ml. Plant it in partial shade; the bloom needs well-drained soil. The price is 250 rubles and the bloom period lasts about 6 weeks.",
+  "ru": "Astilbe 'Look at Me' поставляется в контейнере объемом 50 мл в период цветения. Усадите в полутенистом месте; цветение требует хорошо дренируемой почвы. Цена составляет 250 рублей, и период цветения длится около 6 недель.",
+  "back": "Astilbe 'Look at Me' is supplied in a 50 ml container during the flowering period. Plant in a partially shaded area; flowering requires well-drained soil. The price is 250 rubles, and the flowering period lasts about 6 weeks.",
+  "sim": 0.969,
+  "ok": true,
+  "fails": [],
+  "sec": 1.88
+ },
+ {
+  "en": "Paeonia 'Cornelia Shaylor' is shipped as partial shade in a container of 3 weeks. Plant it in partial shade; the partial needs well-drained soil. The price is 80 rubles and the bloom period lasts about 3 weeks.",
+  "ru": "Paeonia 'Cornelia Shaylor' поставляется в условиях полутени на коробке в течение 3 недель. Усадите в полутени; полутень требует хорошо дренированной почвы. Цена составляет 80 рублей, а срок цветения составляет около 3 недель.",
+  "back": "Paeonia 'Cornelia Shaylor' is supplied in partial shade conditions in a box for 3 weeks. Plant in partial shade; partial shade requires well-drained soil. The price is 80 rubles, and the flowering period is about 3 weeks.",
+  "sim": 0.977,
+  "ok": true,
+  "fails": [],
+  "sec": 1.82
+ },
+ {
+  "en": "Hosta 'Striptease' is shipped as full sun in a container of 50 ml. Plant it in full sun; the full needs well-drained soil. The price is 80 rubles and the bloom period lasts about 6 weeks.",
+  "ru": "Hosta 'Striptease' поставляется в условиях полного солнца в контейнере объемом 50 мл. Усадите растение в полную солнечность; оно требует хорошо дренируемой почвы. Цена составляет 80 рублей, а срок цветения составляет около 6 недель.",
+  "back": "Hosta 'Striptease' is supplied in full sun conditions in a 50 ml container. Plant the plant in full sun; it requires well-draining soil. The price is 80 rubles, and the flowering period is about 6 weeks.",
+  "sim": 0.971,
+  "ok": true,
+  "fails": [],
+  "sec": 1.89
+ },
+ {
+  "en": "Primula sieboldii is shipped as potted plant in a container of 10 cm. Plant it in partial shade; the potted needs well-drained soil. The price is 250 rubles and the bloom period lasts about 2 months.",
+  "ru": "Primula sieboldii поставляется в горшочном виде в контейнере диаметром 10 см. Усадите растение в полутень; горшок требует хорошо дренируемой почвы. Цена составляет 250 рублей, и срок цветения составляет около 2 месяцев.",
+  "back": "Primula sieboldii is supplied in a pot with a diameter of 10 cm. Plant the plant in partial shade; the pot requires well-draining soil. The price is 250 rubles, and the flowering period is about 2 months.",
+  "sim": 0.957,
+  "ok": true,
+  "fails": [],
+  "sec": 1.85
+ },
+ {
+  "en": "Viola 'LE-Avantura' is shipped as potted plant in a container of 1.5 m. Plant it in full sun; the potted needs well-drained soil. The price is 700 rubles and the bloom period lasts about 6 weeks.",
+  "ru": "Viola 'LE-Avantura' поставляется как горшечный растение в контейнере объемом 1.5 м. Усадите его на полную солнечность; горшок требует хорошо дренируемой почвы. Цена составляет 700 рублей, а срок цветения составляет около 6 недель.",
+  "back": "Viola 'LE-Avantura' is supplied as a potted plant in a container measuring 1.5 m. Plant it in full sun; the pot requires well-draining soil. The price is 700 rubles, and the flowering period is approximately 6 weeks.",
+  "sim": 0.979,
+  "ok": true,
+  "fails": [],
+  "sec": 2.0
+ },
+ {
+  "en": "Astilbe 'Look at Me' is shipped as full sun in a container of 50 ml. Plant it in partial shade; the full needs well-drained soil. The price is 300 rubles and the bloom period lasts about 3 weeks.",
+  "ru": "Astilbe 'Look at Me' поставляется как полнолюбивое растение в контейнере объемом 50 мл. Усадите его в полутень; полнолюбивое растение требует хорошо дренируемой почвы. Цена составляет 300 рублей, а срок цветения составляет около 3 недель.",
+  "back": "Astilbe 'Look at Me' is supplied as a full sun plant in a 50 ml container. Plant it in partial shade; a full sun plant requires well-drained soil. The price is 300 rubles, and the flowering period is about 3 weeks.",
+  "sim": 0.976,
+  "ok": true,
+  "fails": [],
+  "sec": 2.08
+ },
+ {
+  "en": "Viola 'LE-Avantura' is shipped as potted plant in a container of 1.5 m. Plant it in full sun; the potted needs well-drained soil. The price is 130 rubles and the bloom period lasts about 3 weeks.",
+  "ru": "Viola 'LE-Avantura' поставляется в виде горшечного растения в контейнере объемом 1,5 м. Усадите растение на солнечном участке; горшок требует хорошо дренируемой почвы. Цена составляет 130 рублей, а срок цветения составляет около 3 недель.",
+  "back": "Viola 'LE-Avantura' is supplied as a potted plant in a container with a volume of 1.5 m. Plant the plant in a sunny area; the pot requires well-draining soil. The price is 130 rubles, and the flowering period is approximately 3 weeks.",
+  "sim": 0.973,
+  "ok": true,
+  "fails": [],
+  "sec": 2.11
+ },
+ {
+  "en": "Viola 'LE-Avantura' is shipped as well-drained soil in a container of 3 weeks. Plant it in partial shade; the well-drained needs regular watering. The price is 80 rubles and the bloom period lasts about 6 weeks.",
+  "ru": "Viola 'LE-Avantura' поставляется в хорошо дренированной почве в контейнере на 3 недели. Усадите в полутень; хорошо дренированная почва требует регулярного полива. Цена составляет 80 рублей, а срок цветения составляет около 6 недель.",
+  "back": "Viola 'LE-Avantura' is supplied in a well-drained soil in a container for 3 weeks. Plant in partial shade; well-drained soil requires regular watering. The price is 80 rubles, and the flowering period is about 6 weeks.",
+  "sim": 0.978,
+  "ok": true,
+  "fails": [],
+  "sec": 1.94
+ },
+ {
+  "en": "Astilbe 'Look at Me' is shipped as bare root in a container of 50 ml. Plant it in full sun; the bare needs well-drained soil. The price is 130 rubles and the bloom period lasts about 2 months.",
+  "ru": "Astilbe 'Look at Me' поставляется в виде опрыскиваемого корня в контейнере объемом 50 мл. Усадите в полусолнечном месте; опрыскиваемое корень требует хорошо дренируемой почвы. Цена составляет 130 рублей, и срок цветения составляет около 2 месяцев.",
+  "back": "Astilbe 'Look at Me' is supplied as a potted spray root in a 50 ml container. Plant in a partially sunny location; the spray root requires well-draining soil. The price is 130 rubles, and the flowering period is about 2 months.",
+  "sim": 0.929,
+  "ok": false,
+  "fails": [
+   "термин"
+  ],
+  "sec": 2.07
+ },
+ {
+  "en": "Viola 'LE-Avantura' is shipped as rooted cutting in a container of 10 cm. Plant it in partial shade; the rooted needs well-drained soil. The price is 450 rubles and the bloom period lasts about 2 months.",
+  "ru": "Viola 'LE-Avantura' поставляется в виде укорененного черенка в контейнере диаметром 10 см. Укорененный черенок требует рассвета; почва должна быть хорошо дренируемой. Цена составляет 450 рублей, а срок цветения составляет около 2 месяцев.",
+  "back": "Viola 'LE-Avantura' is supplied as a rooted cutting in a container with a diameter of 10 cm. The rooted cutting requires morning sun; the soil should be well-draining. The price is 450 rubles, and the flowering period is approximately 2 months.",
+  "sim": 0.954,
+  "ok": true,
+  "fails": [],
+  "sec": 2.02
+ },
+ {
+  "en": "Primula sieboldii is shipped as potted plant in a container of 10 cm. Plant it in full sun; the potted needs well-drained soil. The price is 900 rubles and the bloom period lasts about 6 weeks.",
+  "ru": "Primula sieboldii поставляется в горшочном виде в контейнере диаметром 10 см. Усадите растение на солнечном участке; горшок требует хорошо дренируемой почвы. Цена составляет 900 рублей, а период цветения составляет около 6 недель.",
+  "back": "Primula sieboldii is supplied in a pot with a diameter of 10 cm. Plant the plant in a sunny spot; the pot requires well-draining soil. The price is 900 rubles, and the flowering period is about 6 weeks.",
+  "sim": 0.956,
+  "ok": true,
+  "fails": [],
+  "sec": 1.9
+ },
+ {
+  "en": "Hosta 'Striptease' is shipped as potted plant in a container of 3 weeks. Plant it in full sun; the potted needs well-drained soil. The price is 250 rubles and the bloom period lasts about 2 months.",
+  "ru": "Hosta 'Striptease' поставляется как горшечный растение в контейнере на 3 недели. Усадите его на полную солнечность; горшок требует хорошо дренируемой почвы. Цена составляет 250 рублей, а срок цветения составляет около 2 месяцев.",
+  "back": "Hosta 'Striptease' is supplied as a potted plant in a container for 3 weeks. Plant it in full sun; the pot requires well-draining soil. The price is 250 rubles, and the flowering period is about 2 months.",
+  "sim": 0.982,
+  "ok": true,
+  "fails": [],
+  "sec": 1.9
+ },
+ {
+  "en": "Viola 'LE-Avantura' is shipped as potted plant in a container of 10 cm. Plant it in partial shade; the potted needs well-drained soil. The price is 250 rubles and the bloom period lasts about 6 weeks.",
+  "ru": "Viola 'LE-Avantura' поставляется в виде горшечного растения в контейнере диаметром 10 см. Усадите его в полутень; горшок требует хорошо дренируемой почвы. Цена составляет 250 рублей, а срок цветения составляет около 6 недель.",
+  "back": "Viola 'LE-Avantura' is supplied as a potted plant in a container with a diameter of 10 cm. Plant it in partial shade; the pot requires well-draining soil. The price is 250 rubles, and the flowering period is approximately 6 weeks.",
+  "sim": 0.975,
+  "ok": true,
+  "fails": [],
+  "sec": 2.01
+ },
+ {
+  "en": "Helleborus caucasicus is shipped as bare root in a container of 1.5 m. Plant it in full sun; the bare needs well-drained soil. The price is 80 rubles and the bloom period lasts about 3 weeks.",
+  "ru": "Helleborus caucasicus поставляется в виде опрыскиваемого корня в контейнере объемом 1,5 м. Усадите в полную солнечность; опрыскиваемому корню нужна хорошо дренированная почва. Цена составляет 80 рублей, и срок цветения составляет около 3 недель.",
+  "back": "Helleborus caucasicus is supplied as a potted rootstock with a container volume of 1.5 m. Plant in full sun; the potted rootstock requires well-drained soil. The price is 80 rubles, and the flowering period is about 3 weeks.",
+  "sim": 0.928,
+  "ok": false,
+  "fails": [
+   "термин"
+  ],
+  "sec": 2.11
+ },
+ {
+  "en": "Hydrangea Paniculata 'Pantone' is shipped as partial shade in a container of 2 litres. Plant it in partial shade; the partial needs well-drained soil. The price is 700 rubles and the bloom period lasts about 6 weeks.",
+  "ru": "Гортензия панцикулата 'Pantone' поставляется в условиях полутени и упакована в контейнер объемом 2 литра. Усадите в полутени; полутень требует хорошо дренируемой почвы. Цена составляет 700 рублей, и срок цветения составляет около 6 недель.",
+  "back": "Pantone pansy 'Pantone' is supplied in partial shade conditions and packed in a 2-liter container. Plant in partial shade; partial shade requires well-draining soil. The price is 700 rubles, and the flowering period is approximately 6 weeks.",
+  "sim": 0.886,
+  "ok": false,
+  "fails": [
+   "сорт",
+   "round-trip 0.886"
+  ],
+  "sec": 2.05
+ },
+ {
+  "en": "Helleborus caucasicus is shipped as well-drained soil in a container of 3 weeks. Plant it in full sun; the well-drained needs regular watering. The price is 1000 rubles and the bloom period lasts about 2 months.",
+  "ru": "Helleborus caucasicus поставляется в горшочном контейнере с хорошо дренированной почвой на 3 недели. Усадите в полную солнечность; хорошо дренированная почва требует регулярного полива. Цена составляет 1000 рублей, и срок цветения составляет около 2 месяцев.",
+  "back": "Helleborus caucasicus is supplied in a pot with well-drained soil for 3 weeks. Plant in full sun; well-drained soil requires regular watering. The price is 1000 rubles, and the flowering period is about 2 months.",
+  "sim": 0.967,
+  "ok": true,
+  "fails": [],
+  "sec": 2.05
+ },
+ {
+  "en": "Paeonia 'Cornelia Shaylor' is shipped as potted plant in a container of 2 litres. Plant it in full sun; the potted needs well-drained soil. The price is 900 rubles and the bloom period lasts about 6 weeks.",
+  "ru": "Paeonia 'Cornelia Shaylor' поставляется как горшечный растение в контейнере объемом 2 литра. Усадите его на полную солнечность; горшок требует хорошо дренируемой почвы. Цена составляет 900 рублей, а срок цветения составляет около 6 недель.",
+  "back": "Paeonia 'Cornelia Shaylor' is supplied as a potted plant in a 2-liter container. Plant it in full sun; the pot requires well-draining soil. The price is 900 rubles, and the flowering period is about 6 weeks.",
+  "sim": 0.981,
+  "ok": true,
+  "fails": [],
+  "sec": 1.97
+ },
+ {
+  "en": "Viola 'LE-Avantura' is shipped as full sun in a container of 50 ml. Plant it in partial shade; the full needs well-drained soil. The price is 130 rubles and the bloom period lasts about 6 weeks.",
+  "ru": "Viola 'LE-Avantura' поставляется как полнолюбивая в контейнере объемом 50 мл. Усадите в полутень; полнолюбивые нуждаются в хорошо дренируемой почве. Цена 130 рублей, период цветения составляет около 6 недель.",
+  "back": "Viola 'LE-Avantura' is supplied as a full-sun loving plant in a 50 ml container. Plant in partial shade; full-sun loving plants require well-draining soil. Price is 130 rubles, the flowering period is about 6 weeks.",
+  "sim": 0.965,
+  "ok": true,
+  "fails": [],
+  "sec": 1.99
+ },
+ {
+  "en": "Primula sieboldii is shipped as full sun in a container of 50 ml. Plant it in full sun; the full needs well-drained soil. The price is 80 rubles and the bloom period lasts about 6 weeks.",
+  "ru": "Primula sieboldii поставляется в контейнере объемом 50 мл как полнолуние. Усадите в полнолунном месте; полнолуние требует хорошо дренируемой почвы. Цена составляет 80 рублей, а срок цветения составляет около 6 недель.",
+  "back": "Primula sieboldii is supplied in a 50 ml container as a full moon. Plant in a full moon location; full moon requires well-draining soil. The price is 80 rubles, and the flowering period is about 6 weeks.",
+  "sim": 0.946,
+  "ok": true,
+  "fails": [],
+  "sec": 1.84
+ },
+ {
+  "en": "Hemerocallis 'Destined to See' is shipped as potted plant in a container of 50 ml. Plant it in full sun; the potted needs well-drained soil. The price is 450 rubles and the bloom period lasts about 6 weeks.",
+  "ru": "Hemerocallis 'Destined to See' поставляется как горшечный растение в контейнере объемом 50 мл. Усадите его на солнечном участке; горшок требует хорошо дренируемой почвы. Цена составляет 450 рублей, а срок цветения составляет около 6 недель.",
+  "back": "Hemerocallis 'Destined to See' is supplied as a potted plant in a 50 ml container. Plant it in a sunny spot; the pot requires well-draining soil. The price is 450 rubles, and the flowering period is about 6 weeks.",
+  "sim": 0.98,
+  "ok": true,
+  "fails": [],
+  "sec": 2.03
+ },
+ {
+  "en": "Hemerocallis 'Destined to See' is shipped as potted plant in a container of 10 cm. Plant it in full sun; the potted needs well-drained soil. The price is 80 rubles and the bloom period lasts about 6 weeks.",
+  "ru": "Hemerocallis 'Destined to See' поставляется в горшочном цветнике в контейнере объемом 10 см. Усадите растение на солнечном участке; горшок требует хорошо дренируемой почвы. Цена составляет 80 рублей, а срок цветения составляет около 6 недель.",
+  "back": "Hemerocallis 'Destined to See' is supplied in a pot with a volume of 10 cm. Plant the flower in a sunny spot; the pot requires well-draining soil. The price is 80 rubles, and the flowering period is approximately 6 weeks.",
+  "sim": 0.963,
+  "ok": true,
+  "fails": [],
+  "sec": 2.03
+ },
+ {
+  "en": "Hemerocallis 'Destined to See' is shipped as partial shade in a container of 50 ml. Plant it in full sun; the partial needs well-drained soil. The price is 80 rubles and the bloom period lasts about 6 weeks.",
+  "ru": "Hemerocallis 'Destined to See' поставляется в условиях полутени на коробке объемом 50 мл. Усадите в полную солнечность; полутень требует хорошо дренированной почвы. Цена составляет 80 рублей, и срок цветения составляет около 6 недель.",
+  "back": "Hemerocallis 'Destined to See' is supplied in partial shade conditions in a 50 ml box. Plant in full sun; partial shade requires well-drained soil. The price is 80 rubles, and the flowering period is approximately 6 weeks.",
+  "sim": 0.974,
+  "ok": true,
+  "fails": [],
+  "sec": 1.9
+ },
+ {
+  "en": "Paeonia 'Cornelia Shaylor' is shipped as partial shade in a container of 3 weeks. Plant it in full sun; the partial needs well-drained soil. The price is 150 rubles and the bloom period lasts about 3 weeks.",
+  "ru": "Paeonia 'Cornelia Shaylor' поставляется в условиях полутени на коробке в течение 3 недель. Усадите в полную солнечность; полутень требует хорошо дренированной почвы. Цена составляет 150 рублей, а срок цветения составляет около 3 недель.",
+  "back": "Paeonia 'Cornelia Shaylor' is supplied under partial shade in a box for 3 weeks. Plant in full sun; partial shade requires well-drained soil. The price is 150 rubles, and the flowering period is about 3 weeks.",
+  "sim": 0.976,
+  "ok": true,
+  "fails": [],
+  "sec": 1.88
+ },
+ {
+  "en": "Primula sieboldii is shipped as winter Hardy in a container of 50 ml. Plant it in partial shade; the winter needs well-drained soil. The price is 150 rubles and the bloom period lasts about 6 weeks.",
+  "ru": "Primula sieboldii поставляется как зимнеустойчивый вид в контейнере объемом 50 мл. Усадите в полутень; зимой нуждается в хорошо дренированной почве. Цена 150 рублей, срок цветения составляет около 6 недель.",
+  "back": "Primula sieboldii is supplied as a winter-hardy variety in a 50 ml container. Plant in partial shade; it requires well-drained soil over winter. The price is 150 rubles, and the flowering period is approximately 6 weeks.",
+  "sim": 0.955,
+  "ok": false,
+  "fails": [
+   "термин"
+  ],
+  "sec": 1.8
+ },
+ {
+  "en": "Paeonia 'Cornelia Shaylor' is shipped as well-drained soil in a container of 50 ml. Plant it in full sun; the well-drained needs regular watering. The price is 700 rubles and the bloom period lasts about 6 weeks.",
+  "ru": "Paeonia 'Cornelia Shaylor' поставляется в контейнере объемом 50 мл с хорошо дренируемой почвой. Усадите растение на солнечном участке; хорошо дренируемая почва требует регулярного полива. Цена составляет 700 рублей, а срок цветения составляет около 6 недель.",
+  "back": "Paeonia 'Cornelia Shaylor' is supplied in a 50 ml container with well-draining soil. Plant the flower in a sunny spot; well-draining soil requires regular watering. The price is 700 rubles, and the flowering period is approximately 6 weeks.",
+  "sim": 0.971,
+  "ok": true,
+  "fails": [],
+  "sec": 2.1
+ },
+ {
+  "en": "Helleborus caucasicus is shipped as rooted cutting in a container of 10 cm. Plant it in partial shade; the rooted needs well-drained soil. The price is 700 rubles and the bloom period lasts about 2 months.",
+  "ru": "Helleborus caucasicus поставляется как пророщенный отсев в контейнере объемом 10 см. Усадите в полутень; пророщенный отсев требует хорошо дренируемой почвы. Цена составляет 700 рублей, а срок цветения составляет около 2 месяцев.",
+  "back": "Helleborus caucasicus is supplied as a potted seedling in a 10 cm container. Plant in partial shade; the potted seedling requires well-drained soil. The price is 700 rubles, and the flowering period is about 2 months.",
+  "sim": 0.946,
+  "ok": false,
+  "fails": [
+   "термин"
+  ],
+  "sec": 1.98
+ },
+ {
+  "en": "Hydrangea Paniculata 'Pantone' is shipped as bare root in a container of 50 ml. Plant it in full sun; the bare needs well-drained soil. The price is 130 rubles and the bloom period lasts about 6 weeks.",
+  "ru": "Гидрангейя Паникулата 'Пантон' поставляется в виде опрыскиваемого корня в контейнере объемом 50 мл. Усадите в полусолнечном месте; опрыскиваемое корень требует хорошо дренируемой почвы. Цена составляет 130 рублей, и срок цветения составляет около 6 недель.",
+  "back": "Hydrangea paniculata 'Panton' is supplied as a spray-rooted plant in a 50 ml container. Plant in a partially sunny location; the spray-rooted plant requires well-draining soil. The price is 130 rubles, and the flowering period is approximately 6 weeks.",
+  "sim": 0.904,
+  "ok": false,
+  "fails": [
+   "сорт",
+   "термин"
+  ],
+  "sec": 2.25
+ },
+ {
+  "en": "Astilbe 'Look at Me' is shipped as winter Hardy in a container of 1.5 m. Plant it in partial shade; the winter needs well-drained soil. The price is 900 rubles and the bloom period lasts about 6 weeks.",
+  "ru": "Astilbe 'Look at Me' поставляется как зимнеустойчивый растение в контейнере объемом 1,5 м. Усадите его в полутень; зимой почва должна быть хорошо дренируемой. Цена составляет 900 рублей, и срок цветения составляет около 6 недель.",
+  "back": "Astilbe 'Look at Me' is supplied as a winter-hardy plant in a 1.5 m container. Plant it in partial shade; the soil should be well-drained in winter. The price is 900 rubles, and the flowering period is about 6 weeks.",
+  "sim": 0.96,
+  "ok": false,
+  "fails": [
+   "термин"
+  ],
+  "sec": 2.01
+ },
+ {
+  "en": "Phlox paniculata is shipped as bare root in a container of 10 cm. Plant it in full sun; the bare needs well-drained soil. The price is 1000 rubles and the bloom period lasts about 6 weeks.",
+  "ru": "Phlox paniculata поставляется в виде опрыскиваемого корня в контейнере диаметром 10 см. Усадите в полную солнечность; опрыскиваемому корню нужна хорошо дренированная почва. Цена составляет 1000 рублей, и срок цветения составляет около 6 недель.",
+  "back": "Phlox paniculata is supplied as a potted rootstock with a container diameter of 10 cm. Plant in full sun; the potted rootstock requires well-drained soil. The price is 1000 rubles, and the flowering period is approximately 6 weeks.",
+  "sim": 0.92,
+  "ok": false,
+  "fails": [
+   "термин"
+  ],
+  "sec": 2.08
+ }
+]

@@ -1,0 +1,24 @@
+{
+ "model": "qwen2.5-14b-instruct",
+ "sizes": [
+  32768,
+  65536
+ ],
+ "server_ctx": 66560,
+ "kv": "q8_0",
+ "best_ctx": 0,
+ "rows": [
+  {
+   "ctx": 32768,
+   "ok": false,
+   "sec": 0,
+   "answer": "ОШИБКА HTTP Error 400: Bad Request"
+  },
+  {
+   "ctx": 65536,
+   "ok": false,
+   "sec": 0,
+   "answer": "ОШИБКА HTTP Error 400: Bad Request"
+  }
+ ]
+}

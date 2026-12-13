@@ -1,0 +1,25 @@
+{
+ "card": "3090-Q4R",
+ "label": "полный цикл карточки (retry)",
+ "timestamp": "20261208T205905",
+ "exit_code": 0,
+ "checks": {
+  "sdxl_1024": {
+   "sec": 9.75,
+   "vram_gb": 8.95
+  },
+  "cutout": {
+   "error": "Traceback (most recent call last):\n  File \"/home/hermes/3090-runs/q4r_cutout.py\", line 3, in <module>\n    from PIL import Image\nModuleNotFoundError: No module named 'PIL'\n"
+  },
+  "upscale_a4": {
+   "sec": 7.42,
+   "out": "/home/hermes/3090-runs/q4r_card_a4.png",
+   "size": [
+    2480,
+    3508
+   ]
+  },
+  "total_s": 17.2
+ },
+ "output_tail": ""
+}

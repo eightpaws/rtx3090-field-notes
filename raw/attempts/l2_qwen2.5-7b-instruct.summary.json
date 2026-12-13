@@ -1,0 +1,9 @@
+{
+ "model": "/models/qwen2.5-7b-instruct.gguf",
+ "task": "l2",
+ "n": 8,
+ "ok": 0,
+ "ok_relaxed": 0,
+ "words": 431,
+ "sec": 8.7
+}

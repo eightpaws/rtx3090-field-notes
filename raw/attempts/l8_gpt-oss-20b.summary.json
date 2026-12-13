@@ -1,0 +1,9 @@
+{
+ "model": "gpt-oss-20b",
+ "task": "l8",
+ "n": 100,
+ "acc": 0.83,
+ "macro_f1": 0.84,
+ "unknown": 3,
+ "sec": 1.09
+}

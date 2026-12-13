@@ -1,0 +1,10 @@
+{
+ "model": "cydonia-24b",
+ "task": "l8",
+ "n": 300,
+ "acc": 0.633,
+ "macro_f1": 0.588,
+ "unknown": 4,
+ "sec": 0.11,
+ "set": "l8b_items.json"
+}

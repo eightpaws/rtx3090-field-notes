@@ -1,0 +1,11 @@
+{
+ "card": "3090-Q4R",
+ "label": "полный цикл карточки (retry)",
+ "timestamp": "20261208T205557",
+ "exit_code": 1,
+ "checks": {
+  "error": "нет JSON от цикла",
+  "rc": 1
+ },
+ "output_tail": ""
+}

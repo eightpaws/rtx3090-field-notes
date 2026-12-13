@@ -1,0 +1,37 @@
+{
+ "card": "H11",
+ "timestamp": "2026-12-06T21:01:37",
+ "checks": {
+  "integrity": {
+   "magic": "GGUF",
+   "size": 17214963808
+  },
+  "vram_before_mib": 266,
+  "load": {
+   "ready": true,
+   "peak_vram_mib": 16869
+  },
+  "answer": {
+   "bytes": 737,
+   "empty": false
+  },
+  "determinism": {
+   "distinct": 1
+  },
+  "json_schema": {
+   "valid": false
+  },
+  "prompt_tokens": 2423,
+  "clients_wall_s": {
+   "1": 1.45,
+   "8": 2.68
+  },
+  "bench": [
+   "          pp512 |       274.48 ± 46.83 |",
+   "          tg128 |         33.47 ± 0.40 |"
+  ],
+  "thermals": "54, 1800 MHz, 142.23 W"
+ },
+ "model": "/srv/media/models-dl/qwen4-iq3/Qwen4-35B-A3B-UD-IQ3_XXS-00001-of-00002.gguf",
+ "ncmoe": 0
+}

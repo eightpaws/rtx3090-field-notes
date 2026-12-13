@@ -1,0 +1,17 @@
+{
+ "card": "A8",
+ "model": "/models/qwen3-30b-a3b.gguf",
+ "ncmoe": 0,
+ "timestamp": "2026-12-06T20:57:27",
+ "harness_sha256": "cf339e5f9873afc6",
+ "seed": 7,
+ "checks": {
+  "ready": true,
+  "clients_wall_s": {
+   "1": 0.43,
+   "2": 0.51,
+   "4": 0.87,
+   "8": 1.61
+  }
+ }
+}
