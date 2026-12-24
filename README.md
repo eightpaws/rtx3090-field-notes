@@ -126,6 +126,8 @@ lost in a scrollback buffer. The index gate refuses a raw file that is neither r
 
 - [v100-field-notes](https://github.com/eightpaws/v100-field-notes) - the same method on a Tesla V100 16 GB, 249
   closed experiments, including everything that Ampere made obsolete.
+- [rtx3090-dual-field-notes](https://github.com/eightpaws/rtx3090-dual-field-notes) - the same method on two RTX 3090s
+  without NVLink: 11 model lanes vs the club rows, a blind judge on Russian text and code, quality packs.
 - [rtx4060-field-notes](https://github.com/eightpaws/rtx4060-field-notes) - the same method on a 16 GB Ada card
   running a shop RAG assistant: 37 experiments on retrieval, rerankers and a deterministic fact layer, with the
   rig's own noise measured.
