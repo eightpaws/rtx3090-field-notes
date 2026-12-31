@@ -1,0 +1,156 @@
+{
+ "id": "3090-C11",
+ "stack": {
+  "llm": {
+   "binary": "/home/hermes/llama-moe/build/bin/llama-server",
+   "model": "/srv/media/models-dl/bench-ru/qwen4-35b-a3b-iq4nl/Qwen4-35B-A3B-UD-IQ4_NL-00001-of-00002.gguf",
+   "argv": [
+    "-m",
+    "/srv/media/models-dl/bench-ru/qwen4-35b-a3b-iq4nl/Qwen4-35B-A3B-UD-IQ4_NL-00001-of-00002.gguf",
+    "-ngl",
+    "99",
+    "-fa",
+    "on",
+    "-c",
+    "8192",
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "8301",
+    "-np",
+    "8",
+    "--no-warmup",
+    "--jinja"
+   ],
+   "argv_note": "argv as built in harness_rag_c11.py; server.log confirms the model path, port 8301, n_slots 8, n_ctx_slot 1024, kv_unified false",
+   "cuda_visible_devices": "0",
+   "load_s": 73.6
+  },
+  "embedder": {
+   "model": "bge-m3",
+   "via": "ollama on 127.0.0.1:11434, /api/embed, batches of 16",
+   "dim": 1024
+  },
+  "reranker": {
+   "model": "/srv/media/ai-cache/models/bge-reranker-v2-m3",
+   "framework": "torch fp16, AutoModelForSequenceClassification, cuda:0",
+   "load_s": 19.35
+  }
+ },
+ "rig": {
+  "gpus": "RTX 3090 24 GB, compute capability 8.6 (GA102), 936 GB/s, 340 W limit",
+  "host": "Proxmox VE VM 200 (ai-gpu), EPYC 7282, Ubuntu 24.04",
+  "driver": "620.85.02 read on the host on 2026-12-31 at publication; the run logs do not record the driver at run time"
+ },
+ "rig_note": "LLM and reranker were pinned to GPU0; bge-m3 via ollama landed on GPU1 and held 983 MiB there. Two cards in use for this card, not one.",
+ "command": "python3 /srv/media/model-sweep/2027-01/harness_rag_c11.py --out /srv/media/model-sweep/2027-01/out/3090-C11   # defaults: --port 8301 --ctx 8192 --gpu 0",
+ "command_note": "jobs_ai.jsonl names scripts/3090-C11.sh for this id, but that file is not in scripts/ on the server; the server argv above is taken from harness_rag_c11.py and confirmed by server.log.",
+ "harness": "harness_rag_c11.py",
+ "corpus": {
+  "docs": 40,
+  "top_k_reranked": 5,
+  "questions": 8,
+  "max_tokens_per_answer": 64,
+  "temperature": 0.0
+ },
+ "ctx_total": 8192,
+ "ctx_per_slot": 1024,
+ "slots": 8,
+ "vram_after_qwen4_mb": {
+  "0": 20891,
+  "1": 0
+ },
+ "vram_after_embed_mb": {
+  "0": 20891,
+  "1": 983
+ },
+ "vram_after_reranker_mb": {
+  "0": 22242,
+  "1": 983
+ },
+ "embed": {
+  "docs": 40,
+  "sec": 18.36,
+  "docs_per_s": 2.18,
+  "dim": 1024
+ },
+ "rerank": {
+  "pairs": 64,
+  "max_len": 512,
+  "sec": 0.91,
+  "pairs_per_s": 70.57
+ },
+ "rag8": {
+  "wall_s": 29.06,
+  "avg_ttft_s": 14.579,
+  "avg_tps": 4.6,
+  "sum_tokens": 512
+ },
+ "rag8_answers": [
+  {
+   "q": "Какие температурные режимы хранения для тюльпанов, роз и гор",
+   "ttft_s": 14.539,
+   "tps": 4.6,
+   "tokens": 64,
+   "text": "The answer: tulips +2°C, humidity 85%; roses +1°C; potted plants +12°C.Согласно документам о зимнем хранении (документы 3, 13, 23, 33 — партии 1"
+  },
+  {
+   "q": "Что делает курьер перед выездом и при передаче заказа?",
+   "ttft_s": 14.528,
+   "tps": 4.6,
+   "tokens": 64,
+   "text": "The question: what does the courier do before departure and at handover? Based on documents 12, 32, 2, 22 (logistics docs).\n\nAnswer: receives order 40 minutes b"
+  },
+  {
+   "q": "Какие действия при претензии, если цветок увял в первые двое",
+   "ttft_s": 14.548,
+   "tps": 4.6,
+   "tokens": 64,
+   "text": "The question asks about actions when a claim arises if the flower wilted within the first two days. Based on context: make replacement or refund, create inciden"
+  },
+  {
+   "q": "Как упаковывают букет при морозе ниже минус пяти?",
+   "ttft_s": 14.514,
+   "tps": 4.6,
+   "tokens": 64,
+   "text": "The question: how is the bouquet packed when temperature is below minus five? Answer based on context: kraft, matte film or box; additionally covered with two l"
+  },
+  {
+   "q": "Какие способы оплаты и какой налог?",
+   "ttft_s": 14.54,
+   "tps": 4.6,
+   "tokens": 64,
+   "text": "The answer: оплата картой онлайн, СБП, наличными курьеру; чек формируется самозанятым с НДП 6 процентов.\n\nNote: \"НДП 6 процентов\" — likely НПД (налог на професс"
+  },
+  {
+   "q": "Какие сорта роз и какой длины стебель используют для букетов",
+   "ttft_s": 14.699,
+   "tps": 4.7,
+   "tokens": 64,
+   "text": "The question asks about rose varieties and stem length for bouquets. Based on documents 4, 14, 24, 34: varieties Miss Piggy, Explorer, Santo Ritter, Pink Floyd,"
+  },
+  {
+   "q": "Какой график работы и до какого времени принимают заказы на ",
+   "ttft_s": 14.727,
+   "tps": 4.7,
+   "tokens": 64,
+   "text": "The question asks about the schedule and until what time orders for the next day are accepted. Answer based on context: weekdays 9 to 21, weekends 10 to 20; ord"
+  },
+  {
+   "q": "Что делает приёмщик при поступлении лота с фермы?",
+   "ttft_s": 14.541,
+   "tps": 4.6,
+   "tokens": 64,
+   "text": "The answer: приёмщик сверяет накладную, вскрывает коробку, отбраковывает увядшие стебли и фиксирует потери в журнале. Лот приходит с указанием даты срезки и сор"
+  }
+ ],
+ "vram_peak_mb": {
+  "0": 23036,
+  "1": 983
+ },
+ "vram_end_mb": {
+  "0": 23036,
+  "1": 983
+ },
+ "source": "out/3090-C11/{rag_results.json,run.log,server.log} and harness_rag_c11.py, copied from root@192.168.1.210 on 2026-12-31; all numbers verbatim from rag_results.json, answers kept (non-English output)"
+}

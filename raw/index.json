@@ -286,5 +286,17 @@
   "title": "CWE classification: best local build names the right class 37 % of the time",
   "result_type": "negative",
   "verdict": "At 37 % exact a local model is a triage aid, not a gate; the parser must tell a wrong number, an answer of none and unparsable output apart, because each fails differently."
+ },
+ {
+  "id": "3090-C10",
+  "title": "Gemma 4 12B bf16 on vLLM 0.36.0, TP=2 across both 3090s: 55.1 / 198.4 / 345.4 agg tok/s, 223.7 s load, 20745 MiB per card",
+  "result_type": "positive",
+  "verdict": "Gemma 4 12B bf16 is served cleanly by vLLM 0.36.0 at 32k context on the pair - 55 to 345 agg tok/s across 1 to 8 slots with 68 to 264 ms median TTFT - but it is a two-card measurement (TP=2, 20,745 MiB per card), so it belongs in the single-3090 log only with that label attached."
+ },
+ {
+  "id": "3090-C11",
+  "title": "One 3090 for RAG: Qwen4-35B-A3B IQ4_NL + bge-m3 + bge-reranker-v2-m3, 23036 MiB peak on GPU0 and 983 MiB on GPU1",
+  "result_type": "mixed",
+  "verdict": "The LLM-plus-reranker half of the RAG stack fits one 24 GB card with about 1.1 GiB to spare (peak 23,036 MiB on GPU0), but the embedder was pushed onto the second card (983 MiB on GPU1), and on this card an 8-way RAG burst is a queue, not an interactive lane: 14.6 s average wait for the first token and 4.6 tok/s per slot."
  }
 ]

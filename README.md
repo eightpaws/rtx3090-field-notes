@@ -4,7 +4,7 @@ Field notes from one **RTX 3090 24 GB** running inside a Proxmox VM on the same 
 until December 2026. Every number here was measured on the card, not copied from a project README. Negative results
 are published on purpose: they are the expensive part of anyone's time.
 
-Closed experiments: **48** - 27 positive, 13 mixed, 7 negative, 1 with no measurable verdict.
+Closed experiments: **50** - 28 positive, 14 mixed, 7 negative, 1 with no measurable verdict.
 
 ## Test rig
 
@@ -78,6 +78,8 @@ re-measured rather than inherited. The most useful single number: a 30B MoE deco
 | [3090-46](results/3090-46.md) | Product descriptions: 18 of 20 for Qwen4 Q4_K_M, and the checker sets the ranking | **Mixed.** This task is a constraint exercise, not a writing exercise: pick the model that obeys the format, then fix style in the prompt. Qwen4 Q4_K_M is the pick at 18 of 20 and IQ3 is the fallback if the larger file does not fit. |
 | [3090-C1](results/3090-C1.md) | Pass@1 on MBPP: five local builds at 100 tasks, and what 40 tasks hid | **Mixed.** Everything from 27B upwards lands within noise of everything else, and the same model scored 0.82 on 40 tasks and 0.71 on 200, so any pass@1 quoted on 40 tasks has to carry its interval. |
 | [3090-C2](results/3090-C2.md) | CWE classification: best local build names the right class 37 % of the time | **Negative.** At 37 % exact a local model is a triage aid, not a gate; the parser must tell a wrong number, an answer of none and unparsable output apart, because each fails differently. |
+| [3090-C10](results/3090-C10.md) | Gemma 4 12B bf16 on vLLM 0.36.0, TP=2 across both 3090s: 55.1 / 198.4 / 345.4 agg tok/s, 223.7 s load, 20745 MiB per card | **Positive.** Gemma 4 12B bf16 is served cleanly by vLLM 0.36.0 at 32k context on the pair - 55 to 345 agg tok/s across 1 to 8 slots with 68 to 264 ms median TTFT - but it is a two-card measurement (TP=2, 20,745 MiB per card), so it belongs in the single-3090 log only with that label attached. |
+| [3090-C11](results/3090-C11.md) | One 3090 for RAG: Qwen4-35B-A3B IQ4_NL + bge-m3 + bge-reranker-v2-m3, 23036 MiB peak on GPU0 and 983 MiB on GPU1 | **Mixed.** The LLM-plus-reranker half of the RAG stack fits one 24 GB card with about 1.1 GiB to spare (peak 23,036 MiB on GPU0), but the embedder was pushed onto the second card (983 MiB on GPU1), and on this card an 8-way RAG burst is a queue, not an interactive lane: 14.6 s average wait for the first token and 4.6 tok/s per slot. |
 
 ## Limitations of this dataset
 
