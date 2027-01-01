@@ -4,7 +4,7 @@ Field notes from one **RTX 3090 24 GB** running inside a Proxmox VM on the same 
 until December 2026. Every number here was measured on the card, not copied from a project README. Negative results
 are published on purpose: they are the expensive part of anyone's time.
 
-Closed experiments: **50** - 28 positive, 14 mixed, 7 negative, 1 with no measurable verdict.
+Closed experiments: **52** - 28 positive, 16 mixed, 7 negative, 1 with no measurable verdict.
 
 ## Test rig
 
@@ -80,6 +80,8 @@ re-measured rather than inherited. The most useful single number: a 30B MoE deco
 | [3090-C2](results/3090-C2.md) | CWE classification: best local build names the right class 37 % of the time | **Negative.** At 37 % exact a local model is a triage aid, not a gate; the parser must tell a wrong number, an answer of none and unparsable output apart, because each fails differently. |
 | [3090-C10](results/3090-C10.md) | Gemma 4 12B bf16 on vLLM 0.36.0, TP=2 across both 3090s: 55.1 / 198.4 / 345.4 agg tok/s, 223.7 s load, 20745 MiB per card | **Positive.** Gemma 4 12B bf16 is served cleanly by vLLM 0.36.0 at 32k context on the pair - 55 to 345 agg tok/s across 1 to 8 slots with 68 to 264 ms median TTFT - but it is a two-card measurement (TP=2, 20,745 MiB per card), so it belongs in the single-3090 log only with that label attached. |
 | [3090-C11](results/3090-C11.md) | One 3090 for RAG: Qwen4-35B-A3B IQ4_NL + bge-m3 + bge-reranker-v2-m3, 23036 MiB peak on GPU0 and 983 MiB on GPU1 | **Mixed.** The LLM-plus-reranker half of the RAG stack fits one 24 GB card with about 1.1 GiB to spare (peak 23,036 MiB on GPU0), but the embedder was pushed onto the second card (983 MiB on GPU1), and on this card an 8-way RAG burst is a queue, not an interactive lane: 14.6 s average wait for the first token and 4.6 tok/s per slot. |
+| [3090-C12](results/3090-C12.md) | Russian TTS on one 3090: Qwen3-TTS 1.7B vs VoxCPM2, RTF 3.521 vs 0.568 and WER 10.76% vs 18.09% | **Mixed.** Neither model passes the audio gate on a 3090 as scored; VoxCPM2 is the only one that runs near real time (RTF 0.568, 6.2x faster than Qwen3-TTS) but has the worse WER (18.09% vs 10.76%), while Qwen3-TTS is the more accurate of the two and 2.3-8.2x slower than real time. |
+| [3090-C13](results/3090-C13.md) | AliceTTS 0.6B RU vs Zonos3-mini on one 3090, three seeds: RTF 2.319 vs 0.622 and WER 15.09% vs 10.76% | **Mixed.** Neither model passes the audio gate as scored, but Zonos3-mini dominates AliceTTS 0.6B RU on this card - 3.7x faster synthesis (RTF 0.622 vs 2.319), lower WER (10.76% vs 15.09%) and still under 3.2 GiB peak VRAM - and is the only one close to the 0.5 RTF line. |
 
 ## Limitations of this dataset
 
