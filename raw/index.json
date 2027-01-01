@@ -310,5 +310,11 @@
     "title": "AliceTTS 0.6B RU vs Zonos3-mini on one 3090, three seeds: RTF 2.319 vs 0.622 and WER 15.09% vs 10.76%",
     "result_type": "mixed",
     "verdict": "Neither model passes the audio gate as scored, but Zonos3-mini dominates AliceTTS 0.6B RU on this card - 3.7x faster synthesis (RTF 0.622 vs 2.319), lower WER (10.76% vs 15.09%) and still under 3.2 GiB peak VRAM - and is the only one close to the 0.5 RTF line."
+  },
+  {
+    "id": "3090-C14",
+    "title": "Qwen4-35B-A3B on one 3090 with QEngine 2.7.3: 293.8 / 485.1 tok/s narrative / code, RAG add-ons cost about 2 %, 696 320 tokens of context",
+    "result_type": "positive",
+    "verdict": "One 3090 at 320 W matches the club A-KF Gen3 row (286.9 / 445.3 at 350 W) with our checkpoint quality and vision; the RAG add-ons (1.64 GiB) cost about 2 % at 262k and 13 % of served context at a 1M request."
   }
 ]
