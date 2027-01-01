@@ -4,7 +4,7 @@ Field notes from one **RTX 3090 24 GB** running inside a Proxmox VM on the same 
 until December 2026. Every number here was measured on the card, not copied from a project README. Negative results
 are published on purpose: they are the expensive part of anyone's time.
 
-Closed experiments: **52** - 28 positive, 16 mixed, 7 negative, 1 with no measurable verdict.
+Closed experiments: **53** - 29 positive, 16 mixed, 7 negative, 1 with no measurable verdict.
 
 ## Test rig
 
@@ -82,6 +82,7 @@ re-measured rather than inherited. The most useful single number: a 30B MoE deco
 | [3090-C11](results/3090-C11.md) | One 3090 for RAG: Qwen4-35B-A3B IQ4_NL + bge-m3 + bge-reranker-v2-m3, 23036 MiB peak on GPU0 and 983 MiB on GPU1 | **Mixed.** The LLM-plus-reranker half of the RAG stack fits one 24 GB card with about 1.1 GiB to spare (peak 23,036 MiB on GPU0), but the embedder was pushed onto the second card (983 MiB on GPU1), and on this card an 8-way RAG burst is a queue, not an interactive lane: 14.6 s average wait for the first token and 4.6 tok/s per slot. |
 | [3090-C12](results/3090-C12.md) | Russian TTS on one 3090: Qwen3-TTS 1.7B vs VoxCPM2, RTF 3.521 vs 0.568 and WER 10.76% vs 18.09% | **Mixed.** Neither model passes the audio gate on a 3090 as scored; VoxCPM2 is the only one that runs near real time (RTF 0.568, 6.2x faster than Qwen3-TTS) but has the worse WER (18.09% vs 10.76%), while Qwen3-TTS is the more accurate of the two and 2.3-8.2x slower than real time. |
 | [3090-C13](results/3090-C13.md) | AliceTTS 0.6B RU vs Zonos3-mini on one 3090, three seeds: RTF 2.319 vs 0.622 and WER 15.09% vs 10.76% | **Mixed.** Neither model passes the audio gate as scored, but Zonos3-mini dominates AliceTTS 0.6B RU on this card - 3.7x faster synthesis (RTF 0.622 vs 2.319), lower WER (10.76% vs 15.09%) and still under 3.2 GiB peak VRAM - and is the only one close to the 0.5 RTF line. |
+| [3090-C14](results/3090-C14.md) | Qwen4-35B-A3B on one 3090 with QEngine 2.7.3: 293.8 / 485.1 tok/s narrative / code, RAG add-ons cost about 2 %, 696 320 tokens of context | **Positive.** One 3090 at 320 W matches the club A-KF Gen3 row (286.9 / 445.3 at 350 W) with our checkpoint quality and vision; the RAG add-ons (1.64 GiB) cost about 2 % at 262k and 13 % of served context at a 1M request. |
 
 ## Limitations of this dataset
 
