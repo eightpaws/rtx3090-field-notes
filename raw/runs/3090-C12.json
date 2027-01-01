@@ -1,0 +1,359 @@
+{
+ "id": "3090-C12",
+ "source_run": "sweep 2027-01 out/3090-C25 (TTS on 3090) + out/4060-93 (WER judge on 4060 Ti)",
+ "source_note": "repo card id 3090-C12; in the sweep plan test-plan-v2.md the id 3090-C12 is used for ACE-Step vs HeartMuLa. Source data for this card is out/3090-C25.",
+ "date": "2026-12-31",
+ "rig": {
+  "gpu": "RTX 3090 24 GB; jobs_ai.jsonl schedules 3090-C25 on gpu 1; the per-model JSON does not record the device",
+  "host": "ai-gpu, Proxmox VE VM 200",
+  "driver_cuda_torch": "not recorded in the kept files",
+  "run_gpu_note": "C25 ran on GPU 1 per jobs_ai.jsonl; C27 (3090-C13) JSON records GPU 0"
+ },
+ "commands": [
+  "scripts/3090-C25.sh: TTS_WHICH=qwen,vox /home/hermes/venvs/tts/bin/python /home/hermes/zoo/tts_bench.py > $O/run.log 2>&1",
+  "scripts/3090-C25.sh: cp -r /srv/media/studio-models/zoo-out/tts/2026-12-29/* $O/",
+  "scripts/4060-93.sh: python D:/work/sweep-2027-01/harness_stt_pc.py  (SWEEP_WHISPER default D:/Models/large-v3-turbo)"
+ ],
+ "command_note": "C25 run.log was not among the files copied from the server; only qwen3-tts-1.7b.json, voxcpm2.json and the WAV files survive locally",
+ "tts": {
+  "phrases": 5,
+  "phrase_ids": [
+   "short",
+   "medium",
+   "long",
+   "numbers",
+   "question"
+  ],
+  "phrase_chars": {
+   "short": 30,
+   "medium": 75,
+   "long": 146,
+   "numbers": 73,
+   "question": 33
+  },
+  "language": "ru",
+  "repetitions_per_phrase": 1,
+  "seeds": "not used in this run",
+  "models": {
+   "qwen3-tts-1.7b": {
+    "load_s": 52.91,
+    "rtf_mean": 3.521,
+    "sec_mean": 15.866,
+    "audio_total_s": 27.44,
+    "sr": 24000,
+    "errors": [],
+    "vram_after_load_mb_reported": 3,
+    "vram_peak_mb_reported": 3,
+    "vram_note": "reported value is 3 MiB after load and at peak for both models; not a credible GPU memory reading, treated as not measured",
+    "phrases": [
+     {
+      "id": "short",
+      "text": "Свежие тюльпаны уже в наличии.",
+      "chars": 30,
+      "sec": 21.06,
+      "audio_s": 2.56,
+      "rtf": 8.227,
+      "sr": 24000
+     },
+     {
+      "id": "medium",
+      "text": "Букет из белых роз и эустомы соберём за пятнадцать минут, доставим сегодня.",
+      "chars": 75,
+      "sec": 14.25,
+      "audio_s": 6.08,
+      "rtf": 2.344,
+      "sr": 24000
+     },
+     {
+      "id": "long",
+      "text": "Спасибо, что выбрали нашу мастерскую. Мы бережно упакуем каждый цветок, добавим открытку с вашим пожеланием и привезём букет к указанному времени.",
+      "chars": 146,
+      "sec": 24.55,
+      "audio_s": 10.56,
+      "rtf": 2.325,
+      "sr": 24000
+     },
+     {
+      "id": "numbers",
+      "text": "Три тысячи пятьсот рублей, доставка от одиннадцати утра до восьми вечера.",
+      "chars": 73,
+      "sec": 13.51,
+      "audio_s": 5.68,
+      "rtf": 2.379,
+      "sr": 24000
+     },
+     {
+      "id": "question",
+      "text": "Вы хотите оформить заказ сегодня?",
+      "chars": 33,
+      "sec": 5.96,
+      "audio_s": 2.56,
+      "rtf": 2.328,
+      "sr": 24000
+     }
+    ]
+   },
+   "voxcpm2": {
+    "load_s": 182.25,
+    "rtf_mean": 0.568,
+    "sec_mean": 2.4,
+    "audio_total_s": 21.12,
+    "sr": 48000,
+    "errors": [],
+    "vram_after_load_mb_reported": 3,
+    "vram_peak_mb_reported": 3,
+    "vram_note": "reported value is 3 MiB after load and at peak for both models; not a credible GPU memory reading, treated as not measured",
+    "phrases": [
+     {
+      "id": "short",
+      "text": "Свежие тюльпаны уже в наличии.",
+      "chars": 30,
+      "sec": 0.82,
+      "audio_s": 1.44,
+      "rtf": 0.569,
+      "sr": 48000
+     },
+     {
+      "id": "medium",
+      "text": "Букет из белых роз и эустомы соберём за пятнадцать минут, доставим сегодня.",
+      "chars": 75,
+      "sec": 2.72,
+      "audio_s": 4.8,
+      "rtf": 0.567,
+      "sr": 48000
+     },
+     {
+      "id": "long",
+      "text": "Спасибо, что выбрали нашу мастерскую. Мы бережно упакуем каждый цветок, добавим открытку с вашим пожеланием и привезём букет к указанному времени.",
+      "chars": 146,
+      "sec": 5.2,
+      "audio_s": 9.12,
+      "rtf": 0.57,
+      "sr": 48000
+     },
+     {
+      "id": "numbers",
+      "text": "Три тысячи пятьсот рублей, доставка от одиннадцати утра до восьми вечера.",
+      "chars": 73,
+      "sec": 2.26,
+      "audio_s": 4.0,
+      "rtf": 0.565,
+      "sr": 48000
+     },
+     {
+      "id": "question",
+      "text": "Вы хотите оформить заказ сегодня?",
+      "chars": 33,
+      "sec": 1.0,
+      "audio_s": 1.76,
+      "rtf": 0.568,
+      "sr": 48000
+     }
+    ]
+   }
+  }
+ },
+ "wer": {
+  "judge": "faster-whisper large-v3-turbo fp16 on RTX 4060 Ti (D:/Models/large-v3-turbo), language ru, beam_size 5",
+  "judge_load_s": 2.25,
+  "normalization": "lowercase, yo -> e, punctuation stripped, whitespace split; word-level Levenshtein WER",
+  "summary": {
+   "qwen3-tts-1.7b": {
+    "n": 5,
+    "wer_mean": 0.1076,
+    "min": 0.0,
+    "max": 0.4545,
+    "mean_excluding_numbers_phrase": 0.0208,
+    "by_phrase": {
+     "short": 0.0,
+     "medium": 0.0833,
+     "long": 0.0,
+     "numbers": 0.4545,
+     "question": 0.0
+    }
+   },
+   "voxcpm2": {
+    "n": 5,
+    "wer_mean": 0.1809,
+    "min": 0.0,
+    "max": 0.4545,
+    "mean_excluding_numbers_phrase": 0.1125,
+    "by_phrase": {
+     "short": 0.0,
+     "medium": 0.25,
+     "long": 0.0,
+     "numbers": 0.4545,
+     "question": 0.2
+    }
+   }
+  },
+  "items": [
+   {
+    "model": "qwen3-tts-1.7b",
+    "id": "short",
+    "ref": "Свежие тюльпаны уже в наличии.",
+    "wav": "D:\\work\\sweep-2027-01\\out\\3090-C25\\qwen3-tts-1.7b_short.wav",
+    "ok": true,
+    "hyp": "Свежие тюльпаны уже в наличии.",
+    "wer": 0.0,
+    "S": 0,
+    "D": 0,
+    "I": 0,
+    "stt_s": 1.22,
+    "dur_s": 2.56,
+    "rtf": 0.477
+   },
+   {
+    "model": "qwen3-tts-1.7b",
+    "id": "medium",
+    "ref": "Букет из белых роз и эустомы соберём за пятнадцать минут, доставим сегодня.",
+    "wav": "D:\\work\\sweep-2027-01\\out\\3090-C25\\qwen3-tts-1.7b_medium.wav",
+    "ok": true,
+    "hyp": "Букет из белых роз и эустомы соберем за 15 минут, доставим сегодня.",
+    "wer": 0.0833,
+    "S": 1,
+    "D": 0,
+    "I": 0,
+    "stt_s": 0.34,
+    "dur_s": 6.08,
+    "rtf": 0.056
+   },
+   {
+    "model": "qwen3-tts-1.7b",
+    "id": "long",
+    "ref": "Спасибо, что выбрали нашу мастерскую. Мы бережно упакуем каждый цветок, добавим открытку с вашим пожеланием и привезём букет к указанному времени.",
+    "wav": "D:\\work\\sweep-2027-01\\out\\3090-C25\\qwen3-tts-1.7b_long.wav",
+    "ok": true,
+    "hyp": "Спасибо, что выбрали нашу мастерскую. Мы бережно упакуем каждый цветок, добавим открытку с вашим пожеланием и привезем букет к указанному времени.",
+    "wer": 0.0,
+    "S": 0,
+    "D": 0,
+    "I": 0,
+    "stt_s": 0.44,
+    "dur_s": 10.56,
+    "rtf": 0.042
+   },
+   {
+    "model": "qwen3-tts-1.7b",
+    "id": "numbers",
+    "ref": "Три тысячи пятьсот рублей, доставка от одиннадцати утра до восьми вечера.",
+    "wav": "D:\\work\\sweep-2027-01\\out\\3090-C25\\qwen3-tts-1.7b_numbers.wav",
+    "ok": true,
+    "hyp": "3500 рублей. Доставка от 11 утра до 8 вечера.",
+    "wer": 0.4545,
+    "S": 3,
+    "D": 2,
+    "I": 0,
+    "stt_s": 0.31,
+    "dur_s": 5.68,
+    "rtf": 0.055
+   },
+   {
+    "model": "qwen3-tts-1.7b",
+    "id": "question",
+    "ref": "Вы хотите оформить заказ сегодня?",
+    "wav": "D:\\work\\sweep-2027-01\\out\\3090-C25\\qwen3-tts-1.7b_question.wav",
+    "ok": true,
+    "hyp": "Вы хотите оформить заказ сегодня?",
+    "wer": 0.0,
+    "S": 0,
+    "D": 0,
+    "I": 0,
+    "stt_s": 0.29,
+    "dur_s": 2.56,
+    "rtf": 0.113
+   },
+   {
+    "model": "voxcpm2",
+    "id": "short",
+    "ref": "Свежие тюльпаны уже в наличии.",
+    "wav": "D:\\work\\sweep-2027-01\\out\\3090-C25\\voxcpm2_short.wav",
+    "ok": true,
+    "hyp": "свежие тюльпаны уже в наличии.",
+    "wer": 0.0,
+    "S": 0,
+    "D": 0,
+    "I": 0,
+    "stt_s": 0.31,
+    "dur_s": 1.44,
+    "rtf": 0.215
+   },
+   {
+    "model": "voxcpm2",
+    "id": "medium",
+    "ref": "Букет из белых роз и эустомы соберём за пятнадцать минут, доставим сегодня.",
+    "wav": "D:\\work\\sweep-2027-01\\out\\3090-C25\\voxcpm2_medium.wav",
+    "ok": true,
+    "hyp": "Букет из белых роз и уста мы соберем за 15 минут. Доставим сегодня.",
+    "wer": 0.25,
+    "S": 2,
+    "D": 0,
+    "I": 1,
+    "stt_s": 0.37,
+    "dur_s": 4.8,
+    "rtf": 0.077
+   },
+   {
+    "model": "voxcpm2",
+    "id": "long",
+    "ref": "Спасибо, что выбрали нашу мастерскую. Мы бережно упакуем каждый цветок, добавим открытку с вашим пожеланием и привезём букет к указанному времени.",
+    "wav": "D:\\work\\sweep-2027-01\\out\\3090-C25\\voxcpm2_long.wav",
+    "ok": true,
+    "hyp": "Спасибо, что выбрали нашу мастерскую. Мы бережно упакуем каждый цветок, добавим открытку с вашим пожеланием и привезем букет к указанному времени.",
+    "wer": 0.0,
+    "S": 0,
+    "D": 0,
+    "I": 0,
+    "stt_s": 0.46,
+    "dur_s": 9.12,
+    "rtf": 0.05
+   },
+   {
+    "model": "voxcpm2",
+    "id": "numbers",
+    "ref": "Три тысячи пятьсот рублей, доставка от одиннадцати утра до восьми вечера.",
+    "wav": "D:\\work\\sweep-2027-01\\out\\3090-C25\\voxcpm2_numbers.wav",
+    "ok": true,
+    "hyp": "3500 рублей. Доставка от 11 утра до 8 вечера.",
+    "wer": 0.4545,
+    "S": 3,
+    "D": 2,
+    "I": 0,
+    "stt_s": 0.3,
+    "dur_s": 4.0,
+    "rtf": 0.075
+   },
+   {
+    "model": "voxcpm2",
+    "id": "question",
+    "ref": "Вы хотите оформить заказ сегодня?",
+    "wav": "D:\\work\\sweep-2027-01\\out\\3090-C25\\voxcpm2_question.wav",
+    "ok": true,
+    "hyp": "как вы хотите оформить заказ сегодня.",
+    "wer": 0.2,
+    "S": 0,
+    "D": 0,
+    "I": 1,
+    "stt_s": 0.28,
+    "dur_s": 1.76,
+    "rtf": 0.159
+   }
+  ],
+  "overall_avg_wer_run_log": 0.1442,
+  "numbers_phrase_note": "all four TTS models across C25 and C27 score exactly 0.4545 on the numbers phrase; the reference spells the amount out in words and the ASR transcript writes digits (3500 / 11 / 8), so this is an ASR formatting artifact, not a TTS content error"
+ },
+ "thresholds_test_plan_v2": {
+  "wer_max": 0.05,
+  "rtf_max_3090": 0.5,
+  "rtf_max_4060": 1.0,
+  "gate_result": {
+   "qwen3-tts-1.7b": "fails WER (0.1076) and RTF (3.521); preliminary (single run)",
+   "voxcpm2": "fails WER (0.1809) and RTF (0.568); preliminary (single run)"
+  }
+ },
+ "notes": [
+  "single run per phrase, no seeds, no warmup record: preliminary under judged-rules.md (n=3 required)",
+  "qwen3-tts-1.7b short phrase is the first call and shows RTF 8.227 versus 2.325-2.379 on the other four phrases",
+  "VRAM fields in both JSON files read 3 MiB at load and peak; not usable"
+ ]
+}
